@@ -1,41 +1,39 @@
 [
   {
-    "id": "claude-opus-5-5",
+    "id": "deepseek-v4-pro",
     "provider": "apiko",
     "providerName": "APIKO",
-    "displayName": "Claude Opus 5.5",
-    "family": "claude-opus",
-    "releaseDate": "2026-09-22",
-    "lastUpdated": "2026-09-22",
-    "knowledgeCutoff": "2026-06",
+    "displayName": "DeepSeek V4 Pro",
+    "family": "deepseek-pro",
+    "releaseDate": "2026-04-24",
+    "lastUpdated": "2026-04-24",
+    "knowledgeCutoff": "2025-05",
     "contextWindow": 1000000,
     "maxOutputTokens": 32000,
     "capabilities": {
       "tools": true,
-      "vision": true,
+      "vision": false,
       "reasoning": true,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
+      "temperature": true,
+      "attachment": false,
       "structured_output": false,
-      "open_weights": false
+      "open_weights": true
     },
     "modalities": {
       "input": [
-        "text",
-        "image",
-        "pdf"
+        "text"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.8999,
-      "output": 4.4996,
-      "cacheRead": 0.045,
+      "input": 0.405,
+      "output": 1.2149,
+      "cacheRead": 0.0135,
       "currency": "USD",
       "per": 1000000
     },
@@ -98,40 +96,42 @@
     ]
   },
   {
-    "id": "deepseek-v4-pro",
+    "id": "claude-opus-5-5",
     "provider": "apiko",
     "providerName": "APIKO",
-    "displayName": "DeepSeek V4 Pro",
-    "family": "deepseek-pro",
-    "releaseDate": "2026-04-24",
-    "lastUpdated": "2026-04-24",
-    "knowledgeCutoff": "2025-05",
+    "displayName": "Claude Opus 5.5",
+    "family": "claude-opus",
+    "releaseDate": "2026-09-22",
+    "lastUpdated": "2026-09-22",
+    "knowledgeCutoff": "2026-06",
     "contextWindow": 1000000,
     "maxOutputTokens": 32000,
     "capabilities": {
       "tools": true,
-      "vision": false,
+      "vision": true,
       "reasoning": true,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
+      "temperature": false,
+      "attachment": true,
       "structured_output": false,
-      "open_weights": true
+      "open_weights": false
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image",
+        "pdf"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.405,
-      "output": 1.2149,
-      "cacheRead": 0.0135,
+      "input": 0.8999,
+      "output": 4.4996,
+      "cacheRead": 0.045,
       "currency": "USD",
       "per": 1000000
     },

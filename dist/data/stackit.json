@@ -140,71 +140,24 @@
     ]
   },
   {
-    "id": "google/gemma-3-27b-it",
+    "id": "intfloat/e5-mistral-7b-instruct",
     "provider": "stackit",
     "providerName": "STACKIT",
-    "displayName": "Gemma 3 27B",
-    "family": "gemma",
-    "releaseDate": "2025-03-12",
-    "lastUpdated": "2025-03-12",
-    "knowledgeCutoff": "2024-08",
-    "contextWindow": 37000,
+    "displayName": "E5 Mistral 7B",
+    "family": "mistral",
+    "releaseDate": "2023-12-11",
+    "lastUpdated": "2023-12-11",
+    "knowledgeCutoff": null,
+    "contextWindow": 4096,
     "maxOutputTokens": 4096,
     "capabilities": {
       "tools": false,
-      "vision": true,
+      "vision": false,
       "reasoning": false,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.53,
-      "output": 0.76,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "deprecated",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "openai/gpt-oss-120b",
-    "provider": "stackit",
-    "providerName": "STACKIT",
-    "displayName": "GPT OSS 120B",
-    "family": "gpt-oss",
-    "releaseDate": "2025-08-05",
-    "lastUpdated": "2025-08-05",
-    "knowledgeCutoff": "2024-06",
-    "contextWindow": 131000,
-    "maxOutputTokens": 8192,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
+      "temperature": false,
       "attachment": false,
       "structured_output": false,
       "open_weights": true
@@ -218,8 +171,8 @@
       ]
     },
     "pricing": {
-      "input": 0.53,
-      "output": 0.76,
+      "input": 0.02243,
+      "output": 0,
       "currency": "USD",
       "per": 1000000
     },
@@ -279,6 +232,99 @@
     ]
   },
   {
+    "id": "openai/gpt-oss-120b",
+    "provider": "stackit",
+    "providerName": "STACKIT",
+    "displayName": "GPT OSS 120B",
+    "family": "gpt-oss",
+    "releaseDate": "2025-08-05",
+    "lastUpdated": "2025-08-05",
+    "knowledgeCutoff": "2024-06",
+    "contextWindow": 131000,
+    "maxOutputTokens": 8192,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.53,
+      "output": 0.76,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "google/gemma-3-27b-it",
+    "provider": "stackit",
+    "providerName": "STACKIT",
+    "displayName": "Gemma 3 27B",
+    "family": "gemma",
+    "releaseDate": "2025-03-12",
+    "lastUpdated": "2025-03-12",
+    "knowledgeCutoff": "2024-08",
+    "contextWindow": 37000,
+    "maxOutputTokens": 4096,
+    "capabilities": {
+      "tools": false,
+      "vision": true,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.53,
+      "output": 0.76,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "deprecated",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
     "id": "cortecs/Llama-3.3-70B-Instruct-FP8-Dynamic",
     "provider": "stackit",
     "providerName": "STACKIT",
@@ -312,52 +358,6 @@
     "pricing": {
       "input": 0.53,
       "output": 0.76,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "intfloat/e5-mistral-7b-instruct",
-    "provider": "stackit",
-    "providerName": "STACKIT",
-    "displayName": "E5 Mistral 7B",
-    "family": "mistral",
-    "releaseDate": "2023-12-11",
-    "lastUpdated": "2023-12-11",
-    "knowledgeCutoff": null,
-    "contextWindow": 4096,
-    "maxOutputTokens": 4096,
-    "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.02243,
-      "output": 0,
       "currency": "USD",
       "per": 1000000
     },

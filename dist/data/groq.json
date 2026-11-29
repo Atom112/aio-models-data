@@ -1,17 +1,17 @@
 [
   {
-    "id": "llama-3.1-8b-instant",
+    "id": "allam-2-7b",
     "provider": "groq",
     "providerName": "Groq",
-    "displayName": "Llama 3.1 8B",
-    "family": "llama",
-    "releaseDate": "2024-07-23",
-    "lastUpdated": "2024-07-23",
-    "knowledgeCutoff": "2023-12",
-    "contextWindow": 131072,
-    "maxOutputTokens": 131072,
+    "displayName": "ALLaM-2-7b",
+    "family": "allam",
+    "releaseDate": "2025-01-23",
+    "lastUpdated": "2025-01-23",
+    "knowledgeCutoff": null,
+    "contextWindow": 4096,
+    "maxOutputTokens": 4096,
     "capabilities": {
-      "tools": true,
+      "tools": false,
       "vision": false,
       "reasoning": false,
       "streaming": true,
@@ -31,12 +31,53 @@
       ]
     },
     "pricing": {
-      "input": 0.05,
-      "output": 0.08,
+      "input": 0,
+      "output": 0,
       "currency": "USD",
       "per": 1000000
     },
-    "status": "deprecated",
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": false,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "whisper-large-v3-turbo",
+    "provider": "groq",
+    "providerName": "Groq",
+    "displayName": "Whisper Large V3 Turbo",
+    "family": "whisper",
+    "releaseDate": "2024-10-01",
+    "lastUpdated": "2024-10-01",
+    "knowledgeCutoff": null,
+    "contextWindow": 448,
+    "maxOutputTokens": 448,
+    "capabilities": {
+      "tools": false,
+      "vision": true,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": null,
+    "status": "active",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],
@@ -92,59 +133,18 @@
     ]
   },
   {
-    "id": "whisper-large-v3-turbo",
+    "id": "llama-3.1-8b-instant",
     "provider": "groq",
     "providerName": "Groq",
-    "displayName": "Whisper Large V3 Turbo",
-    "family": "whisper",
-    "releaseDate": "2024-10-01",
-    "lastUpdated": "2024-10-01",
-    "knowledgeCutoff": null,
-    "contextWindow": 448,
-    "maxOutputTokens": 448,
+    "displayName": "Llama 3.1 8B",
+    "family": "llama",
+    "releaseDate": "2024-07-23",
+    "lastUpdated": "2024-07-23",
+    "knowledgeCutoff": "2023-12",
+    "contextWindow": 131072,
+    "maxOutputTokens": 131072,
     "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": null,
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": false,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "allam-2-7b",
-    "provider": "groq",
-    "providerName": "Groq",
-    "displayName": "ALLaM-2-7b",
-    "family": "allam",
-    "releaseDate": "2025-01-23",
-    "lastUpdated": "2025-01-23",
-    "knowledgeCutoff": null,
-    "contextWindow": 4096,
-    "maxOutputTokens": 4096,
-    "capabilities": {
-      "tools": false,
+      "tools": true,
       "vision": false,
       "reasoning": false,
       "streaming": true,
@@ -164,12 +164,12 @@
       ]
     },
     "pricing": {
-      "input": 0,
-      "output": 0,
+      "input": 0.05,
+      "output": 0.08,
       "currency": "USD",
       "per": 1000000
     },
-    "status": "active",
+    "status": "deprecated",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],
@@ -210,6 +210,135 @@
       ]
     },
     "pricing": null,
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": false,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "canopylabs/orpheus-v1-english",
+    "provider": "groq",
+    "providerName": "Groq",
+    "displayName": "Canopy Labs Orpheus V1 English",
+    "family": "orpheus",
+    "releaseDate": "2025-12-19",
+    "lastUpdated": "2025-12-19",
+    "knowledgeCutoff": null,
+    "contextWindow": 4000,
+    "maxOutputTokens": 50000,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": false,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "audio"
+      ]
+    },
+    "pricing": null,
+    "status": "beta",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": false,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "canopylabs/orpheus-arabic-saudi",
+    "provider": "groq",
+    "providerName": "Groq",
+    "displayName": "Canopy Labs Orpheus Arabic Saudi",
+    "family": "orpheus",
+    "releaseDate": "2025-12-16",
+    "lastUpdated": "2025-12-16",
+    "knowledgeCutoff": null,
+    "contextWindow": 4000,
+    "maxOutputTokens": 50000,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": false,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "audio"
+      ]
+    },
+    "pricing": null,
+    "status": "beta",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": false,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "openai/gpt-oss-20b",
+    "provider": "groq",
+    "providerName": "Groq",
+    "displayName": "GPT OSS 20B",
+    "family": "gpt-oss",
+    "releaseDate": "2025-08-05",
+    "lastUpdated": "2025-08-05",
+    "knowledgeCutoff": "2024-06",
+    "contextWindow": 131072,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.075,
+      "output": 0.3,
+      "cacheRead": 0.0375,
+      "currency": "USD",
+      "per": 1000000
+    },
     "status": "active",
     "deprecationDate": null,
     "replacedBy": null,
@@ -314,99 +443,6 @@
     ]
   },
   {
-    "id": "openai/gpt-oss-20b",
-    "provider": "groq",
-    "providerName": "Groq",
-    "displayName": "GPT OSS 20B",
-    "family": "gpt-oss",
-    "releaseDate": "2025-08-05",
-    "lastUpdated": "2025-08-05",
-    "knowledgeCutoff": "2024-06",
-    "contextWindow": 131072,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.075,
-      "output": 0.3,
-      "cacheRead": 0.0375,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": false,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "meta-llama/llama-prompt-guard-2-86m",
-    "provider": "groq",
-    "providerName": "Groq",
-    "displayName": "Prompt Guard 2 86M",
-    "family": "llama-prompt-guard",
-    "releaseDate": "2025-04-29",
-    "lastUpdated": "2025-04-29",
-    "knowledgeCutoff": null,
-    "contextWindow": 512,
-    "maxOutputTokens": 512,
-    "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.04,
-      "output": 0.04,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "beta",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": false,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
     "id": "meta-llama/llama-prompt-guard-2-22m",
     "provider": "groq",
     "providerName": "Groq",
@@ -453,45 +489,43 @@
     ]
   },
   {
-    "id": "qwen/qwen3.6-27b",
+    "id": "meta-llama/llama-prompt-guard-2-86m",
     "provider": "groq",
     "providerName": "Groq",
-    "displayName": "Qwen3.6 27B",
-    "family": "qwen",
-    "releaseDate": "2026-04-22",
-    "lastUpdated": "2026-04-22",
+    "displayName": "Prompt Guard 2 86M",
+    "family": "llama-prompt-guard",
+    "releaseDate": "2025-04-29",
+    "lastUpdated": "2025-04-29",
     "knowledgeCutoff": null,
-    "contextWindow": 131072,
-    "maxOutputTokens": 16384,
+    "contextWindow": 512,
+    "maxOutputTokens": 512,
     "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
       "streaming": true,
-      "json_mode": true,
+      "json_mode": false,
       "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
+      "temperature": false,
+      "attachment": false,
+      "structured_output": false,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text",
-        "image"
+        "text"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.6,
-      "output": 3,
-      "cacheRead": 0.3,
+      "input": 0.04,
+      "output": 0.04,
       "currency": "USD",
       "per": 1000000
     },
-    "status": "deprecated",
+    "status": "beta",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],
@@ -548,79 +582,45 @@
     ]
   },
   {
-    "id": "canopylabs/orpheus-v1-english",
+    "id": "qwen/qwen3.6-27b",
     "provider": "groq",
     "providerName": "Groq",
-    "displayName": "Canopy Labs Orpheus V1 English",
-    "family": "orpheus",
-    "releaseDate": "2025-12-19",
-    "lastUpdated": "2025-12-19",
+    "displayName": "Qwen3.6 27B",
+    "family": "qwen",
+    "releaseDate": "2026-04-22",
+    "lastUpdated": "2026-04-22",
     "knowledgeCutoff": null,
-    "contextWindow": 4000,
-    "maxOutputTokens": 50000,
+    "contextWindow": 131072,
+    "maxOutputTokens": 16384,
     "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": false,
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
       "streaming": true,
-      "json_mode": false,
+      "json_mode": true,
       "system_prompt": true,
-      "temperature": false,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": false
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "output": [
-        "audio"
-      ]
-    },
-    "pricing": null,
-    "status": "beta",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": false,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "canopylabs/orpheus-arabic-saudi",
-    "provider": "groq",
-    "providerName": "Groq",
-    "displayName": "Canopy Labs Orpheus Arabic Saudi",
-    "family": "orpheus",
-    "releaseDate": "2025-12-16",
-    "lastUpdated": "2025-12-16",
-    "knowledgeCutoff": null,
-    "contextWindow": 4000,
-    "maxOutputTokens": 50000,
-    "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
         "text"
-      ],
-      "output": [
-        "audio"
       ]
     },
-    "pricing": null,
-    "status": "beta",
+    "pricing": {
+      "input": 0.6,
+      "output": 3,
+      "cacheRead": 0.3,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "deprecated",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],

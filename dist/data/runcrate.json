@@ -1,15 +1,15 @@
 [
   {
-    "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo",
+    "id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
     "provider": "runcrate",
     "providerName": "Runcrate",
-    "displayName": "Qwen3-Coder 480B-A35B Instruct",
-    "family": "qwen-coder",
-    "releaseDate": "2025-07-22",
-    "lastUpdated": "2025-07-22",
-    "knowledgeCutoff": "2025-04",
+    "displayName": "Qwen3 235B-A22B Instruct 2507",
+    "family": "qwen",
+    "releaseDate": "2025-07-21",
+    "lastUpdated": "2025-07-21",
+    "knowledgeCutoff": null,
     "contextWindow": 262144,
-    "maxOutputTokens": 65536,
+    "maxOutputTokens": 16384,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -31,9 +31,8 @@
       ]
     },
     "pricing": {
-      "input": 0.315,
-      "output": 1.05,
-      "cacheRead": 0.105,
+      "input": 0.0945,
+      "output": 0.5775,
       "currency": "USD",
       "per": 1000000
     },
@@ -94,16 +93,16 @@
     ]
   },
   {
-    "id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo",
     "provider": "runcrate",
     "providerName": "Runcrate",
-    "displayName": "Qwen3 235B-A22B Instruct 2507",
-    "family": "qwen",
-    "releaseDate": "2025-07-21",
-    "lastUpdated": "2025-07-21",
-    "knowledgeCutoff": null,
+    "displayName": "Qwen3-Coder 480B-A35B Instruct",
+    "family": "qwen-coder",
+    "releaseDate": "2025-07-22",
+    "lastUpdated": "2025-07-22",
+    "knowledgeCutoff": "2025-04",
     "contextWindow": 262144,
-    "maxOutputTokens": 16384,
+    "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -125,8 +124,104 @@
       ]
     },
     "pricing": {
-      "input": 0.0945,
-      "output": 0.5775,
+      "input": 0.315,
+      "output": 1.05,
+      "cacheRead": 0.105,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "moonshotai/Kimi-K2.6",
+    "provider": "runcrate",
+    "providerName": "Runcrate",
+    "displayName": "Kimi K2.6",
+    "family": "kimi",
+    "releaseDate": "2026-04-20",
+    "lastUpdated": "2026-04-20",
+    "knowledgeCutoff": "2025-01",
+    "contextWindow": 262144,
+    "maxOutputTokens": 16384,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.7875,
+      "output": 3.675,
+      "cacheRead": 0.1575,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "openai/gpt-oss-120b",
+    "provider": "runcrate",
+    "providerName": "Runcrate",
+    "displayName": "GPT OSS 120B",
+    "family": "gpt-oss",
+    "releaseDate": "2025-08-05",
+    "lastUpdated": "2025-08-05",
+    "knowledgeCutoff": "2024-06",
+    "contextWindow": 131072,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.03885,
+      "output": 0.1785,
+      "cacheRead": 0.0058275,
       "currency": "USD",
       "per": 1000000
     },
@@ -283,53 +378,6 @@
     ]
   },
   {
-    "id": "openai/gpt-oss-120b",
-    "provider": "runcrate",
-    "providerName": "Runcrate",
-    "displayName": "GPT OSS 120B",
-    "family": "gpt-oss",
-    "releaseDate": "2025-08-05",
-    "lastUpdated": "2025-08-05",
-    "knowledgeCutoff": "2024-06",
-    "contextWindow": 131072,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.03885,
-      "output": 0.1785,
-      "cacheRead": 0.0058275,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
     "id": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
     "provider": "runcrate",
     "providerName": "Runcrate",
@@ -363,54 +411,6 @@
     "pricing": {
       "input": 0.105,
       "output": 0.336,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "zai-org/GLM-5.3-Flash",
-    "provider": "runcrate",
-    "providerName": "Runcrate",
-    "displayName": "GLM-5.3-Flash",
-    "family": "glm-flash",
-    "releaseDate": "2026-08-26",
-    "lastUpdated": "2026-08-26",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.1575,
-      "output": 0.525,
-      "cacheRead": 0.0315,
       "currency": "USD",
       "per": 1000000
     },
@@ -471,16 +471,16 @@
     ]
   },
   {
-    "id": "moonshotai/Kimi-K2.6",
+    "id": "zai-org/GLM-5.3-Flash",
     "provider": "runcrate",
     "providerName": "Runcrate",
-    "displayName": "Kimi K2.6",
-    "family": "kimi",
-    "releaseDate": "2026-04-20",
-    "lastUpdated": "2026-04-20",
-    "knowledgeCutoff": "2025-01",
-    "contextWindow": 262144,
-    "maxOutputTokens": 16384,
+    "displayName": "GLM-5.3-Flash",
+    "family": "glm-flash",
+    "releaseDate": "2026-08-26",
+    "lastUpdated": "2026-08-26",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 131072,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -503,9 +503,9 @@
       ]
     },
     "pricing": {
-      "input": 0.7875,
-      "output": 3.675,
-      "cacheRead": 0.1575,
+      "input": 0.1575,
+      "output": 0.525,
+      "cacheRead": 0.0315,
       "currency": "USD",
       "per": 1000000
     },

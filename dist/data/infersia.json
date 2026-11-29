@@ -1,41 +1,39 @@
 [
   {
-    "id": "xiaomi/mimo-v2.6-pro",
+    "id": "tencent/hy4-preview",
     "provider": "infersia",
     "providerName": "Infersia",
-    "displayName": "MiMo-V2.6-Pro",
-    "family": "mimo-pro",
-    "releaseDate": "2026-09-22",
-    "lastUpdated": "2026-09-22",
+    "displayName": "Hy4 preview",
+    "family": "hy",
+    "releaseDate": "2026-08-28",
+    "lastUpdated": "2026-08-28",
     "knowledgeCutoff": null,
     "contextWindow": 1048576,
     "maxOutputTokens": 131072,
     "capabilities": {
       "tools": true,
-      "vision": true,
+      "vision": false,
       "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": true,
+      "attachment": false,
       "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text",
-        "image",
-        "video"
+        "text"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.6,
-      "output": 1.2,
-      "cacheRead": 0.005,
+      "input": 1.1,
+      "output": 3.3,
+      "cacheRead": 0.055,
       "currency": "USD",
       "per": 1000000
     },
@@ -98,6 +96,55 @@
     ]
   },
   {
+    "id": "xiaomi/mimo-v2.6-pro",
+    "provider": "infersia",
+    "providerName": "Infersia",
+    "displayName": "MiMo-V2.6-Pro",
+    "family": "mimo-pro",
+    "releaseDate": "2026-09-22",
+    "lastUpdated": "2026-09-22",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.6,
+      "output": 1.2,
+      "cacheRead": 0.005,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
     "id": "reflection/beam-1.0-501b-a23b",
     "provider": "infersia",
     "providerName": "Infersia",
@@ -132,54 +179,6 @@
       "input": 0.55,
       "output": 1.6,
       "cacheRead": 0.06,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "deepseek/deepseek-v4.1-flash-1017",
-    "provider": "infersia",
-    "providerName": "Infersia",
-    "displayName": "DeepSeek V4.1 Flash 1017",
-    "family": "deepseek-flash",
-    "releaseDate": "2026-10-17",
-    "lastUpdated": "2026-10-17",
-    "knowledgeCutoff": "2025-05",
-    "contextWindow": 1048576,
-    "maxOutputTokens": 393216,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.35,
-      "output": 1.25,
-      "cacheRead": 0.01,
       "currency": "USD",
       "per": 1000000
     },
@@ -242,40 +241,41 @@
     ]
   },
   {
-    "id": "tencent/hy4-preview",
+    "id": "deepseek/deepseek-v4.1-flash-1017",
     "provider": "infersia",
     "providerName": "Infersia",
-    "displayName": "Hy4 preview",
-    "family": "hy",
-    "releaseDate": "2026-08-28",
-    "lastUpdated": "2026-08-28",
-    "knowledgeCutoff": null,
+    "displayName": "DeepSeek V4.1 Flash 1017",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-10-17",
+    "lastUpdated": "2026-10-17",
+    "knowledgeCutoff": "2025-05",
     "contextWindow": 1048576,
-    "maxOutputTokens": 131072,
+    "maxOutputTokens": 393216,
     "capabilities": {
       "tools": true,
-      "vision": false,
+      "vision": true,
       "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
+      "attachment": true,
       "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 1.1,
-      "output": 3.3,
-      "cacheRead": 0.055,
+      "input": 0.35,
+      "output": 1.25,
+      "cacheRead": 0.01,
       "currency": "USD",
       "per": 1000000
     },

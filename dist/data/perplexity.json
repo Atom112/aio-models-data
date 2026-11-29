@@ -1,10 +1,10 @@
 [
   {
-    "id": "sonar-reasoning-pro",
+    "id": "sonar",
     "provider": "perplexity",
     "providerName": "Perplexity",
-    "displayName": "Sonar Reasoning Pro",
-    "family": "sonar-reasoning-pro",
+    "displayName": "Sonar",
+    "family": "sonar",
     "releaseDate": "2024-01-01",
     "lastUpdated": "2025-09-01",
     "knowledgeCutoff": "2025-09-01",
@@ -12,28 +12,27 @@
     "maxOutputTokens": 4096,
     "capabilities": {
       "tools": false,
-      "vision": true,
-      "reasoning": true,
+      "vision": false,
+      "reasoning": false,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
       "temperature": true,
-      "attachment": true,
+      "attachment": false,
       "structured_output": false,
       "open_weights": false
     },
     "modalities": {
       "input": [
-        "text",
-        "image"
+        "text"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 2,
-      "output": 8,
+      "input": 1,
+      "output": 1,
       "currency": "USD",
       "per": 1000000
     },
@@ -93,11 +92,11 @@
     ]
   },
   {
-    "id": "sonar",
+    "id": "sonar-reasoning-pro",
     "provider": "perplexity",
     "providerName": "Perplexity",
-    "displayName": "Sonar",
-    "family": "sonar",
+    "displayName": "Sonar Reasoning Pro",
+    "family": "sonar-reasoning-pro",
     "releaseDate": "2024-01-01",
     "lastUpdated": "2025-09-01",
     "knowledgeCutoff": "2025-09-01",
@@ -105,27 +104,28 @@
     "maxOutputTokens": 4096,
     "capabilities": {
       "tools": false,
-      "vision": false,
-      "reasoning": false,
+      "vision": true,
+      "reasoning": true,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
+      "attachment": true,
       "structured_output": false,
       "open_weights": false
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 1,
-      "output": 1,
+      "input": 2,
+      "output": 8,
       "currency": "USD",
       "per": 1000000
     },

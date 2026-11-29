@@ -1,94 +1,5 @@
 [
   {
-    "id": "mistralai/Mistral-Medium-3.5-128B",
-    "provider": "evroc",
-    "providerName": "evroc",
-    "displayName": "Mistral Medium 3.5",
-    "family": "mistral-medium",
-    "releaseDate": "2026-04-29",
-    "lastUpdated": "2026-04-29",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.725,
-      "output": 6.9,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "mistralai/Voxtral-Small-24B-2507",
-    "provider": "evroc",
-    "providerName": "evroc",
-    "displayName": "Voxtral Small 24B",
-    "family": "voxtral-transcribe",
-    "releaseDate": "2025-03-01",
-    "lastUpdated": "2025-03-01",
-    "knowledgeCutoff": null,
-    "contextWindow": 32000,
-    "maxOutputTokens": 32000,
-    "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "audio",
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": null,
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
     "id": "Qwen/Qwen3.6-35B-A3B",
     "provider": "evroc",
     "providerName": "evroc",
@@ -124,6 +35,52 @@
     "pricing": {
       "input": 0.345,
       "output": 1.38,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "Qwen/Qwen3-Reranker-4B",
+    "provider": "evroc",
+    "providerName": "evroc",
+    "displayName": "Qwen3 Reranker 4B",
+    "family": "qwen-reranker",
+    "releaseDate": "2025-07-30",
+    "lastUpdated": "2025-07-30",
+    "knowledgeCutoff": null,
+    "contextWindow": 32000,
+    "maxOutputTokens": 4096,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.0575,
+      "output": 0,
       "currency": "USD",
       "per": 1000000
     },
@@ -231,108 +188,16 @@
     ]
   },
   {
-    "id": "Qwen/Qwen3-Reranker-4B",
+    "id": "moonshotai/Kimi-K2.6",
     "provider": "evroc",
     "providerName": "evroc",
-    "displayName": "Qwen3 Reranker 4B",
-    "family": "qwen-reranker",
-    "releaseDate": "2025-07-30",
-    "lastUpdated": "2025-07-30",
-    "knowledgeCutoff": null,
-    "contextWindow": 32000,
-    "maxOutputTokens": 4096,
-    "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.0575,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "nvidia/Llama-3.3-70B-Instruct-FP8",
-    "provider": "evroc",
-    "providerName": "evroc",
-    "displayName": "Llama-3.3-70B-Instruct",
-    "family": "llama",
-    "releaseDate": "2024-12-06",
-    "lastUpdated": "2024-12-06",
-    "knowledgeCutoff": "2023-12",
-    "contextWindow": 128000,
-    "maxOutputTokens": 4096,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.15,
-      "output": 1.15,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "google/gemma-4-26B-A4B-it",
-    "provider": "evroc",
-    "providerName": "evroc",
-    "displayName": "Gemma 4 26B A4B IT",
-    "family": "gemma",
-    "releaseDate": "2026-04-02",
-    "lastUpdated": "2026-04-02",
-    "knowledgeCutoff": null,
+    "displayName": "Kimi K2.6",
+    "family": "kimi",
+    "releaseDate": "2026-04-20",
+    "lastUpdated": "2026-04-20",
+    "knowledgeCutoff": "2025-01",
     "contextWindow": 262144,
-    "maxOutputTokens": 32768,
+    "maxOutputTokens": 262144,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -348,15 +213,16 @@
     "modalities": {
       "input": [
         "text",
-        "image"
+        "image",
+        "video"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.144,
-      "output": 0.575,
+      "input": 1.4375,
+      "output": 5.75,
       "currency": "USD",
       "per": 1000000
     },
@@ -370,61 +236,20 @@
     ]
   },
   {
-    "id": "KBLab/kb-whisper-large",
+    "id": "intfloat/multilingual-e5-large-instruct",
     "provider": "evroc",
     "providerName": "evroc",
-    "displayName": "KB Whisper",
-    "family": "whisper",
-    "releaseDate": "2024-10-01",
-    "lastUpdated": "2024-10-01",
+    "displayName": "E5 Multi-Lingual Large Embeddings 0.6B",
+    "family": "text-embedding",
+    "releaseDate": "2024-06-01",
+    "lastUpdated": "2024-06-01",
     "knowledgeCutoff": null,
-    "contextWindow": 448,
-    "maxOutputTokens": 448,
+    "contextWindow": 512,
+    "maxOutputTokens": 512,
     "capabilities": {
       "tools": false,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": null,
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "openai/gpt-oss-120b",
-    "provider": "evroc",
-    "providerName": "evroc",
-    "displayName": "GPT OSS 120B",
-    "family": "gpt-oss",
-    "releaseDate": "2025-08-05",
-    "lastUpdated": "2025-08-05",
-    "knowledgeCutoff": "2024-06",
-    "contextWindow": 65536,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
       "vision": false,
-      "reasoning": true,
+      "reasoning": false,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
@@ -442,8 +267,8 @@
       ]
     },
     "pricing": {
-      "input": 0.23,
-      "output": 0.92,
+      "input": 0.114,
+      "output": 0.114,
       "currency": "USD",
       "per": 1000000
     },
@@ -549,26 +374,26 @@
     ]
   },
   {
-    "id": "zai-org/GLM-5.2",
+    "id": "openai/gpt-oss-120b",
     "provider": "evroc",
     "providerName": "evroc",
-    "displayName": "GLM-5.2",
-    "family": "glm",
-    "releaseDate": "2026-06-13",
-    "lastUpdated": "2026-06-13",
-    "knowledgeCutoff": null,
-    "contextWindow": 524288,
-    "maxOutputTokens": 131072,
+    "displayName": "GPT OSS 120B",
+    "family": "gpt-oss",
+    "releaseDate": "2025-08-05",
+    "lastUpdated": "2025-08-05",
+    "knowledgeCutoff": "2024-06",
+    "contextWindow": 65536,
+    "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
       "vision": false,
       "reasoning": true,
       "streaming": true,
-      "json_mode": true,
+      "json_mode": false,
       "system_prompt": true,
       "temperature": true,
       "attachment": false,
-      "structured_output": true,
+      "structured_output": false,
       "open_weights": true
     },
     "modalities": {
@@ -580,8 +405,55 @@
       ]
     },
     "pricing": {
-      "input": 1.4375,
-      "output": 5.75,
+      "input": 0.23,
+      "output": 0.92,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "google/gemma-4-26B-A4B-it",
+    "provider": "evroc",
+    "providerName": "evroc",
+    "displayName": "Gemma 4 26B A4B IT",
+    "family": "gemma",
+    "releaseDate": "2026-04-02",
+    "lastUpdated": "2026-04-02",
+    "knowledgeCutoff": null,
+    "contextWindow": 262144,
+    "maxOutputTokens": 32768,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.144,
+      "output": 0.575,
       "currency": "USD",
       "per": 1000000
     },
@@ -643,18 +515,105 @@
     ]
   },
   {
-    "id": "intfloat/multilingual-e5-large-instruct",
+    "id": "KBLab/kb-whisper-large",
     "provider": "evroc",
     "providerName": "evroc",
-    "displayName": "E5 Multi-Lingual Large Embeddings 0.6B",
-    "family": "text-embedding",
-    "releaseDate": "2024-06-01",
-    "lastUpdated": "2024-06-01",
+    "displayName": "KB Whisper",
+    "family": "whisper",
+    "releaseDate": "2024-10-01",
+    "lastUpdated": "2024-10-01",
     "knowledgeCutoff": null,
-    "contextWindow": 512,
-    "maxOutputTokens": 512,
+    "contextWindow": 448,
+    "maxOutputTokens": 448,
     "capabilities": {
       "tools": false,
+      "vision": true,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": null,
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "zai-org/GLM-5.2",
+    "provider": "evroc",
+    "providerName": "evroc",
+    "displayName": "GLM-5.2",
+    "family": "glm",
+    "releaseDate": "2026-06-13",
+    "lastUpdated": "2026-06-13",
+    "knowledgeCutoff": null,
+    "contextWindow": 524288,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1.4375,
+      "output": 5.75,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "nvidia/Llama-3.3-70B-Instruct-FP8",
+    "provider": "evroc",
+    "providerName": "evroc",
+    "displayName": "Llama-3.3-70B-Instruct",
+    "family": "llama",
+    "releaseDate": "2024-12-06",
+    "lastUpdated": "2024-12-06",
+    "knowledgeCutoff": "2023-12",
+    "contextWindow": 128000,
+    "maxOutputTokens": 4096,
+    "capabilities": {
+      "tools": true,
       "vision": false,
       "reasoning": false,
       "streaming": true,
@@ -674,8 +633,8 @@
       ]
     },
     "pricing": {
-      "input": 0.114,
-      "output": 0.114,
+      "input": 1.15,
+      "output": 1.15,
       "currency": "USD",
       "per": 1000000
     },
@@ -689,14 +648,56 @@
     ]
   },
   {
-    "id": "moonshotai/Kimi-K2.6",
+    "id": "mistralai/Voxtral-Small-24B-2507",
     "provider": "evroc",
     "providerName": "evroc",
-    "displayName": "Kimi K2.6",
-    "family": "kimi",
-    "releaseDate": "2026-04-20",
-    "lastUpdated": "2026-04-20",
-    "knowledgeCutoff": "2025-01",
+    "displayName": "Voxtral Small 24B",
+    "family": "voxtral-transcribe",
+    "releaseDate": "2025-03-01",
+    "lastUpdated": "2025-03-01",
+    "knowledgeCutoff": null,
+    "contextWindow": 32000,
+    "maxOutputTokens": 32000,
+    "capabilities": {
+      "tools": false,
+      "vision": true,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "audio",
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": null,
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "mistralai/Mistral-Medium-3.5-128B",
+    "provider": "evroc",
+    "providerName": "evroc",
+    "displayName": "Mistral Medium 3.5",
+    "family": "mistral-medium",
+    "releaseDate": "2026-04-28",
+    "lastUpdated": "2026-04-28",
+    "knowledgeCutoff": null,
     "contextWindow": 262144,
     "maxOutputTokens": 262144,
     "capabilities": {
@@ -714,16 +715,15 @@
     "modalities": {
       "input": [
         "text",
-        "image",
-        "video"
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 1.4375,
-      "output": 5.75,
+      "input": 1.725,
+      "output": 6.9,
       "currency": "USD",
       "per": 1000000
     },

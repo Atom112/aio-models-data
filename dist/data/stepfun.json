@@ -47,40 +47,82 @@
     ]
   },
   {
-    "id": "step-3.5-flash-2603",
+    "id": "stepaudio-2.5-asr",
     "provider": "stepfun",
     "providerName": "StepFun (China)",
-    "displayName": "Step 3.5 Flash 2603",
-    "family": "step-flash",
-    "releaseDate": "2026-04-02",
-    "lastUpdated": "2026-04-02",
-    "knowledgeCutoff": "2025-01",
-    "contextWindow": 256000,
-    "maxOutputTokens": 256000,
+    "displayName": "StepAudio 2.5 ASR",
+    "family": "step-asr",
+    "releaseDate": "2026-04-24",
+    "lastUpdated": "2026-07-02",
+    "knowledgeCutoff": null,
+    "contextWindow": 0,
+    "maxOutputTokens": 0,
     "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
+      "tools": false,
+      "vision": true,
+      "reasoning": false,
       "streaming": true,
-      "json_mode": true,
+      "json_mode": false,
       "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
+      "temperature": false,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": false
     },
     "modalities": {
       "input": [
+        "audio"
+      ],
+      "output": [
         "text"
+      ]
+    },
+    "pricing": null,
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "stepaudio-2.5-chat",
+    "provider": "stepfun",
+    "providerName": "StepFun (China)",
+    "displayName": "StepAudio 2.5 Chat",
+    "family": "step-audio",
+    "releaseDate": "2026-05-09",
+    "lastUpdated": "2026-05-09",
+    "knowledgeCutoff": null,
+    "contextWindow": 0,
+    "maxOutputTokens": 0,
+    "capabilities": {
+      "tools": false,
+      "vision": true,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "audio"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.10461,
-      "output": 0.31384,
-      "cacheRead": 0.02092,
+      "input": 1.9463,
+      "output": 4.7909,
+      "cacheRead": 0.44915,
       "currency": "USD",
       "per": 1000000
     },
@@ -135,27 +177,27 @@
     ]
   },
   {
-    "id": "step-3.7-flash",
+    "id": "step-1o-turbo-vision",
     "provider": "stepfun",
     "providerName": "StepFun (China)",
-    "displayName": "Step 3.7 Flash",
-    "family": "step-flash",
-    "releaseDate": "2026-05-29",
-    "lastUpdated": "2026-05-29",
-    "knowledgeCutoff": "2026-03-01",
-    "contextWindow": 256000,
-    "maxOutputTokens": 256000,
+    "displayName": "Step-1o Turbo Vision",
+    "family": "step-vision",
+    "releaseDate": "2025-01-21",
+    "lastUpdated": "2025-01-21",
+    "knowledgeCutoff": null,
+    "contextWindow": 32768,
+    "maxOutputTokens": 32768,
     "capabilities": {
       "tools": true,
       "vision": true,
-      "reasoning": true,
+      "reasoning": false,
       "streaming": true,
-      "json_mode": true,
+      "json_mode": false,
       "system_prompt": true,
       "temperature": true,
       "attachment": true,
-      "structured_output": true,
-      "open_weights": true
+      "structured_output": false,
+      "open_weights": false
     },
     "modalities": {
       "input": [
@@ -168,9 +210,9 @@
       ]
     },
     "pricing": {
-      "input": 0.20175,
-      "output": 1.21052,
-      "cacheRead": 0.04035,
+      "input": 0.37429,
+      "output": 1.1977,
+      "cacheRead": 0.074858,
       "currency": "USD",
       "per": 1000000
     },
@@ -233,37 +275,92 @@
     ]
   },
   {
-    "id": "stepaudio-2.5-asr",
+    "id": "step-3.7-flash",
     "provider": "stepfun",
     "providerName": "StepFun (China)",
-    "displayName": "StepAudio 2.5 ASR",
-    "family": "step-asr",
-    "releaseDate": "2026-04-24",
-    "lastUpdated": "2026-07-02",
-    "knowledgeCutoff": null,
-    "contextWindow": 0,
-    "maxOutputTokens": 0,
+    "displayName": "Step 3.7 Flash",
+    "family": "step-flash",
+    "releaseDate": "2026-05-29",
+    "lastUpdated": "2026-05-29",
+    "knowledgeCutoff": "2026-03-01",
+    "contextWindow": 256000,
+    "maxOutputTokens": 256000,
     "capabilities": {
-      "tools": false,
+      "tools": true,
       "vision": true,
-      "reasoning": false,
+      "reasoning": true,
       "streaming": true,
-      "json_mode": false,
+      "json_mode": true,
       "system_prompt": true,
-      "temperature": false,
+      "temperature": true,
       "attachment": true,
-      "structured_output": false,
-      "open_weights": false
+      "structured_output": true,
+      "open_weights": true
     },
     "modalities": {
       "input": [
-        "audio"
+        "text",
+        "image",
+        "video"
       ],
       "output": [
         "text"
       ]
     },
-    "pricing": null,
+    "pricing": {
+      "input": 0.20175,
+      "output": 1.21052,
+      "cacheRead": 0.04035,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "step-3.5-flash-2603",
+    "provider": "stepfun",
+    "providerName": "StepFun (China)",
+    "displayName": "Step 3.5 Flash 2603",
+    "family": "step-flash",
+    "releaseDate": "2026-04-02",
+    "lastUpdated": "2026-04-02",
+    "knowledgeCutoff": "2025-01",
+    "contextWindow": 256000,
+    "maxOutputTokens": 256000,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.10461,
+      "output": 0.31384,
+      "cacheRead": 0.02092,
+      "currency": "USD",
+      "per": 1000000
+    },
     "status": "active",
     "deprecationDate": null,
     "replacedBy": null,

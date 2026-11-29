@@ -50,54 +50,6 @@
     ]
   },
   {
-    "id": "deepseek-ocr-2",
-    "provider": "privatemode-ai",
-    "providerName": "Privatemode AI",
-    "displayName": "DeepSeek OCR 2",
-    "family": "deepseek-ocr",
-    "releaseDate": "2026-01-27",
-    "lastUpdated": "2026-01-27",
-    "knowledgeCutoff": null,
-    "contextWindow": 8192,
-    "maxOutputTokens": 8192,
-    "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.8897,
-      "output": 1.4675,
-      "cacheRead": 0.0924,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "beta",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
     "id": "glm-5.3",
     "provider": "privatemode-ai",
     "providerName": "Privatemode AI",
@@ -132,6 +84,54 @@
       "input": 1.791,
       "output": 6.6326,
       "cacheRead": 0.1733,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "glm-5.3-flash",
+    "provider": "privatemode-ai",
+    "providerName": "Privatemode AI",
+    "displayName": "GLM-5.3-Flash",
+    "family": "glm-flash",
+    "releaseDate": "2026-08-26",
+    "lastUpdated": "2026-08-26",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.2311,
+      "output": 0.7511,
+      "cacheRead": 0.0578,
       "currency": "USD",
       "per": 1000000
     },
@@ -193,16 +193,16 @@
     ]
   },
   {
-    "id": "glm-5.3-flash",
+    "id": "kimi-latest",
     "provider": "privatemode-ai",
     "providerName": "Privatemode AI",
-    "displayName": "GLM-5.3-Flash",
-    "family": "glm-flash",
-    "releaseDate": "2026-08-26",
-    "lastUpdated": "2026-08-26",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 131072,
+    "displayName": "Kimi",
+    "family": "kimi",
+    "releaseDate": "2026-04-20",
+    "lastUpdated": "2026-04-20",
+    "knowledgeCutoff": "2025-01",
+    "contextWindow": 256000,
+    "maxOutputTokens": 256000,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -225,9 +225,106 @@
       ]
     },
     "pricing": {
-      "input": 0.2311,
-      "output": 0.7511,
-      "cacheRead": 0.0578,
+      "input": 1.791,
+      "output": 8.9436,
+      "cacheRead": 0.1733,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "deprecated",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [
+      "Kimi (latest)"
+    ],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "glm-latest",
+    "provider": "privatemode-ai",
+    "providerName": "Privatemode AI",
+    "displayName": "GLM",
+    "family": "glm",
+    "releaseDate": "2026-08-14",
+    "lastUpdated": "2026-08-14",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1.791,
+      "output": 6.6326,
+      "cacheRead": 0.1733,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [
+      "GLM (latest)"
+    ],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "voxtral-mini-3b",
+    "provider": "privatemode-ai",
+    "providerName": "Privatemode AI",
+    "displayName": "Voxtral Mini 3B",
+    "family": "voxtral-mini",
+    "releaseDate": "2025-07-15",
+    "lastUpdated": "2025-07-15",
+    "knowledgeCutoff": null,
+    "contextWindow": 32000,
+    "maxOutputTokens": 32000,
+    "capabilities": {
+      "tools": false,
+      "vision": true,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.00462,
+      "output": 0,
       "currency": "USD",
       "per": 1000000
     },
@@ -287,63 +384,16 @@
     ]
   },
   {
-    "id": "gpt-oss-120b",
+    "id": "deepseek-ocr-2",
     "provider": "privatemode-ai",
     "providerName": "Privatemode AI",
-    "displayName": "gpt-oss-120b",
-    "family": "gpt-oss",
-    "releaseDate": "2025-08-05",
-    "lastUpdated": "2025-08-05",
-    "knowledgeCutoff": "2024-06",
-    "contextWindow": 128000,
-    "maxOutputTokens": 128000,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.2311,
-      "output": 0.7511,
-      "cacheRead": 0.0462,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "voxtral-mini-3b",
-    "provider": "privatemode-ai",
-    "providerName": "Privatemode AI",
-    "displayName": "Voxtral Mini 3B",
-    "family": "voxtral-mini",
-    "releaseDate": "2025-07-15",
-    "lastUpdated": "2025-07-15",
+    "displayName": "DeepSeek OCR 2",
+    "family": "deepseek-ocr",
+    "releaseDate": "2026-01-27",
+    "lastUpdated": "2026-01-27",
     "knowledgeCutoff": null,
-    "contextWindow": 32000,
-    "maxOutputTokens": 32000,
+    "contextWindow": 8192,
+    "maxOutputTokens": 8192,
     "capabilities": {
       "tools": false,
       "vision": true,
@@ -358,71 +408,24 @@
     },
     "modalities": {
       "input": [
-        "audio"
+        "text",
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.00462,
-      "output": 0,
+      "input": 0.8897,
+      "output": 1.4675,
+      "cacheRead": 0.0924,
       "currency": "USD",
       "per": 1000000
     },
-    "status": "active",
+    "status": "beta",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "glm-latest",
-    "provider": "privatemode-ai",
-    "providerName": "Privatemode AI",
-    "displayName": "GLM",
-    "family": "glm",
-    "releaseDate": "2026-08-14",
-    "lastUpdated": "2026-08-14",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.791,
-      "output": 6.6326,
-      "cacheRead": 0.1733,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [
-      "GLM (latest)"
-    ],
     "isAggregator": true,
     "sources": [
       "models.dev"
@@ -475,50 +478,47 @@
     ]
   },
   {
-    "id": "kimi-latest",
+    "id": "gpt-oss-120b",
     "provider": "privatemode-ai",
     "providerName": "Privatemode AI",
-    "displayName": "Kimi",
-    "family": "kimi",
-    "releaseDate": "2026-04-20",
-    "lastUpdated": "2026-04-20",
-    "knowledgeCutoff": "2025-01",
-    "contextWindow": 256000,
-    "maxOutputTokens": 256000,
+    "displayName": "gpt-oss-120b",
+    "family": "gpt-oss",
+    "releaseDate": "2025-08-05",
+    "lastUpdated": "2025-08-05",
+    "knowledgeCutoff": "2024-06",
+    "contextWindow": 128000,
+    "maxOutputTokens": 128000,
     "capabilities": {
       "tools": true,
-      "vision": true,
+      "vision": false,
       "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": true,
+      "attachment": false,
       "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text",
-        "image"
+        "text"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 1.791,
-      "output": 8.9436,
-      "cacheRead": 0.1733,
+      "input": 0.2311,
+      "output": 0.7511,
+      "cacheRead": 0.0462,
       "currency": "USD",
       "per": 1000000
     },
-    "status": "deprecated",
+    "status": "active",
     "deprecationDate": null,
     "replacedBy": null,
-    "aliases": [
-      "Kimi (latest)"
-    ],
+    "aliases": [],
     "isAggregator": true,
     "sources": [
       "models.dev"
