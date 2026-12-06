@@ -1,91 +1,42 @@
 [
   {
-    "id": "Qwen/Qwen3.8-27B-FP8",
+    "id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
     "provider": "berget",
     "providerName": "Berget.AI",
-    "displayName": "Qwen3.8 27B",
-    "family": "qwen",
-    "releaseDate": "2026-08-14",
-    "lastUpdated": "2026-08-14",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 65536,
+    "displayName": "Mistral Small 3.2 24B Instruct 2506",
+    "family": "mistral-small",
+    "releaseDate": "2025-06-20",
+    "lastUpdated": "2025-06-20",
+    "knowledgeCutoff": "2025-09",
+    "contextWindow": 32000,
+    "maxOutputTokens": 8192,
     "capabilities": {
       "tools": true,
-      "vision": true,
+      "vision": false,
       "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": true,
+      "attachment": false,
       "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text",
-        "image"
+        "text"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.46,
-      "output": 3.48,
+      "input": 0.33645,
+      "output": 0.33645,
       "currency": "USD",
       "per": 1000000
     },
     "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "moonshotai/Kimi-K3",
-    "provider": "berget",
-    "providerName": "Berget.AI",
-    "displayName": "Kimi K3",
-    "family": "kimi",
-    "releaseDate": "2026-07-16",
-    "lastUpdated": "2026-07-16",
-    "knowledgeCutoff": null,
-    "contextWindow": 327680,
-    "maxOutputTokens": 32768,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 3.3645,
-      "output": 16.8225,
-      "cacheRead": 1.00935,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "deprecated",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],
@@ -130,55 +81,6 @@
       "input": 3.2967,
       "output": 10.989,
       "cacheRead": 0.98901,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "google/gemma-4-31B-it",
-    "provider": "berget",
-    "providerName": "Berget.AI",
-    "displayName": "Gemma 4 31B Instruct",
-    "family": "gemma",
-    "releaseDate": "2026-04-02",
-    "lastUpdated": "2026-04-02",
-    "knowledgeCutoff": "2025-12",
-    "contextWindow": 128000,
-    "maxOutputTokens": 8192,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "audio",
-        "image",
-        "text",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.280375,
-      "output": 0.56075,
       "currency": "USD",
       "per": 1000000
     },
@@ -240,85 +142,42 @@
     ]
   },
   {
-    "id": "zai-org/GLM-5.2",
+    "id": "google/gemma-4-31B-it",
     "provider": "berget",
     "providerName": "Berget.AI",
-    "displayName": "GLM-5.2",
-    "family": "glm",
-    "releaseDate": "2026-06-13",
-    "lastUpdated": "2026-06-13",
-    "knowledgeCutoff": null,
-    "contextWindow": 524288,
-    "maxOutputTokens": 32768,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.54,
-      "output": 4.84,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "deprecated",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
-    "provider": "berget",
-    "providerName": "Berget.AI",
-    "displayName": "Mistral Small 3.2 24B Instruct 2506",
-    "family": "mistral-small",
-    "releaseDate": "2025-06-20",
-    "lastUpdated": "2025-06-20",
-    "knowledgeCutoff": "2025-09",
-    "contextWindow": 32000,
+    "displayName": "Gemma 4 31B Instruct",
+    "family": "gemma",
+    "releaseDate": "2026-04-02",
+    "lastUpdated": "2026-04-02",
+    "knowledgeCutoff": "2025-12",
+    "contextWindow": 128000,
     "maxOutputTokens": 8192,
     "capabilities": {
       "tools": true,
-      "vision": false,
+      "vision": true,
       "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
+      "attachment": true,
       "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text"
+        "audio",
+        "image",
+        "text",
+        "video"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.33645,
-      "output": 0.33645,
+      "input": 0.280375,
+      "output": 0.56075,
       "currency": "USD",
       "per": 1000000
     },

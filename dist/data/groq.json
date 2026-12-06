@@ -1,5 +1,51 @@
 [
   {
+    "id": "llama-3.1-8b-instant",
+    "provider": "groq",
+    "providerName": "Groq",
+    "displayName": "Llama 3.1 8B",
+    "family": "llama",
+    "releaseDate": "2024-07-23",
+    "lastUpdated": "2024-07-23",
+    "knowledgeCutoff": "2023-12",
+    "contextWindow": 131072,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.05,
+      "output": 0.08,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "deprecated",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": false,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
     "id": "allam-2-7b",
     "provider": "groq",
     "providerName": "Groq",
@@ -133,52 +179,6 @@
     ]
   },
   {
-    "id": "llama-3.1-8b-instant",
-    "provider": "groq",
-    "providerName": "Groq",
-    "displayName": "Llama 3.1 8B",
-    "family": "llama",
-    "releaseDate": "2024-07-23",
-    "lastUpdated": "2024-07-23",
-    "knowledgeCutoff": "2023-12",
-    "contextWindow": 131072,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.05,
-      "output": 0.08,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "deprecated",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": false,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
     "id": "whisper-large-v3",
     "provider": "groq",
     "providerName": "Groq",
@@ -211,47 +211,6 @@
     },
     "pricing": null,
     "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": false,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "canopylabs/orpheus-v1-english",
-    "provider": "groq",
-    "providerName": "Groq",
-    "displayName": "Canopy Labs Orpheus V1 English",
-    "family": "orpheus",
-    "releaseDate": "2025-12-19",
-    "lastUpdated": "2025-12-19",
-    "knowledgeCutoff": null,
-    "contextWindow": 4000,
-    "maxOutputTokens": 50000,
-    "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "audio"
-      ]
-    },
-    "pricing": null,
-    "status": "beta",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],
@@ -302,10 +261,51 @@
     ]
   },
   {
-    "id": "openai/gpt-oss-20b",
+    "id": "canopylabs/orpheus-v1-english",
     "provider": "groq",
     "providerName": "Groq",
-    "displayName": "GPT OSS 20B",
+    "displayName": "Canopy Labs Orpheus V1 English",
+    "family": "orpheus",
+    "releaseDate": "2025-12-19",
+    "lastUpdated": "2025-12-19",
+    "knowledgeCutoff": null,
+    "contextWindow": 4000,
+    "maxOutputTokens": 50000,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": false,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "audio"
+      ]
+    },
+    "pricing": null,
+    "status": "beta",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": false,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "openai/gpt-oss-120b",
+    "provider": "groq",
+    "providerName": "Groq",
+    "displayName": "GPT OSS 120B",
     "family": "gpt-oss",
     "releaseDate": "2025-08-05",
     "lastUpdated": "2025-08-05",
@@ -333,9 +333,9 @@
       ]
     },
     "pricing": {
-      "input": 0.075,
-      "output": 0.3,
-      "cacheRead": 0.0375,
+      "input": 0.33,
+      "output": 0.71,
+      "cacheRead": 0.17,
       "currency": "USD",
       "per": 1000000
     },
@@ -380,9 +380,9 @@
       ]
     },
     "pricing": {
-      "input": 0.075,
-      "output": 0.3,
-      "cacheRead": 0.0375,
+      "input": 0.17,
+      "output": 0.36,
+      "cacheRead": 0.09,
       "currency": "USD",
       "per": 1000000
     },
@@ -396,10 +396,10 @@
     ]
   },
   {
-    "id": "openai/gpt-oss-120b",
+    "id": "openai/gpt-oss-20b",
     "provider": "groq",
     "providerName": "Groq",
-    "displayName": "GPT OSS 120B",
+    "displayName": "GPT OSS 20B",
     "family": "gpt-oss",
     "releaseDate": "2025-08-05",
     "lastUpdated": "2025-08-05",
@@ -427,9 +427,9 @@
       ]
     },
     "pricing": {
-      "input": 0.15,
-      "output": 0.6,
-      "cacheRead": 0.075,
+      "input": 0.17,
+      "output": 0.36,
+      "cacheRead": 0.09,
       "currency": "USD",
       "per": 1000000
     },
@@ -573,54 +573,6 @@
       "per": 1000000
     },
     "status": "beta",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": false,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen/qwen3.6-27b",
-    "provider": "groq",
-    "providerName": "Groq",
-    "displayName": "Qwen3.6 27B",
-    "family": "qwen",
-    "releaseDate": "2026-04-22",
-    "lastUpdated": "2026-04-22",
-    "knowledgeCutoff": null,
-    "contextWindow": 131072,
-    "maxOutputTokens": 16384,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.6,
-      "output": 3,
-      "cacheRead": 0.3,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "deprecated",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],

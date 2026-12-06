@@ -1,25 +1,25 @@
 [
   {
-    "id": "ambient/small",
+    "id": "minimax/minimax-m3",
     "provider": "ambient",
     "providerName": "Ambient",
-    "displayName": "Ambient Small",
-    "family": null,
-    "releaseDate": "2026-10-13",
-    "lastUpdated": "2026-10-13",
+    "displayName": "MiniMax-M3",
+    "family": "minimax-m",
+    "releaseDate": "2026-06-01",
+    "lastUpdated": "2026-06-01",
     "knowledgeCutoff": null,
-    "contextWindow": 101072,
-    "maxOutputTokens": 101072,
+    "contextWindow": 131072,
+    "maxOutputTokens": 131072,
     "capabilities": {
       "tools": true,
       "vision": false,
-      "reasoning": false,
+      "reasoning": true,
       "streaming": true,
-      "json_mode": false,
+      "json_mode": true,
       "system_prompt": true,
       "temperature": true,
       "attachment": false,
-      "structured_output": false,
+      "structured_output": true,
       "open_weights": true
     },
     "modalities": {
@@ -31,9 +31,9 @@
       ]
     },
     "pricing": {
-      "input": 0.001,
-      "output": 0.001,
-      "cacheRead": 0,
+      "input": 0.23,
+      "output": 0.96,
+      "cacheRead": 0.05,
       "cacheWrite": 0,
       "currency": "USD",
       "per": 1000000
@@ -48,16 +48,16 @@
     ]
   },
   {
-    "id": "ambient/large",
+    "id": "deepseek/deepseek-v4.1-flash-1017",
     "provider": "ambient",
     "providerName": "Ambient",
-    "displayName": "Ambient Large",
-    "family": "glm",
-    "releaseDate": "2026-06-13",
-    "lastUpdated": "2026-06-13",
-    "knowledgeCutoff": null,
+    "displayName": "DeepSeek V4.1 Flash 1017",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-10-17",
+    "lastUpdated": "2026-10-17",
+    "knowledgeCutoff": "2025-05",
     "contextWindow": 1048576,
-    "maxOutputTokens": 202752,
+    "maxOutputTokens": 384000,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -96,16 +96,16 @@
     ]
   },
   {
-    "id": "z-ai/glm-5.2",
+    "id": "ambient/large",
     "provider": "ambient",
     "providerName": "Ambient",
-    "displayName": "GLM-5.2",
-    "family": "glm",
-    "releaseDate": "2026-06-13",
-    "lastUpdated": "2026-06-13",
-    "knowledgeCutoff": null,
-    "contextWindow": 202752,
-    "maxOutputTokens": 202752,
+    "displayName": "Ambient Large",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-10-17",
+    "lastUpdated": "2026-10-17",
+    "knowledgeCutoff": "2025-05",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 384000,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -127,9 +127,9 @@
       ]
     },
     "pricing": {
-      "input": 0.6,
-      "output": 2,
-      "cacheRead": 0.15,
+      "input": 0.045,
+      "output": 0.25,
+      "cacheRead": 0.0025,
       "cacheWrite": 0,
       "currency": "USD",
       "per": 1000000
@@ -144,40 +144,41 @@
     ]
   },
   {
-    "id": "unsloth/qwen3.8-27b-gguf",
+    "id": "ambient/small",
     "provider": "ambient",
     "providerName": "Ambient",
-    "displayName": "qwen3.8-27b-4q",
-    "family": "unsloth",
-    "releaseDate": "2026-10-13",
-    "lastUpdated": "2026-10-13",
+    "displayName": "Ambient Small",
+    "family": "qwen",
+    "releaseDate": "2026-04-17",
+    "lastUpdated": "2026-04-17",
     "knowledgeCutoff": null,
-    "contextWindow": 101072,
-    "maxOutputTokens": 101072,
+    "contextWindow": 262144,
+    "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
-      "vision": false,
-      "reasoning": false,
+      "vision": true,
+      "reasoning": true,
       "streaming": true,
-      "json_mode": false,
+      "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
-      "structured_output": false,
+      "attachment": true,
+      "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.001,
-      "output": 0.001,
-      "cacheRead": 0,
+      "input": 0.1,
+      "output": 0.88,
+      "cacheRead": 0.04,
       "cacheWrite": 0,
       "currency": "USD",
       "per": 1000000
@@ -232,102 +233,6 @@
       "per": 1000000
     },
     "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "minimax/minimax-m3",
-    "provider": "ambient",
-    "providerName": "Ambient",
-    "displayName": "MiniMax-M3",
-    "family": "minimax-m",
-    "releaseDate": "2026-06-01",
-    "lastUpdated": "2026-06-01",
-    "knowledgeCutoff": null,
-    "contextWindow": 131072,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.23,
-      "output": 0.96,
-      "cacheRead": 0.05,
-      "cacheWrite": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "zai-org/GLM-5.2-FP8",
-    "provider": "ambient",
-    "providerName": "Ambient",
-    "displayName": "GLM-5.2",
-    "family": "glm",
-    "releaseDate": "2026-06-13",
-    "lastUpdated": "2026-06-13",
-    "knowledgeCutoff": null,
-    "contextWindow": 202752,
-    "maxOutputTokens": 202752,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.2,
-      "output": 4.2,
-      "cacheRead": 0.26,
-      "cacheWrite": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "deprecated",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],
@@ -394,7 +299,7 @@
     "lastUpdated": "2026-04-17",
     "knowledgeCutoff": null,
     "contextWindow": 262144,
-    "maxOutputTokens": 262144,
+    "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -420,55 +325,6 @@
       "input": 0.1,
       "output": 0.88,
       "cacheRead": 0.04,
-      "cacheWrite": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen/qwen3.8-27b",
-    "provider": "ambient",
-    "providerName": "Ambient",
-    "displayName": "Qwen3.8 27B",
-    "family": "qwen",
-    "releaseDate": "2026-08-14",
-    "lastUpdated": "2026-08-14",
-    "knowledgeCutoff": null,
-    "contextWindow": 32768,
-    "maxOutputTokens": 8192,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.32,
-      "output": 3.2,
-      "cacheRead": 0.16,
       "cacheWrite": 0,
       "currency": "USD",
       "per": 1000000
@@ -531,40 +387,41 @@
     ]
   },
   {
-    "id": "deepseek/deepseek-v4.1-flash-1017",
+    "id": "qwen/qwen3.8-27b",
     "provider": "ambient",
     "providerName": "Ambient",
-    "displayName": "DeepSeek V4.1 Flash 1017",
-    "family": "deepseek-flash",
-    "releaseDate": "2026-10-17",
-    "lastUpdated": "2026-10-17",
-    "knowledgeCutoff": "2025-05",
-    "contextWindow": 1048576,
-    "maxOutputTokens": 384000,
+    "displayName": "Qwen3.8 27B",
+    "family": "qwen",
+    "releaseDate": "2026-08-14",
+    "lastUpdated": "2026-08-14",
+    "knowledgeCutoff": null,
+    "contextWindow": 32768,
+    "maxOutputTokens": 8192,
     "capabilities": {
       "tools": true,
-      "vision": false,
+      "vision": true,
       "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
+      "attachment": true,
       "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.045,
-      "output": 0.25,
-      "cacheRead": 0.0025,
+      "input": 0.32,
+      "output": 3.2,
+      "cacheRead": 0.16,
       "cacheWrite": 0,
       "currency": "USD",
       "per": 1000000

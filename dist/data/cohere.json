@@ -1,25 +1,66 @@
 [
   {
-    "id": "command-a-03-2025",
+    "id": "tiny-aya-earth",
     "provider": "cohere",
     "providerName": "Cohere",
-    "displayName": "Command A",
-    "family": "command-a",
-    "releaseDate": "2025-03-13",
-    "lastUpdated": "2025-03-13",
-    "knowledgeCutoff": "2024-06-01",
-    "contextWindow": 256000,
+    "displayName": "Tiny Aya Earth",
+    "family": "aya-tiny",
+    "releaseDate": "2026-02-17",
+    "lastUpdated": "2026-02-17",
+    "knowledgeCutoff": null,
+    "contextWindow": 8000,
     "maxOutputTokens": 8000,
     "capabilities": {
       "tools": true,
       "vision": false,
       "reasoning": false,
       "streaming": true,
-      "json_mode": true,
+      "json_mode": false,
       "system_prompt": true,
       "temperature": true,
       "attachment": false,
-      "structured_output": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": null,
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": false,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "north-small-translate-09-2026",
+    "provider": "cohere",
+    "providerName": "Cohere",
+    "displayName": "North Small Translate",
+    "family": "north-small",
+    "releaseDate": "2026-09-09",
+    "lastUpdated": "2026-09-09",
+    "knowledgeCutoff": null,
+    "contextWindow": 32768,
+    "maxOutputTokens": 16000,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
       "open_weights": true
     },
     "modalities": {
@@ -31,53 +72,11 @@
       ]
     },
     "pricing": {
-      "input": 2.5,
-      "output": 10,
+      "input": 0,
+      "output": 0,
       "currency": "USD",
       "per": 1000000
     },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": false,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "c4ai-aya-vision-32b",
-    "provider": "cohere",
-    "providerName": "Cohere",
-    "displayName": "Aya Vision 32B",
-    "family": "aya-vision",
-    "releaseDate": "2025-03-04",
-    "lastUpdated": "2025-05-14",
-    "knowledgeCutoff": null,
-    "contextWindow": 16000,
-    "maxOutputTokens": 4000,
-    "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": null,
     "status": "active",
     "deprecationDate": null,
     "replacedBy": null,
@@ -124,227 +123,6 @@
       "currency": "USD",
       "per": 1000000
     },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": false,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "command-a-reasoning-08-2025",
-    "provider": "cohere",
-    "providerName": "Cohere",
-    "displayName": "Command A Reasoning",
-    "family": "command-a",
-    "releaseDate": "2025-08-21",
-    "lastUpdated": "2025-08-21",
-    "knowledgeCutoff": "2024-06-01",
-    "contextWindow": 256000,
-    "maxOutputTokens": 32000,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 2.5,
-      "output": 10,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": false,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "command-r7b-arabic-02-2025",
-    "provider": "cohere",
-    "providerName": "Cohere",
-    "displayName": "Command R7B Arabic",
-    "family": "command-r",
-    "releaseDate": "2025-02-27",
-    "lastUpdated": "2025-02-27",
-    "knowledgeCutoff": "2024-06-01",
-    "contextWindow": 128000,
-    "maxOutputTokens": 4000,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.0375,
-      "output": 0.15,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": false,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "tiny-aya-earth",
-    "provider": "cohere",
-    "providerName": "Cohere",
-    "displayName": "Tiny Aya Earth",
-    "family": "aya-tiny",
-    "releaseDate": "2026-02-17",
-    "lastUpdated": "2026-02-17",
-    "knowledgeCutoff": null,
-    "contextWindow": 8000,
-    "maxOutputTokens": 8000,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": null,
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": false,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "command-a-plus-05-2026",
-    "provider": "cohere",
-    "providerName": "Cohere",
-    "displayName": "Command A Plus",
-    "family": "command-a-plus",
-    "releaseDate": "2026-05-20",
-    "lastUpdated": "2026-06-09",
-    "knowledgeCutoff": "2025-04-01",
-    "contextWindow": 128000,
-    "maxOutputTokens": 64000,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": false,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "tiny-aya-water",
-    "provider": "cohere",
-    "providerName": "Cohere",
-    "displayName": "Tiny Aya Water",
-    "family": "aya-tiny",
-    "releaseDate": "2026-02-17",
-    "lastUpdated": "2026-02-17",
-    "knowledgeCutoff": null,
-    "contextWindow": 8000,
-    "maxOutputTokens": 8000,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": null,
     "status": "active",
     "deprecationDate": null,
     "replacedBy": null,
@@ -442,32 +220,31 @@
     ]
   },
   {
-    "id": "command-a-vision-07-2025",
+    "id": "command-a-03-2025",
     "provider": "cohere",
     "providerName": "Cohere",
-    "displayName": "Command A Vision",
+    "displayName": "Command A",
     "family": "command-a",
-    "releaseDate": "2025-07-31",
-    "lastUpdated": "2025-07-31",
+    "releaseDate": "2025-03-13",
+    "lastUpdated": "2025-03-13",
     "knowledgeCutoff": "2024-06-01",
-    "contextWindow": 128000,
+    "contextWindow": 256000,
     "maxOutputTokens": 8000,
     "capabilities": {
-      "tools": false,
-      "vision": true,
+      "tools": true,
+      "vision": false,
       "reasoning": false,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": true,
+      "attachment": false,
       "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text",
-        "image"
+        "text"
       ],
       "output": [
         "text"
@@ -489,20 +266,112 @@
     ]
   },
   {
-    "id": "north-small-translate-09-2026",
+    "id": "command-a-translate-08-2025",
     "provider": "cohere",
     "providerName": "Cohere",
-    "displayName": "North Small Translate",
-    "family": "north-small",
-    "releaseDate": "2026-09-09",
-    "lastUpdated": "2026-09-09",
-    "knowledgeCutoff": null,
-    "contextWindow": 32768,
-    "maxOutputTokens": 16000,
+    "displayName": "Command A Translate",
+    "family": "command-a",
+    "releaseDate": "2025-08-28",
+    "lastUpdated": "2025-08-28",
+    "knowledgeCutoff": "2024-06-01",
+    "contextWindow": 8000,
+    "maxOutputTokens": 8000,
     "capabilities": {
-      "tools": false,
+      "tools": true,
       "vision": false,
       "reasoning": false,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 2.5,
+      "output": 10,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": false,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "command-r7b-12-2024",
+    "provider": "cohere",
+    "providerName": "Cohere",
+    "displayName": "Command R7B",
+    "family": "command-r",
+    "releaseDate": "2024-12-13",
+    "lastUpdated": "2024-12-13",
+    "knowledgeCutoff": "2024-06-01",
+    "contextWindow": 128000,
+    "maxOutputTokens": 4000,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.0375,
+      "output": 0.15,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": false,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "north-mini-code-1.0",
+    "provider": "cohere",
+    "providerName": "Cohere",
+    "displayName": "North Mini Code",
+    "family": "north-mini",
+    "releaseDate": "2026-06-09",
+    "lastUpdated": "2026-06-09",
+    "knowledgeCutoff": "2025-09-23",
+    "contextWindow": 256000,
+    "maxOutputTokens": 64000,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
@@ -522,6 +391,98 @@
     "pricing": {
       "input": 0,
       "output": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": false,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "command-a-reasoning-08-2025",
+    "provider": "cohere",
+    "providerName": "Cohere",
+    "displayName": "Command A Reasoning",
+    "family": "command-a",
+    "releaseDate": "2025-08-21",
+    "lastUpdated": "2025-08-21",
+    "knowledgeCutoff": "2024-06-01",
+    "contextWindow": 256000,
+    "maxOutputTokens": 32000,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 2.5,
+      "output": 10,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": false,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "command-r7b-arabic-02-2025",
+    "provider": "cohere",
+    "providerName": "Cohere",
+    "displayName": "Command R7B Arabic",
+    "family": "command-r",
+    "releaseDate": "2025-02-27",
+    "lastUpdated": "2025-02-27",
+    "knowledgeCutoff": "2024-06-01",
+    "contextWindow": 128000,
+    "maxOutputTokens": 4000,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.0375,
+      "output": 0.15,
       "currency": "USD",
       "per": 1000000
     },
@@ -673,39 +634,40 @@
     ]
   },
   {
-    "id": "command-a-translate-08-2025",
+    "id": "command-a-plus-05-2026",
     "provider": "cohere",
     "providerName": "Cohere",
-    "displayName": "Command A Translate",
-    "family": "command-a",
-    "releaseDate": "2025-08-28",
-    "lastUpdated": "2025-08-28",
-    "knowledgeCutoff": "2024-06-01",
-    "contextWindow": 8000,
-    "maxOutputTokens": 8000,
+    "displayName": "Command A Plus",
+    "family": "command-a-plus",
+    "releaseDate": "2026-05-20",
+    "lastUpdated": "2026-06-09",
+    "knowledgeCutoff": "2025-04-01",
+    "contextWindow": 128000,
+    "maxOutputTokens": 64000,
     "capabilities": {
       "tools": true,
-      "vision": false,
-      "reasoning": false,
+      "vision": true,
+      "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
+      "attachment": true,
       "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 2.5,
-      "output": 10,
+      "input": 0,
+      "output": 0,
       "currency": "USD",
       "per": 1000000
     },
@@ -719,26 +681,68 @@
     ]
   },
   {
-    "id": "command-r7b-12-2024",
+    "id": "c4ai-aya-vision-32b",
     "provider": "cohere",
     "providerName": "Cohere",
-    "displayName": "Command R7B",
-    "family": "command-r",
-    "releaseDate": "2024-12-13",
-    "lastUpdated": "2024-12-13",
-    "knowledgeCutoff": "2024-06-01",
-    "contextWindow": 128000,
+    "displayName": "Aya Vision 32B",
+    "family": "aya-vision",
+    "releaseDate": "2025-03-04",
+    "lastUpdated": "2025-05-14",
+    "knowledgeCutoff": null,
+    "contextWindow": 16000,
     "maxOutputTokens": 4000,
+    "capabilities": {
+      "tools": false,
+      "vision": true,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": null,
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": false,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "tiny-aya-water",
+    "provider": "cohere",
+    "providerName": "Cohere",
+    "displayName": "Tiny Aya Water",
+    "family": "aya-tiny",
+    "releaseDate": "2026-02-17",
+    "lastUpdated": "2026-02-17",
+    "knowledgeCutoff": null,
+    "contextWindow": 8000,
+    "maxOutputTokens": 8000,
     "capabilities": {
       "tools": true,
       "vision": false,
       "reasoning": false,
       "streaming": true,
-      "json_mode": true,
+      "json_mode": false,
       "system_prompt": true,
       "temperature": true,
       "attachment": false,
-      "structured_output": true,
+      "structured_output": false,
       "open_weights": true
     },
     "modalities": {
@@ -749,12 +753,7 @@
         "text"
       ]
     },
-    "pricing": {
-      "input": 0.0375,
-      "output": 0.15,
-      "currency": "USD",
-      "per": 1000000
-    },
+    "pricing": null,
     "status": "active",
     "deprecationDate": null,
     "replacedBy": null,
@@ -806,39 +805,40 @@
     ]
   },
   {
-    "id": "north-mini-code-1.0",
+    "id": "command-a-vision-07-2025",
     "provider": "cohere",
     "providerName": "Cohere",
-    "displayName": "North Mini Code",
-    "family": "north-mini",
-    "releaseDate": "2026-06-09",
-    "lastUpdated": "2026-06-09",
-    "knowledgeCutoff": "2025-09-23",
-    "contextWindow": 256000,
-    "maxOutputTokens": 64000,
+    "displayName": "Command A Vision",
+    "family": "command-a",
+    "releaseDate": "2025-07-31",
+    "lastUpdated": "2025-07-31",
+    "knowledgeCutoff": "2024-06-01",
+    "contextWindow": 128000,
+    "maxOutputTokens": 8000,
     "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
+      "tools": false,
+      "vision": true,
+      "reasoning": false,
       "streaming": true,
-      "json_mode": false,
+      "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
-      "structured_output": false,
+      "attachment": true,
+      "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0,
-      "output": 0,
+      "input": 2.5,
+      "output": 10,
       "currency": "USD",
       "per": 1000000
     },

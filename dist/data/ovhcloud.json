@@ -1,38 +1,39 @@
 [
   {
-    "id": "laguna-xs-2.1",
+    "id": "qwen3.5-397b-a17b",
     "provider": "ovhcloud",
     "providerName": "OVHcloud AI Endpoints",
-    "displayName": "laguna-xs-2.1",
-    "family": "laguna-xs",
-    "releaseDate": "2026-07-02",
-    "lastUpdated": "2026-07-02",
+    "displayName": "Qwen3.5-397B-A17B",
+    "family": "qwen",
+    "releaseDate": "2026-02-15",
+    "lastUpdated": "2026-02-15",
     "knowledgeCutoff": null,
-    "contextWindow": 131072,
-    "maxOutputTokens": 65536,
+    "contextWindow": 262144,
+    "maxOutputTokens": 262144,
     "capabilities": {
       "tools": true,
-      "vision": false,
+      "vision": true,
       "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
+      "attachment": true,
       "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.06,
-      "output": 0.12,
+      "input": 0.71,
+      "output": 4.25,
       "currency": "USD",
       "per": 1000000
     },
@@ -46,16 +47,16 @@
     ]
   },
   {
-    "id": "gpt-oss-20b",
+    "id": "gpt-oss-120b",
     "provider": "ovhcloud",
     "providerName": "OVHcloud AI Endpoints",
-    "displayName": "gpt-oss-20b",
+    "displayName": "gpt-oss-120b",
     "family": "gpt-oss",
     "releaseDate": "2025-08-05",
     "lastUpdated": "2025-08-05",
     "knowledgeCutoff": "2024-06",
     "contextWindow": 131072,
-    "maxOutputTokens": 65536,
+    "maxOutputTokens": 131072,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -77,8 +78,8 @@
       ]
     },
     "pricing": {
-      "input": 0.05,
-      "output": 0.18,
+      "input": 0.09,
+      "output": 0.47,
       "currency": "USD",
       "per": 1000000
     },
@@ -92,60 +93,14 @@
     ]
   },
   {
-    "id": "qwen3guard-gen-0.6b",
+    "id": "gemma-4-26b-a4b",
     "provider": "ovhcloud",
     "providerName": "OVHcloud AI Endpoints",
-    "displayName": "Qwen3Guard-Gen-0.6B",
-    "family": null,
-    "releaseDate": "2026-01-22",
-    "lastUpdated": "2026-01-22",
+    "displayName": "gemma-4-26b-a4b",
+    "family": "gemma",
+    "releaseDate": "2026-04-02",
+    "lastUpdated": "2026-04-02",
     "knowledgeCutoff": null,
-    "contextWindow": 32768,
-    "maxOutputTokens": 16384,
-    "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "nemotron3-nano-30b",
-    "provider": "ovhcloud",
-    "providerName": "OVHcloud AI Endpoints",
-    "displayName": "nemotron3-nano-30b",
-    "family": "nemotron-nano",
-    "releaseDate": "2025-12-15",
-    "lastUpdated": "2025-12-15",
-    "knowledgeCutoff": "2025-06-25",
     "contextWindow": 262144,
     "maxOutputTokens": 65536,
     "capabilities": {
@@ -169,54 +124,8 @@
       ]
     },
     "pricing": {
-      "input": 0.06,
-      "output": 0.23,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "olala-v1.0-translate",
-    "provider": "ovhcloud",
-    "providerName": "OVHcloud AI Endpoints",
-    "displayName": "Olala-v1.0-translate",
-    "family": null,
-    "releaseDate": "2026-11-18",
-    "lastUpdated": "2026-11-18",
-    "knowledgeCutoff": null,
-    "contextWindow": 8192,
-    "maxOutputTokens": 8192,
-    "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
+      "input": 0.1,
+      "output": 0.41,
       "currency": "USD",
       "per": 1000000
     },
@@ -276,160 +185,20 @@
     ]
   },
   {
-    "id": "qwen3guard-gen-8b",
+    "id": "laguna-xs-2.1",
     "provider": "ovhcloud",
     "providerName": "OVHcloud AI Endpoints",
-    "displayName": "Qwen3Guard-Gen-8B",
-    "family": null,
-    "releaseDate": "2026-01-22",
-    "lastUpdated": "2026-01-22",
+    "displayName": "laguna-xs-2.1",
+    "family": "laguna-xs",
+    "releaseDate": "2026-07-02",
+    "lastUpdated": "2026-07-02",
     "knowledgeCutoff": null,
-    "contextWindow": 32768,
-    "maxOutputTokens": 16384,
-    "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen3.5-397b-a17b",
-    "provider": "ovhcloud",
-    "providerName": "OVHcloud AI Endpoints",
-    "displayName": "Qwen3.5-397B-A17B",
-    "family": "qwen",
-    "releaseDate": "2026-02-15",
-    "lastUpdated": "2026-02-15",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.71,
-      "output": 4.25,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen3.8-27b",
-    "provider": "ovhcloud",
-    "providerName": "OVHcloud AI Endpoints",
-    "displayName": "Qwen3.8-27B",
-    "family": "qwen",
-    "releaseDate": "2026-08-14",
-    "lastUpdated": "2026-08-14",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.47,
-      "output": 3.19,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "meta-llama-3_3-70b-instruct",
-    "provider": "ovhcloud",
-    "providerName": "OVHcloud AI Endpoints",
-    "displayName": "Meta-Llama-3_3-70B-Instruct",
-    "family": "llama",
-    "releaseDate": "2024-12-06",
-    "lastUpdated": "2024-12-06",
-    "knowledgeCutoff": "2023-12",
     "contextWindow": 131072,
-    "maxOutputTokens": 131072,
+    "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
       "vision": false,
-      "reasoning": false,
+      "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
@@ -447,8 +216,8 @@
       ]
     },
     "pricing": {
-      "input": 0.74,
-      "output": 0.74,
+      "input": 0.06,
+      "output": 0.12,
       "currency": "USD",
       "per": 1000000
     },
@@ -509,6 +278,98 @@
     ]
   },
   {
+    "id": "qwen3guard-gen-0.6b",
+    "provider": "ovhcloud",
+    "providerName": "OVHcloud AI Endpoints",
+    "displayName": "Qwen3Guard-Gen-0.6B",
+    "family": null,
+    "releaseDate": "2026-01-22",
+    "lastUpdated": "2026-01-22",
+    "knowledgeCutoff": null,
+    "contextWindow": 32768,
+    "maxOutputTokens": 16384,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0,
+      "output": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "olala-v1.0-translate",
+    "provider": "ovhcloud",
+    "providerName": "OVHcloud AI Endpoints",
+    "displayName": "Olala-v1.0-translate",
+    "family": null,
+    "releaseDate": "2026-11-18",
+    "lastUpdated": "2026-11-18",
+    "knowledgeCutoff": null,
+    "contextWindow": 8192,
+    "maxOutputTokens": 8192,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0,
+      "output": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
     "id": "qwen3-vl-30b-a3b",
     "provider": "ovhcloud",
     "providerName": "OVHcloud AI Endpoints",
@@ -543,52 +404,6 @@
     "pricing": {
       "input": 0.15,
       "output": 0.58,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "gemma-4-26b-a4b",
-    "provider": "ovhcloud",
-    "providerName": "OVHcloud AI Endpoints",
-    "displayName": "gemma-4-26b-a4b",
-    "family": "gemma",
-    "releaseDate": "2026-04-02",
-    "lastUpdated": "2026-04-02",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.1,
-      "output": 0.41,
       "currency": "USD",
       "per": 1000000
     },
@@ -649,53 +464,6 @@
     ]
   },
   {
-    "id": "nemotron3-omni-30b",
-    "provider": "ovhcloud",
-    "providerName": "OVHcloud AI Endpoints",
-    "displayName": "nemotron3-omni-30b",
-    "family": "nemotron-nano",
-    "releaseDate": "2026-04-28",
-    "lastUpdated": "2026-04-28",
-    "knowledgeCutoff": null,
-    "contextWindow": 131072,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.19,
-      "output": 0.57,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
     "id": "qwen3.6-27b",
     "provider": "ovhcloud",
     "providerName": "OVHcloud AI Endpoints",
@@ -730,6 +498,53 @@
     "pricing": {
       "input": 0.47,
       "output": 3.19,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen2.5-vl-72b-instruct",
+    "provider": "ovhcloud",
+    "providerName": "OVHcloud AI Endpoints",
+    "displayName": "Qwen2.5-VL-72B-Instruct",
+    "family": "qwen-vl",
+    "releaseDate": "2025-01-26",
+    "lastUpdated": "2025-01-26",
+    "knowledgeCutoff": "2024-04",
+    "contextWindow": 32768,
+    "maxOutputTokens": 32768,
+    "capabilities": {
+      "tools": false,
+      "vision": true,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1.01,
+      "output": 1.01,
       "currency": "USD",
       "per": 1000000
     },
@@ -790,16 +605,16 @@
     ]
   },
   {
-    "id": "gpt-oss-120b",
+    "id": "gpt-oss-20b",
     "provider": "ovhcloud",
     "providerName": "OVHcloud AI Endpoints",
-    "displayName": "gpt-oss-120b",
+    "displayName": "gpt-oss-20b",
     "family": "gpt-oss",
     "releaseDate": "2025-08-05",
     "lastUpdated": "2025-08-05",
     "knowledgeCutoff": "2024-06",
     "contextWindow": 131072,
-    "maxOutputTokens": 131072,
+    "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -821,8 +636,8 @@
       ]
     },
     "pricing": {
-      "input": 0.09,
-      "output": 0.47,
+      "input": 0.05,
+      "output": 0.18,
       "currency": "USD",
       "per": 1000000
     },
@@ -836,20 +651,112 @@
     ]
   },
   {
-    "id": "qwen2.5-vl-72b-instruct",
+    "id": "nemotron3-nano-30b",
     "provider": "ovhcloud",
     "providerName": "OVHcloud AI Endpoints",
-    "displayName": "Qwen2.5-VL-72B-Instruct",
-    "family": "qwen-vl",
-    "releaseDate": "2025-01-26",
-    "lastUpdated": "2025-01-26",
-    "knowledgeCutoff": "2024-04",
-    "contextWindow": 32768,
-    "maxOutputTokens": 32768,
+    "displayName": "nemotron3-nano-30b",
+    "family": "nemotron-nano",
+    "releaseDate": "2025-12-15",
+    "lastUpdated": "2025-12-15",
+    "knowledgeCutoff": "2025-06-25",
+    "contextWindow": 262144,
+    "maxOutputTokens": 65536,
     "capabilities": {
-      "tools": false,
-      "vision": true,
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.06,
+      "output": 0.23,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "meta-llama-3_3-70b-instruct",
+    "provider": "ovhcloud",
+    "providerName": "OVHcloud AI Endpoints",
+    "displayName": "Meta-Llama-3_3-70B-Instruct",
+    "family": "llama",
+    "releaseDate": "2024-12-06",
+    "lastUpdated": "2024-12-06",
+    "knowledgeCutoff": "2023-12",
+    "contextWindow": 131072,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
       "reasoning": false,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.74,
+      "output": 0.74,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen3.8-27b",
+    "provider": "ovhcloud",
+    "providerName": "OVHcloud AI Endpoints",
+    "displayName": "Qwen3.8-27B",
+    "family": "qwen",
+    "releaseDate": "2026-08-14",
+    "lastUpdated": "2026-08-14",
+    "knowledgeCutoff": null,
+    "contextWindow": 262144,
+    "maxOutputTokens": 262144,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
@@ -868,8 +775,101 @@
       ]
     },
     "pricing": {
-      "input": 1.01,
-      "output": 1.01,
+      "input": 0.47,
+      "output": 3.19,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen3guard-gen-8b",
+    "provider": "ovhcloud",
+    "providerName": "OVHcloud AI Endpoints",
+    "displayName": "Qwen3Guard-Gen-8B",
+    "family": null,
+    "releaseDate": "2026-01-22",
+    "lastUpdated": "2026-01-22",
+    "knowledgeCutoff": null,
+    "contextWindow": 32768,
+    "maxOutputTokens": 16384,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0,
+      "output": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "nemotron3-omni-30b",
+    "provider": "ovhcloud",
+    "providerName": "OVHcloud AI Endpoints",
+    "displayName": "nemotron3-omni-30b",
+    "family": "nemotron-nano",
+    "releaseDate": "2026-04-28",
+    "lastUpdated": "2026-04-28",
+    "knowledgeCutoff": null,
+    "contextWindow": 131072,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.19,
+      "output": 0.57,
       "currency": "USD",
       "per": 1000000
     },
