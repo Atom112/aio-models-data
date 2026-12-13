@@ -1,38 +1,39 @@
 [
   {
-    "id": "gpt-oss-120b",
+    "id": "gemma4-31b",
     "provider": "tinfoil",
     "providerName": "Tinfoil",
-    "displayName": "gpt-oss-120b",
-    "family": "gpt-oss",
-    "releaseDate": "2025-08-05",
-    "lastUpdated": "2025-08-05",
-    "knowledgeCutoff": "2024-06",
-    "contextWindow": 131072,
-    "maxOutputTokens": 131072,
+    "displayName": "Gemma 4 31B IT",
+    "family": "gemma",
+    "releaseDate": "2026-04-02",
+    "lastUpdated": "2026-04-02",
+    "knowledgeCutoff": "2025-01",
+    "contextWindow": 262144,
+    "maxOutputTokens": 32768,
     "capabilities": {
       "tools": true,
-      "vision": false,
+      "vision": true,
       "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
+      "attachment": true,
       "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.15,
-      "output": 0.6,
+      "input": 0.4,
+      "output": 1,
       "currency": "USD",
       "per": 1000000
     },
@@ -92,16 +93,16 @@
     ]
   },
   {
-    "id": "deepseek-v4-1-flash",
+    "id": "kimi-k3-1-pro",
     "provider": "tinfoil",
     "providerName": "Tinfoil",
-    "displayName": "DeepSeek V4.1 Flash",
-    "family": "deepseek-flash",
-    "releaseDate": "2026-09-10",
-    "lastUpdated": "2026-09-10",
-    "knowledgeCutoff": "2025-05",
+    "displayName": "Kimi K3.1 Pro",
+    "family": "kimi-pro",
+    "releaseDate": "2026-10-23",
+    "lastUpdated": "2026-10-23",
+    "knowledgeCutoff": null,
     "contextWindow": 1048576,
-    "maxOutputTokens": 384000,
+    "maxOutputTokens": 262144,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -109,7 +110,7 @@
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
-      "temperature": true,
+      "temperature": false,
       "attachment": true,
       "structured_output": true,
       "open_weights": true
@@ -124,101 +125,9 @@
       ]
     },
     "pricing": {
-      "input": 0.6,
-      "output": 1.45,
-      "cacheRead": 0.01,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "beta",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "gpt-oss-safeguard-120b",
-    "provider": "tinfoil",
-    "providerName": "Tinfoil",
-    "displayName": "gpt-oss-safeguard-120b",
-    "family": "gpt-oss-safeguard",
-    "releaseDate": "2025-10-29",
-    "lastUpdated": "2025-10-29",
-    "knowledgeCutoff": "2024-06",
-    "contextWindow": 131072,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.15,
-      "output": 0.6,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "nomic-embed-text",
-    "provider": "tinfoil",
-    "providerName": "Tinfoil",
-    "displayName": "Nomic Embed Text v1.5",
-    "family": null,
-    "releaseDate": "2024-02",
-    "lastUpdated": "2024-02",
-    "knowledgeCutoff": null,
-    "contextWindow": 8192,
-    "maxOutputTokens": 768,
-    "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.016,
-      "output": 0,
+      "input": 4,
+      "output": 20,
+      "cacheRead": 0.4,
       "currency": "USD",
       "per": 1000000
     },
@@ -239,7 +148,7 @@
     "family": "inkling-small",
     "releaseDate": "2026-11-05",
     "lastUpdated": "2026-11-12",
-    "knowledgeCutoff": null,
+    "knowledgeCutoff": "2026-09",
     "contextWindow": 524288,
     "maxOutputTokens": 262144,
     "capabilities": {
@@ -327,41 +236,39 @@
     ]
   },
   {
-    "id": "kimi-k3-1-pro",
+    "id": "nomic-embed-text",
     "provider": "tinfoil",
     "providerName": "Tinfoil",
-    "displayName": "Kimi K3.1 Pro",
-    "family": "kimi-pro",
-    "releaseDate": "2026-10-23",
-    "lastUpdated": "2026-10-23",
+    "displayName": "Nomic Embed Text v1.5",
+    "family": null,
+    "releaseDate": "2024-02",
+    "lastUpdated": "2024-02",
     "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 262144,
+    "contextWindow": 8192,
+    "maxOutputTokens": 768,
     "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
       "streaming": true,
-      "json_mode": true,
+      "json_mode": false,
       "system_prompt": true,
       "temperature": false,
-      "attachment": true,
-      "structured_output": true,
+      "attachment": false,
+      "structured_output": false,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text",
-        "image"
+        "text"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 4,
-      "output": 20,
-      "cacheRead": 0.4,
+      "input": 0.016,
+      "output": 0,
       "currency": "USD",
       "per": 1000000
     },
@@ -375,16 +282,108 @@
     ]
   },
   {
-    "id": "gemma4-31b",
+    "id": "gpt-oss-120b",
     "provider": "tinfoil",
     "providerName": "Tinfoil",
-    "displayName": "Gemma 4 31B IT",
-    "family": "gemma",
-    "releaseDate": "2026-04-02",
-    "lastUpdated": "2026-04-02",
-    "knowledgeCutoff": "2025-01",
-    "contextWindow": 262144,
-    "maxOutputTokens": 32768,
+    "displayName": "gpt-oss-120b",
+    "family": "gpt-oss",
+    "releaseDate": "2025-08-05",
+    "lastUpdated": "2025-08-05",
+    "knowledgeCutoff": "2024-06",
+    "contextWindow": 131072,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.15,
+      "output": 0.6,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "gpt-oss-safeguard-120b",
+    "provider": "tinfoil",
+    "providerName": "Tinfoil",
+    "displayName": "gpt-oss-safeguard-120b",
+    "family": "gpt-oss-safeguard",
+    "releaseDate": "2025-10-29",
+    "lastUpdated": "2025-10-29",
+    "knowledgeCutoff": "2024-06",
+    "contextWindow": 131072,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.15,
+      "output": 0.6,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "deepseek-v4-1-flash",
+    "provider": "tinfoil",
+    "providerName": "Tinfoil",
+    "displayName": "DeepSeek V4.1 Flash",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-09-10",
+    "lastUpdated": "2026-09-10",
+    "knowledgeCutoff": "2025-05",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 384000,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -407,12 +406,13 @@
       ]
     },
     "pricing": {
-      "input": 0.4,
-      "output": 1,
+      "input": 0.6,
+      "output": 1.45,
+      "cacheRead": 0.01,
       "currency": "USD",
       "per": 1000000
     },
-    "status": "active",
+    "status": "beta",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],

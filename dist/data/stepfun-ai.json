@@ -1,25 +1,25 @@
 [
   {
-    "id": "step-1o-turbo-vision",
+    "id": "step-5",
     "provider": "stepfun-ai",
     "providerName": "StepFun (Global)",
-    "displayName": "Step-1o Turbo Vision",
-    "family": "step-vision",
-    "releaseDate": "2025-01-21",
-    "lastUpdated": "2025-01-21",
+    "displayName": "Step 5",
+    "family": "step",
+    "releaseDate": "2026-12-01",
+    "lastUpdated": "2026-12-01",
     "knowledgeCutoff": null,
-    "contextWindow": 32768,
-    "maxOutputTokens": 32768,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
       "vision": true,
-      "reasoning": false,
+      "reasoning": true,
       "streaming": true,
-      "json_mode": false,
+      "json_mode": true,
       "system_prompt": true,
       "temperature": true,
       "attachment": true,
-      "structured_output": false,
+      "structured_output": true,
       "open_weights": false
     },
     "modalities": {
@@ -33,53 +33,12 @@
       ]
     },
     "pricing": {
-      "input": 0.36,
-      "output": 1.15,
-      "cacheRead": 0.07,
+      "input": 1,
+      "output": 2.7,
+      "cacheRead": 0.1,
       "currency": "USD",
       "per": 1000000
     },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "stepaudio-2.5-tts",
-    "provider": "stepfun-ai",
-    "providerName": "StepFun (Global)",
-    "displayName": "StepAudio 2.5 TTS",
-    "family": "step-tts",
-    "releaseDate": "2026-04-16",
-    "lastUpdated": "2026-07-02",
-    "knowledgeCutoff": null,
-    "contextWindow": 0,
-    "maxOutputTokens": 0,
-    "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "audio"
-      ]
-    },
-    "pricing": null,
     "status": "active",
     "deprecationDate": null,
     "replacedBy": null,
@@ -139,26 +98,67 @@
     ]
   },
   {
-    "id": "step-5",
+    "id": "stepaudio-2.5-asr",
     "provider": "stepfun-ai",
     "providerName": "StepFun (Global)",
-    "displayName": "Step 5",
-    "family": "step",
-    "releaseDate": "2026-12-01",
-    "lastUpdated": "2026-12-01",
+    "displayName": "StepAudio 2.5 ASR",
+    "family": "step-asr",
+    "releaseDate": "2026-04-24",
+    "lastUpdated": "2026-07-02",
     "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 65536,
+    "contextWindow": 0,
+    "maxOutputTokens": 0,
+    "capabilities": {
+      "tools": false,
+      "vision": true,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": false,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": null,
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "step-1o-turbo-vision",
+    "provider": "stepfun-ai",
+    "providerName": "StepFun (Global)",
+    "displayName": "Step-1o Turbo Vision",
+    "family": "step-vision",
+    "releaseDate": "2025-01-21",
+    "lastUpdated": "2025-01-21",
+    "knowledgeCutoff": null,
+    "contextWindow": 32768,
+    "maxOutputTokens": 32768,
     "capabilities": {
       "tools": true,
       "vision": true,
-      "reasoning": true,
+      "reasoning": false,
       "streaming": true,
-      "json_mode": true,
+      "json_mode": false,
       "system_prompt": true,
       "temperature": true,
       "attachment": true,
-      "structured_output": true,
+      "structured_output": false,
       "open_weights": false
     },
     "modalities": {
@@ -172,9 +172,9 @@
       ]
     },
     "pricing": {
-      "input": 1,
-      "output": 2.7,
-      "cacheRead": 0.1,
+      "input": 0.36,
+      "output": 1.15,
+      "cacheRead": 0.07,
       "currency": "USD",
       "per": 1000000
     },
@@ -222,6 +222,96 @@
       "input": 0.1,
       "output": 0.3,
       "cacheRead": 0.02,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "stepaudio-2.5-tts",
+    "provider": "stepfun-ai",
+    "providerName": "StepFun (Global)",
+    "displayName": "StepAudio 2.5 TTS",
+    "family": "step-tts",
+    "releaseDate": "2026-04-16",
+    "lastUpdated": "2026-07-02",
+    "knowledgeCutoff": null,
+    "contextWindow": 0,
+    "maxOutputTokens": 0,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": false,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "audio"
+      ]
+    },
+    "pricing": null,
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "step-3.7-flash",
+    "provider": "stepfun-ai",
+    "providerName": "StepFun (Global)",
+    "displayName": "Step 3.7 Flash",
+    "family": "step-flash",
+    "releaseDate": "2026-05-29",
+    "lastUpdated": "2026-05-29",
+    "knowledgeCutoff": "2026-03-01",
+    "contextWindow": 256000,
+    "maxOutputTokens": 256000,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.2,
+      "output": 1.15,
+      "cacheRead": 0.04,
       "currency": "USD",
       "per": 1000000
     },
@@ -283,47 +373,6 @@
     ]
   },
   {
-    "id": "stepaudio-2.5-asr",
-    "provider": "stepfun-ai",
-    "providerName": "StepFun (Global)",
-    "displayName": "StepAudio 2.5 ASR",
-    "family": "step-asr",
-    "releaseDate": "2026-04-24",
-    "lastUpdated": "2026-07-02",
-    "knowledgeCutoff": null,
-    "contextWindow": 0,
-    "maxOutputTokens": 0,
-    "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": null,
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
     "id": "step-3.5-flash-2603",
     "provider": "stepfun-ai",
     "providerName": "StepFun (Global)",
@@ -344,7 +393,7 @@
       "temperature": true,
       "attachment": false,
       "structured_output": true,
-      "open_weights": true
+      "open_weights": false
     },
     "modalities": {
       "input": [
@@ -358,55 +407,6 @@
       "input": 0.1,
       "output": 0.3,
       "cacheRead": 0.02,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "step-3.7-flash",
-    "provider": "stepfun-ai",
-    "providerName": "StepFun (Global)",
-    "displayName": "Step 3.7 Flash",
-    "family": "step-flash",
-    "releaseDate": "2026-05-29",
-    "lastUpdated": "2026-05-29",
-    "knowledgeCutoff": "2026-03-01",
-    "contextWindow": 256000,
-    "maxOutputTokens": 256000,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.2,
-      "output": 1.15,
-      "cacheRead": 0.04,
       "currency": "USD",
       "per": 1000000
     },

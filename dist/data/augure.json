@@ -49,43 +49,45 @@
     ]
   },
   {
-    "id": "open-glm-5-3",
+    "id": "tofino-3",
     "provider": "augure",
     "providerName": "Augure",
-    "displayName": "GLM-5.3",
-    "family": "glm",
-    "releaseDate": "2026-08-14",
-    "lastUpdated": "2026-08-14",
+    "displayName": "Tofino 3",
+    "family": null,
+    "releaseDate": "2026-08-20",
+    "lastUpdated": "2026-08-20",
     "knowledgeCutoff": null,
     "contextWindow": 262144,
-    "maxOutputTokens": 49152,
+    "maxOutputTokens": 16384,
     "capabilities": {
       "tools": true,
-      "vision": false,
-      "reasoning": true,
+      "vision": true,
+      "reasoning": false,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
+      "attachment": true,
       "structured_output": true,
-      "open_weights": true
+      "open_weights": false
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image",
+        "pdf"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 2.14,
-      "output": 4.99,
+      "input": 0.43,
+      "output": 1.42,
       "currency": "USD",
       "per": 1000000
     },
-    "status": "beta",
+    "status": "active",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],
@@ -143,64 +145,16 @@
     ]
   },
   {
-    "id": "tofino-3",
+    "id": "open-glm-5-3",
     "provider": "augure",
     "providerName": "Augure",
-    "displayName": "Tofino 3",
-    "family": null,
-    "releaseDate": "2026-08-20",
-    "lastUpdated": "2026-08-20",
+    "displayName": "GLM-5.3",
+    "family": "glm",
+    "releaseDate": "2026-08-14",
+    "lastUpdated": "2026-08-14",
     "knowledgeCutoff": null,
     "contextWindow": 262144,
-    "maxOutputTokens": 16384,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.43,
-      "output": 1.42,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "open-qwen-3.8-flash-next",
-    "provider": "augure",
-    "providerName": "Augure",
-    "displayName": "Qwen3.8 Flash Next",
-    "family": "qwen-flash",
-    "releaseDate": "2026-08-27",
-    "lastUpdated": "2026-08-27",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 32768,
+    "maxOutputTokens": 49152,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -222,8 +176,8 @@
       ]
     },
     "pricing": {
-      "input": 1.42,
-      "output": 2.85,
+      "input": 2.14,
+      "output": 4.99,
       "currency": "USD",
       "per": 1000000
     },
@@ -276,6 +230,52 @@
       "per": 1000000
     },
     "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "open-qwen-3.8-flash-next",
+    "provider": "augure",
+    "providerName": "Augure",
+    "displayName": "Qwen3.8 Flash Next",
+    "family": "qwen-flash",
+    "releaseDate": "2026-08-27",
+    "lastUpdated": "2026-08-27",
+    "knowledgeCutoff": null,
+    "contextWindow": 262144,
+    "maxOutputTokens": 32768,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1.42,
+      "output": 2.85,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "beta",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],

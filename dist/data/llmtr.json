@@ -1,17 +1,17 @@
 [
   {
-    "id": "qwen3-6-35b",
+    "id": "muse-glimmer-30b-tr",
     "provider": "llmtr",
     "providerName": "LLMTR",
-    "displayName": "Qwen3.6 35B-A3B",
-    "family": "qwen",
-    "releaseDate": "2026-04-17",
-    "lastUpdated": "2026-04-17",
-    "knowledgeCutoff": null,
-    "contextWindow": 16384,
-    "maxOutputTokens": 16384,
+    "displayName": "Muse Glimmer 30B (TR)",
+    "family": "muse-glimmer",
+    "releaseDate": "2026-08-10",
+    "lastUpdated": "2026-08-10",
+    "knowledgeCutoff": "2026-01-04",
+    "contextWindow": 131072,
+    "maxOutputTokens": 131072,
     "capabilities": {
-      "tools": false,
+      "tools": true,
       "vision": true,
       "reasoning": true,
       "streaming": true,
@@ -25,16 +25,16 @@
     "modalities": {
       "input": [
         "text",
-        "image",
-        "video"
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 5,
-      "output": 10,
+      "input": 2,
+      "output": 5,
+      "cacheRead": 0.5,
       "currency": "USD",
       "per": 1000000
     },
@@ -48,14 +48,14 @@
     ]
   },
   {
-    "id": "muse-glimmer-30b-tr",
+    "id": "gemma-4",
     "provider": "llmtr",
     "providerName": "LLMTR",
-    "displayName": "Muse Glimmer 30B (TR)",
-    "family": "muse-glimmer",
-    "releaseDate": "2026-08-10",
-    "lastUpdated": "2026-08-10",
-    "knowledgeCutoff": "2026-01-04",
+    "displayName": "Gemma 4",
+    "family": "gemma",
+    "releaseDate": "2026-04-02",
+    "lastUpdated": "2026-04-02",
+    "knowledgeCutoff": "2025-01",
     "contextWindow": 131072,
     "maxOutputTokens": 131072,
     "capabilities": {
@@ -142,18 +142,18 @@
     ]
   },
   {
-    "id": "gemma-4",
+    "id": "qwen3-6-35b",
     "provider": "llmtr",
     "providerName": "LLMTR",
-    "displayName": "Gemma 4",
-    "family": "gemma",
-    "releaseDate": "2026-04-02",
-    "lastUpdated": "2026-04-02",
-    "knowledgeCutoff": "2025-01",
-    "contextWindow": 131072,
-    "maxOutputTokens": 131072,
+    "displayName": "Qwen3.6 35B-A3B",
+    "family": "qwen",
+    "releaseDate": "2026-04-17",
+    "lastUpdated": "2026-04-17",
+    "knowledgeCutoff": null,
+    "contextWindow": 16384,
+    "maxOutputTokens": 16384,
     "capabilities": {
-      "tools": true,
+      "tools": false,
       "vision": true,
       "reasoning": true,
       "streaming": true,
@@ -167,16 +167,16 @@
     "modalities": {
       "input": [
         "text",
-        "image"
+        "image",
+        "video"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 2,
-      "output": 5,
-      "cacheRead": 0.5,
+      "input": 5,
+      "output": 10,
       "currency": "USD",
       "per": 1000000
     },
@@ -238,20 +238,20 @@
     ]
   },
   {
-    "id": "mistral/voxtral-small-latest",
+    "id": "thinkingmachines/inkling",
     "provider": "llmtr",
     "providerName": "LLMTR",
-    "displayName": "Voxtral Small",
-    "family": "voxtral-small",
-    "releaseDate": "2025-07-15",
-    "lastUpdated": "2025-07-15",
-    "knowledgeCutoff": null,
-    "contextWindow": 32000,
-    "maxOutputTokens": 32000,
+    "displayName": "Inkling",
+    "family": "inkling",
+    "releaseDate": "2026-07-15",
+    "lastUpdated": "2026-07-15",
+    "knowledgeCutoff": "2026-04",
+    "contextWindow": 262144,
+    "maxOutputTokens": 262144,
     "capabilities": {
       "tools": true,
       "vision": true,
-      "reasoning": false,
+      "reasoning": true,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
@@ -263,6 +263,7 @@
     "modalities": {
       "input": [
         "text",
+        "image",
         "audio"
       ],
       "output": [
@@ -270,56 +271,9 @@
       ]
     },
     "pricing": {
-      "input": 0.1,
-      "output": 0.3,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [
-      "Voxtral Small (latest)"
-    ],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "perplexity/sonar-deep-research",
-    "provider": "llmtr",
-    "providerName": "LLMTR",
-    "displayName": "Sonar Deep Research",
-    "family": "sonar-deep-research",
-    "releaseDate": "2025-02-01",
-    "lastUpdated": "2025-09-01",
-    "knowledgeCutoff": "2025-01",
-    "contextWindow": 128000,
-    "maxOutputTokens": 32768,
-    "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 2,
-      "output": 8,
+      "input": 1.87,
+      "output": 4.68,
+      "cacheRead": 0.374,
       "currency": "USD",
       "per": 1000000
     },
@@ -333,40 +287,42 @@
     ]
   },
   {
-    "id": "upstage/solar-pro4",
+    "id": "thinkingmachines/inkling-small",
     "provider": "llmtr",
     "providerName": "LLMTR",
-    "displayName": "Solar Pro 4",
-    "family": "solar-pro",
-    "releaseDate": "2026-08-06",
-    "lastUpdated": "2026-08-06",
-    "knowledgeCutoff": "2026-02",
-    "contextWindow": 524288,
-    "maxOutputTokens": 131072,
+    "displayName": "Inkling Small",
+    "family": "inkling-small",
+    "releaseDate": "2026-07-30",
+    "lastUpdated": "2026-07-30",
+    "knowledgeCutoff": "2026-04",
+    "contextWindow": 262144,
+    "maxOutputTokens": 262144,
     "capabilities": {
       "tools": true,
-      "vision": false,
+      "vision": true,
       "reasoning": true,
       "streaming": true,
-      "json_mode": true,
+      "json_mode": false,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": false
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image",
+        "audio"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.15,
-      "output": 0.6,
-      "cacheRead": 0.03,
+      "input": 0.58,
+      "output": 1.44,
+      "cacheRead": 0.116,
       "currency": "USD",
       "per": 1000000
     },
@@ -431,104 +387,6 @@
     ]
   },
   {
-    "id": "thinkingmachines/inkling-small",
-    "provider": "llmtr",
-    "providerName": "LLMTR",
-    "displayName": "Inkling Small",
-    "family": "inkling-small",
-    "releaseDate": "2026-07-30",
-    "lastUpdated": "2026-07-30",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.58,
-      "output": 1.44,
-      "cacheRead": 0.116,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "thinkingmachines/inkling",
-    "provider": "llmtr",
-    "providerName": "LLMTR",
-    "displayName": "Inkling",
-    "family": "inkling",
-    "releaseDate": "2026-07-15",
-    "lastUpdated": "2026-07-15",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.87,
-      "output": 4.68,
-      "cacheRead": 0.374,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
     "id": "sakana/fugu-ultra",
     "provider": "llmtr",
     "providerName": "LLMTR",
@@ -564,6 +422,101 @@
       "input": 5,
       "output": 30,
       "cacheRead": 0.5,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "mistral/voxtral-small-latest",
+    "provider": "llmtr",
+    "providerName": "LLMTR",
+    "displayName": "Voxtral Small",
+    "family": "voxtral-small",
+    "releaseDate": "2025-07-15",
+    "lastUpdated": "2025-07-15",
+    "knowledgeCutoff": null,
+    "contextWindow": 32000,
+    "maxOutputTokens": 32000,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.1,
+      "output": 0.3,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [
+      "Voxtral Small (latest)"
+    ],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "publicai/apertus-8b-instruct",
+    "provider": "llmtr",
+    "providerName": "LLMTR",
+    "displayName": "Apertus 8B Instruct",
+    "family": "apertus",
+    "releaseDate": "2025-09-02",
+    "lastUpdated": "2025-09-02",
+    "knowledgeCutoff": "2025-09",
+    "contextWindow": 65536,
+    "maxOutputTokens": 8192,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.1,
+      "output": 0.2,
       "currency": "USD",
       "per": 1000000
     },
@@ -623,27 +576,27 @@
     ]
   },
   {
-    "id": "publicai/apertus-8b-instruct",
+    "id": "upstage/solar-pro4",
     "provider": "llmtr",
     "providerName": "LLMTR",
-    "displayName": "Apertus 8B Instruct",
-    "family": "apertus",
-    "releaseDate": "2025-09-02",
-    "lastUpdated": "2025-09-02",
-    "knowledgeCutoff": "2025-09",
-    "contextWindow": 65536,
-    "maxOutputTokens": 8192,
+    "displayName": "Solar Pro 4",
+    "family": "solar-pro",
+    "releaseDate": "2026-08-06",
+    "lastUpdated": "2026-08-06",
+    "knowledgeCutoff": "2026-02",
+    "contextWindow": 524288,
+    "maxOutputTokens": 131072,
     "capabilities": {
       "tools": true,
       "vision": false,
-      "reasoning": false,
+      "reasoning": true,
       "streaming": true,
-      "json_mode": false,
+      "json_mode": true,
       "system_prompt": true,
       "temperature": true,
       "attachment": false,
-      "structured_output": false,
-      "open_weights": true
+      "structured_output": true,
+      "open_weights": false
     },
     "modalities": {
       "input": [
@@ -654,8 +607,9 @@
       ]
     },
     "pricing": {
-      "input": 0.1,
-      "output": 0.2,
+      "input": 0.15,
+      "output": 0.6,
+      "cacheRead": 0.03,
       "currency": "USD",
       "per": 1000000
     },
@@ -669,27 +623,27 @@
     ]
   },
   {
-    "id": "qwen/qwen3.5-397b-a17b",
+    "id": "qwen/qwen3.6-plus",
     "provider": "llmtr",
     "providerName": "LLMTR",
-    "displayName": "Qwen3.5 397B-A17B",
-    "family": "qwen",
-    "releaseDate": "2026-02-15",
-    "lastUpdated": "2026-02-15",
+    "displayName": "Qwen3.6 Plus",
+    "family": "qwen-plus",
+    "releaseDate": "2026-04-02",
+    "lastUpdated": "2026-04-02",
     "knowledgeCutoff": null,
-    "contextWindow": 256000,
+    "contextWindow": 1000000,
     "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
       "vision": true,
       "reasoning": true,
       "streaming": true,
-      "json_mode": true,
+      "json_mode": false,
       "system_prompt": true,
       "temperature": true,
       "attachment": true,
-      "structured_output": true,
-      "open_weights": true
+      "structured_output": false,
+      "open_weights": false
     },
     "modalities": {
       "input": [
@@ -702,55 +656,8 @@
       ]
     },
     "pricing": {
-      "input": 0.6,
-      "output": 3.6,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen/qwen-flash",
-    "provider": "llmtr",
-    "providerName": "LLMTR",
-    "displayName": "Qwen Flash",
-    "family": "qwen-flash",
-    "releaseDate": "2025-07-28",
-    "lastUpdated": "2025-07-28",
-    "knowledgeCutoff": "2024-04",
-    "contextWindow": 1000000,
-    "maxOutputTokens": 32768,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.05,
-      "output": 0.4,
-      "cacheRead": 0.01,
+      "input": 0.5,
+      "output": 3,
       "currency": "USD",
       "per": 1000000
     },
@@ -813,53 +720,6 @@
     ]
   },
   {
-    "id": "qwen/qwen3-coder-flash",
-    "provider": "llmtr",
-    "providerName": "LLMTR",
-    "displayName": "Qwen3 Coder Flash",
-    "family": "qwen-coder-flash",
-    "releaseDate": "2025-07-28",
-    "lastUpdated": "2025-07-28",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.3,
-      "output": 1.5,
-      "cacheRead": 0.06,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
     "id": "qwen/qwen-plus",
     "provider": "llmtr",
     "providerName": "LLMTR",
@@ -894,54 +754,6 @@
       "input": 0.4,
       "output": 1.2,
       "cacheRead": 0.08,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen/qwen3.6-flash",
-    "provider": "llmtr",
-    "providerName": "LLMTR",
-    "displayName": "Qwen3.6 Flash",
-    "family": "qwen-flash",
-    "releaseDate": "2026-04-27",
-    "lastUpdated": "2026-04-27",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.25,
-      "output": 1.5,
       "currency": "USD",
       "per": 1000000
     },
@@ -1004,54 +816,6 @@
     ]
   },
   {
-    "id": "qwen/qwen3.6-plus",
-    "provider": "llmtr",
-    "providerName": "LLMTR",
-    "displayName": "Qwen3.6 Plus",
-    "family": "qwen-plus",
-    "releaseDate": "2026-04-02",
-    "lastUpdated": "2026-04-02",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.5,
-      "output": 3,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
     "id": "qwen/qwen3.5-plus",
     "provider": "llmtr",
     "providerName": "LLMTR",
@@ -1087,6 +851,242 @@
     "pricing": {
       "input": 0.4,
       "output": 2.4,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen/qwen-flash",
+    "provider": "llmtr",
+    "providerName": "LLMTR",
+    "displayName": "Qwen Flash",
+    "family": "qwen-flash",
+    "releaseDate": "2025-07-28",
+    "lastUpdated": "2025-07-28",
+    "knowledgeCutoff": "2024-04",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 32768,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.05,
+      "output": 0.4,
+      "cacheRead": 0.01,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen/qwen3.6-flash",
+    "provider": "llmtr",
+    "providerName": "LLMTR",
+    "displayName": "Qwen3.6 Flash",
+    "family": "qwen-flash",
+    "releaseDate": "2026-04-27",
+    "lastUpdated": "2026-04-27",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.25,
+      "output": 1.5,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen/qwen3-coder-flash",
+    "provider": "llmtr",
+    "providerName": "LLMTR",
+    "displayName": "Qwen3 Coder Flash",
+    "family": "qwen-coder-flash",
+    "releaseDate": "2025-07-28",
+    "lastUpdated": "2025-07-28",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.3,
+      "output": 1.5,
+      "cacheRead": 0.06,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen/qwen3.5-397b-a17b",
+    "provider": "llmtr",
+    "providerName": "LLMTR",
+    "displayName": "Qwen3.5 397B-A17B",
+    "family": "qwen",
+    "releaseDate": "2026-02-15",
+    "lastUpdated": "2026-02-15",
+    "knowledgeCutoff": null,
+    "contextWindow": 256000,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.6,
+      "output": 3.6,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "perplexity/sonar-deep-research",
+    "provider": "llmtr",
+    "providerName": "LLMTR",
+    "displayName": "Sonar Deep Research",
+    "family": "sonar-deep-research",
+    "releaseDate": "2025-02-01",
+    "lastUpdated": "2025-09-01",
+    "knowledgeCutoff": "2025-01",
+    "contextWindow": 128000,
+    "maxOutputTokens": 32768,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": false,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 2,
+      "output": 8,
       "currency": "USD",
       "per": 1000000
     },

@@ -1,66 +1,15 @@
 [
   {
-    "id": "glm-5.4",
+    "id": "glm-5",
     "provider": "zhipuai",
     "providerName": "Zhipu AI",
-    "displayName": "GLM-5.4",
+    "displayName": "GLM-5",
     "family": "glm",
-    "releaseDate": "2026-11-23",
-    "lastUpdated": "2026-11-23",
+    "releaseDate": "2026-02-12",
+    "lastUpdated": "2026-02-12",
     "knowledgeCutoff": null,
-    "contextWindow": 1000000,
+    "contextWindow": 202752,
     "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.19516,
-      "output": 4.18306,
-      "cacheRead": 0.29879,
-      "cacheWrite": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "glm-4.5-air",
-    "provider": "zhipuai",
-    "providerName": "Zhipu AI",
-    "displayName": "GLM-4.5-Air",
-    "family": "glm-air",
-    "releaseDate": "2025-07-28",
-    "lastUpdated": "2025-07-28",
-    "knowledgeCutoff": "2025-04",
-    "contextWindow": 131072,
-    "maxOutputTokens": 98304,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -82,16 +31,16 @@
       ]
     },
     "pricing": {
-      "input": 0.11952,
-      "output": 0.89637,
-      "cacheRead": 0.0239,
+      "input": 0.59758,
+      "output": 2.68911,
+      "cacheRead": 0.1494,
       "cacheWrite": 0,
       "currency": "USD",
       "per": 1000000,
       "tiers": [
         {
-          "input": 0.17927,
-          "output": 1.19516,
+          "input": 0.89637,
+          "output": 3.28669,
           "contextThreshold": 32000
         }
       ]
@@ -106,14 +55,14 @@
     ]
   },
   {
-    "id": "glm-4.6v-flash",
+    "id": "glm-4.6v",
     "provider": "zhipuai",
     "providerName": "Zhipu AI",
-    "displayName": "GLM-4.6V-Flash",
-    "family": "glmv-flash",
+    "displayName": "GLM-4.6V",
+    "family": "glmv",
     "releaseDate": "2025-12-08",
     "lastUpdated": "2025-12-08",
-    "knowledgeCutoff": null,
+    "knowledgeCutoff": "2025-04",
     "contextWindow": 131072,
     "maxOutputTokens": 32768,
     "capabilities": {
@@ -139,12 +88,19 @@
       ]
     },
     "pricing": {
-      "input": 0,
-      "output": 0,
-      "cacheRead": 0,
+      "input": 0.1494,
+      "output": 0.44819,
+      "cacheRead": 0.02988,
       "cacheWrite": 0,
       "currency": "USD",
-      "per": 1000000
+      "per": 1000000,
+      "tiers": [
+        {
+          "input": 0.29879,
+          "output": 0.89637,
+          "contextThreshold": 32000
+        }
+      ]
     },
     "status": "active",
     "deprecationDate": null,
@@ -156,88 +112,43 @@
     ]
   },
   {
-    "id": "glm-4.6",
+    "id": "glm-5.3-flash",
     "provider": "zhipuai",
     "providerName": "Zhipu AI",
-    "displayName": "GLM-4.6",
-    "family": "glm",
-    "releaseDate": "2025-09-30",
-    "lastUpdated": "2025-09-30",
-    "knowledgeCutoff": "2025-04",
-    "contextWindow": 202752,
+    "displayName": "GLM-5.3-Flash",
+    "family": "glm-flash",
+    "releaseDate": "2026-08-26",
+    "lastUpdated": "2026-08-26",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
     "maxOutputTokens": 131072,
     "capabilities": {
       "tools": true,
-      "vision": false,
+      "vision": true,
       "reasoning": true,
       "streaming": true,
-      "json_mode": false,
+      "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
-      "structured_output": false,
+      "attachment": true,
+      "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image",
+        "video",
+        "pdf"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.6,
-      "output": 2.2,
-      "cacheRead": 0.11,
-      "cacheWrite": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "glm-4.5",
-    "provider": "zhipuai",
-    "providerName": "Zhipu AI",
-    "displayName": "GLM-4.5",
-    "family": "glm",
-    "releaseDate": "2025-07-28",
-    "lastUpdated": "2025-07-28",
-    "knowledgeCutoff": "2025-04",
-    "contextWindow": 131072,
-    "maxOutputTokens": 98304,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.6,
-      "output": 2.2,
-      "cacheRead": 0.11,
+      "input": 0.11952,
+      "output": 0.41831,
+      "cacheRead": 0.03436,
       "cacheWrite": 0,
       "currency": "USD",
       "per": 1000000
@@ -307,27 +218,27 @@
     ]
   },
   {
-    "id": "glm-5.3",
+    "id": "glm-4.5-flash",
     "provider": "zhipuai",
     "providerName": "Zhipu AI",
-    "displayName": "GLM-5.3",
-    "family": "glm",
-    "releaseDate": "2026-08-14",
-    "lastUpdated": "2026-08-14",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 131072,
+    "displayName": "GLM-4.5-Flash",
+    "family": "glm-flash",
+    "releaseDate": "2025-07-28",
+    "lastUpdated": "2025-07-28",
+    "knowledgeCutoff": "2025-04",
+    "contextWindow": 131072,
+    "maxOutputTokens": 98304,
     "capabilities": {
       "tools": true,
       "vision": false,
       "reasoning": true,
       "streaming": true,
-      "json_mode": true,
+      "json_mode": false,
       "system_prompt": true,
       "temperature": true,
       "attachment": false,
-      "structured_output": true,
-      "open_weights": true
+      "structured_output": false,
+      "open_weights": false
     },
     "modalities": {
       "input": [
@@ -338,9 +249,9 @@
       ]
     },
     "pricing": {
-      "input": 1.19516,
-      "output": 4.18306,
-      "cacheRead": 0.29879,
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
       "cacheWrite": 0,
       "currency": "USD",
       "per": 1000000
@@ -410,6 +321,296 @@
     ]
   },
   {
+    "id": "glm-4.7-flashx",
+    "provider": "zhipuai",
+    "providerName": "Zhipu AI",
+    "displayName": "GLM-4.7-FlashX",
+    "family": "glm-flash",
+    "releaseDate": "2026-01-19",
+    "lastUpdated": "2026-01-19",
+    "knowledgeCutoff": "2025-04",
+    "contextWindow": 202752,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.0747,
+      "output": 0.44819,
+      "cacheRead": 0.01494,
+      "cacheWrite": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "glm-4.7-flash",
+    "provider": "zhipuai",
+    "providerName": "Zhipu AI",
+    "displayName": "GLM-4.7-Flash",
+    "family": "glm-flash",
+    "releaseDate": "2026-01-19",
+    "lastUpdated": "2026-01-19",
+    "knowledgeCutoff": "2025-04",
+    "contextWindow": 202752,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "glm-5.3",
+    "provider": "zhipuai",
+    "providerName": "Zhipu AI",
+    "displayName": "GLM-5.3",
+    "family": "glm",
+    "releaseDate": "2026-08-14",
+    "lastUpdated": "2026-08-14",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1.19516,
+      "output": 4.18306,
+      "cacheRead": 0.29879,
+      "cacheWrite": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "glm-4.6v-flash",
+    "provider": "zhipuai",
+    "providerName": "Zhipu AI",
+    "displayName": "GLM-4.6V-Flash",
+    "family": "glmv-flash",
+    "releaseDate": "2025-12-08",
+    "lastUpdated": "2025-12-08",
+    "knowledgeCutoff": null,
+    "contextWindow": 131072,
+    "maxOutputTokens": 32768,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "glm-4.5",
+    "provider": "zhipuai",
+    "providerName": "Zhipu AI",
+    "displayName": "GLM-4.5",
+    "family": "glm",
+    "releaseDate": "2025-07-28",
+    "lastUpdated": "2025-07-28",
+    "knowledgeCutoff": "2025-04",
+    "contextWindow": 131072,
+    "maxOutputTokens": 98304,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.6,
+      "output": 2.2,
+      "cacheRead": 0.11,
+      "cacheWrite": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "glm-5.2",
+    "provider": "zhipuai",
+    "providerName": "Zhipu AI",
+    "displayName": "GLM-5.2",
+    "family": "glm",
+    "releaseDate": "2026-06-16",
+    "lastUpdated": "2026-06-16",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1.19516,
+      "output": 4.18306,
+      "cacheRead": 0.29879,
+      "cacheWrite": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
     "id": "glm-4.5v",
     "provider": "zhipuai",
     "providerName": "Zhipu AI",
@@ -467,64 +668,13 @@
     ]
   },
   {
-    "id": "glm-5.3-flash",
+    "id": "glm-5.4",
     "provider": "zhipuai",
     "providerName": "Zhipu AI",
-    "displayName": "GLM-5.3-Flash",
-    "family": "glm-flash",
-    "releaseDate": "2026-08-26",
-    "lastUpdated": "2026-08-26",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.11952,
-      "output": 0.41831,
-      "cacheRead": 0.03436,
-      "cacheWrite": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "glm-5.3-flashx-legal",
-    "provider": "zhipuai",
-    "providerName": "Zhipu AI",
-    "displayName": "GLM-5.3-FlashX-Legal",
-    "family": "glm-flash-legal",
-    "releaseDate": "2026-11-02",
-    "lastUpdated": "2026-11-02",
+    "displayName": "GLM-5.4",
+    "family": "glm",
+    "releaseDate": "2026-11-23",
+    "lastUpdated": "2026-11-23",
     "knowledgeCutoff": null,
     "contextWindow": 1000000,
     "maxOutputTokens": 131072,
@@ -546,109 +696,6 @@
         "image",
         "video",
         "pdf"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.29943,
-      "output": 1.04801,
-      "cacheRead": 0.08534,
-      "cacheWrite": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "glm-5",
-    "provider": "zhipuai",
-    "providerName": "Zhipu AI",
-    "displayName": "GLM-5",
-    "family": "glm",
-    "releaseDate": "2026-02-12",
-    "lastUpdated": "2026-02-12",
-    "knowledgeCutoff": null,
-    "contextWindow": 202752,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.59758,
-      "output": 2.68911,
-      "cacheRead": 0.1494,
-      "cacheWrite": 0,
-      "currency": "USD",
-      "per": 1000000,
-      "tiers": [
-        {
-          "input": 0.89637,
-          "output": 3.28669,
-          "contextThreshold": 32000
-        }
-      ]
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "glm-5.2",
-    "provider": "zhipuai",
-    "providerName": "Zhipu AI",
-    "displayName": "GLM-5.2",
-    "family": "glm",
-    "releaseDate": "2026-06-13",
-    "lastUpdated": "2026-06-13",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
       ],
       "output": [
         "text"
@@ -723,16 +770,16 @@
     ]
   },
   {
-    "id": "glm-4.7-flashx",
+    "id": "glm-4.5-air",
     "provider": "zhipuai",
     "providerName": "Zhipu AI",
-    "displayName": "GLM-4.7-FlashX",
-    "family": "glm-flash",
-    "releaseDate": "2026-01-19",
-    "lastUpdated": "2026-01-19",
+    "displayName": "GLM-4.5-Air",
+    "family": "glm-air",
+    "releaseDate": "2025-07-28",
+    "lastUpdated": "2025-07-28",
     "knowledgeCutoff": "2025-04",
-    "contextWindow": 202752,
-    "maxOutputTokens": 131072,
+    "contextWindow": 131072,
+    "maxOutputTokens": 98304,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -754,12 +801,19 @@
       ]
     },
     "pricing": {
-      "input": 0.0747,
-      "output": 0.44819,
-      "cacheRead": 0.01494,
+      "input": 0.11952,
+      "output": 0.89637,
+      "cacheRead": 0.0239,
       "cacheWrite": 0,
       "currency": "USD",
-      "per": 1000000
+      "per": 1000000,
+      "tiers": [
+        {
+          "input": 0.17927,
+          "output": 1.19516,
+          "contextThreshold": 32000
+        }
+      ]
     },
     "status": "active",
     "deprecationDate": null,
@@ -776,8 +830,8 @@
     "providerName": "Zhipu AI",
     "displayName": "GLM-5V-Turbo",
     "family": "glmv-turbo",
-    "releaseDate": "2026-04-01",
-    "lastUpdated": "2026-04-01",
+    "releaseDate": "2026-04-02",
+    "lastUpdated": "2026-04-02",
     "knowledgeCutoff": null,
     "contextWindow": 202752,
     "maxOutputTokens": 131072,
@@ -829,13 +883,64 @@
     ]
   },
   {
-    "id": "glm-4.7-flash",
+    "id": "glm-5.3-flashx-legal",
     "provider": "zhipuai",
     "providerName": "Zhipu AI",
-    "displayName": "GLM-4.7-Flash",
-    "family": "glm-flash",
-    "releaseDate": "2026-01-19",
-    "lastUpdated": "2026-01-19",
+    "displayName": "GLM-5.3-FlashX-Legal",
+    "family": "glm-flash-legal",
+    "releaseDate": "2026-11-02",
+    "lastUpdated": "2026-11-02",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.29943,
+      "output": 1.04801,
+      "cacheRead": 0.08534,
+      "cacheWrite": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "glm-4.6",
+    "provider": "zhipuai",
+    "providerName": "Zhipu AI",
+    "displayName": "GLM-4.6",
+    "family": "glm",
+    "releaseDate": "2025-09-30",
+    "lastUpdated": "2025-09-30",
     "knowledgeCutoff": "2025-04",
     "contextWindow": 202752,
     "maxOutputTokens": 131072,
@@ -860,117 +965,12 @@
       ]
     },
     "pricing": {
-      "input": 0,
-      "output": 0,
-      "cacheRead": 0,
+      "input": 0.6,
+      "output": 2.2,
+      "cacheRead": 0.11,
       "cacheWrite": 0,
       "currency": "USD",
       "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "glm-4.5-flash",
-    "provider": "zhipuai",
-    "providerName": "Zhipu AI",
-    "displayName": "GLM-4.5-Flash",
-    "family": "glm-flash",
-    "releaseDate": "2025-07-28",
-    "lastUpdated": "2025-07-28",
-    "knowledgeCutoff": "2025-04",
-    "contextWindow": 131072,
-    "maxOutputTokens": 98304,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "cacheRead": 0,
-      "cacheWrite": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "glm-4.6v",
-    "provider": "zhipuai",
-    "providerName": "Zhipu AI",
-    "displayName": "GLM-4.6V",
-    "family": "glmv",
-    "releaseDate": "2025-12-08",
-    "lastUpdated": "2025-12-08",
-    "knowledgeCutoff": "2025-04",
-    "contextWindow": 131072,
-    "maxOutputTokens": 32768,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.1494,
-      "output": 0.44819,
-      "cacheRead": 0.02988,
-      "cacheWrite": 0,
-      "currency": "USD",
-      "per": 1000000,
-      "tiers": [
-        {
-          "input": 0.29879,
-          "output": 0.89637,
-          "contextThreshold": 32000
-        }
-      ]
     },
     "status": "active",
     "deprecationDate": null,

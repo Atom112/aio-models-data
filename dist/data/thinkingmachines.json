@@ -141,6 +141,53 @@
     ]
   },
   {
+    "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16:peft:262144",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "Nemotron 3.5 Super VL 120B A12B",
+    "family": "nemotron-super",
+    "releaseDate": "2026-10-15",
+    "lastUpdated": "2026-10-15",
+    "knowledgeCutoff": null,
+    "contextWindow": 262144,
+    "maxOutputTokens": 262144,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.57,
+      "output": 1.44,
+      "cacheRead": 0.114,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
     "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
     "provider": "thinkingmachines",
     "providerName": "Thinking Machines",
@@ -188,53 +235,6 @@
     ]
   },
   {
-    "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
-    "provider": "thinkingmachines",
-    "providerName": "Thinking Machines",
-    "displayName": "Nemotron 3.5 Lightning 30B A3B",
-    "family": "nemotron-lightning",
-    "releaseDate": "2026-08-11",
-    "lastUpdated": "2026-08-11",
-    "knowledgeCutoff": "2025-09",
-    "contextWindow": 65536,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.184,
-      "output": 0.495,
-      "cacheRead": 0.0368,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
     "id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
     "provider": "thinkingmachines",
     "providerName": "Thinking Machines",
@@ -269,6 +269,53 @@
       "input": 0.57,
       "output": 1.44,
       "cacheRead": 0.114,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "Nemotron 3.5 Lightning 30B A3B",
+    "family": "nemotron-lightning",
+    "releaseDate": "2026-08-11",
+    "lastUpdated": "2026-08-11",
+    "knowledgeCutoff": "2025-09",
+    "contextWindow": 65536,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.184,
+      "output": 0.495,
+      "cacheRead": 0.0368,
       "currency": "USD",
       "per": 1000000
     },
@@ -329,13 +376,681 @@
     ]
   },
   {
-    "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16:peft:262144",
+    "id": "thinkingmachines/Inkling-Small",
     "provider": "thinkingmachines",
     "providerName": "Thinking Machines",
-    "displayName": "Nemotron 3.5 Super VL 120B A12B",
-    "family": "nemotron-super",
-    "releaseDate": "2026-10-15",
-    "lastUpdated": "2026-10-15",
+    "displayName": "Inkling Small",
+    "family": "inkling-small",
+    "releaseDate": "2026-07-30",
+    "lastUpdated": "2026-07-30",
+    "knowledgeCutoff": "2026-04",
+    "contextWindow": 65536,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.58,
+      "output": 1.44,
+      "cacheRead": 0.116,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "thinkingmachines/Inkling-2-Small:peft:262144",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "Inkling 2 Small",
+    "family": "inkling-small",
+    "releaseDate": "2026-11-05",
+    "lastUpdated": "2026-11-12",
+    "knowledgeCutoff": "2026-09",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 262144,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.3,
+      "output": 1,
+      "cacheRead": 0.03,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "thinkingmachines/Inkling:peft:262144",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "Inkling (256K)",
+    "family": "inkling",
+    "releaseDate": "2026-07-15",
+    "lastUpdated": "2026-07-15",
+    "knowledgeCutoff": "2026-04",
+    "contextWindow": 262144,
+    "maxOutputTokens": 262144,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1.87,
+      "output": 4.68,
+      "cacheRead": 0.374,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "deprecated",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "thinkingmachines/Inkling:peft:262144:sampling-nvfp4",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "Inkling",
+    "family": "inkling",
+    "releaseDate": "2026-07-15",
+    "lastUpdated": "2026-07-15",
+    "knowledgeCutoff": "2026-04",
+    "contextWindow": 262144,
+    "maxOutputTokens": 262144,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1,
+      "output": 4.05,
+      "cacheRead": 0.17,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "deprecated",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "thinkingmachines/Inkling-2-Mini-Base:peft:262144",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "Inkling 2 Mini Base",
+    "family": "inkling-mini-base",
+    "releaseDate": "2026-12-11",
+    "lastUpdated": "2026-12-11",
+    "knowledgeCutoff": null,
+    "contextWindow": 524288,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.15,
+      "output": 0.5,
+      "cacheRead": 0.015,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "thinkingmachines/Inkling-Small:peft:262144",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "Inkling Small",
+    "family": "inkling-small",
+    "releaseDate": "2026-07-30",
+    "lastUpdated": "2026-07-30",
+    "knowledgeCutoff": "2026-04",
+    "contextWindow": 262144,
+    "maxOutputTokens": 262144,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.58,
+      "output": 1.44,
+      "cacheRead": 0.116,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "thinkingmachines/Inkling-2-Mini-Base",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "Inkling 2 Mini Base",
+    "family": "inkling-mini-base",
+    "releaseDate": "2026-12-11",
+    "lastUpdated": "2026-12-11",
+    "knowledgeCutoff": null,
+    "contextWindow": 524288,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.15,
+      "output": 0.5,
+      "cacheRead": 0.015,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "thinkingmachines/Inkling-Small:peft:262144:sampling-nvfp4",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "Inkling Small",
+    "family": "inkling-small",
+    "releaseDate": "2026-07-30",
+    "lastUpdated": "2026-07-30",
+    "knowledgeCutoff": "2026-04",
+    "contextWindow": 262144,
+    "maxOutputTokens": 262144,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.3,
+      "output": 1.2,
+      "cacheRead": 0.06,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "deprecated",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "thinkingmachines/Inkling",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "Inkling",
+    "family": "inkling",
+    "releaseDate": "2026-07-15",
+    "lastUpdated": "2026-07-15",
+    "knowledgeCutoff": "2026-04",
+    "contextWindow": 65536,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1.87,
+      "output": 4.68,
+      "cacheRead": 0.374,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "deprecated",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "thinkingmachines/Inkling-2-Mini",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "Inkling 2 Mini",
+    "family": "inkling-mini",
+    "releaseDate": "2026-11-20",
+    "lastUpdated": "2026-11-20",
+    "knowledgeCutoff": "2026-09",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.15,
+      "output": 0.5,
+      "cacheRead": 0.015,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "thinkingmachines/Inkling-2-Mini:peft:262144",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "Inkling 2 Mini",
+    "family": "inkling-mini",
+    "releaseDate": "2026-11-20",
+    "lastUpdated": "2026-11-20",
+    "knowledgeCutoff": "2026-09",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.15,
+      "output": 0.5,
+      "cacheRead": 0.015,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "thinkingmachines/Inkling-2-Small",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "Inkling 2 Small",
+    "family": "inkling-small",
+    "releaseDate": "2026-11-05",
+    "lastUpdated": "2026-11-12",
+    "knowledgeCutoff": "2026-09",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 262144,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.3,
+      "output": 1,
+      "cacheRead": 0.03,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017:peft:262144",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "DeepSeek V4.1 Flash 1017",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-10-17",
+    "lastUpdated": "2026-10-17",
+    "knowledgeCutoff": "2025-05",
+    "contextWindow": 262144,
+    "maxOutputTokens": 262144,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.35,
+      "output": 1.4,
+      "cacheRead": 0.035,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "deepseek-ai/DeepSeek-V4.1-Flash:peft:262144",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "DeepSeek V4.1 Flash",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-09-10",
+    "lastUpdated": "2026-09-10",
+    "knowledgeCutoff": "2025-05",
+    "contextWindow": 262144,
+    "maxOutputTokens": 262144,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.6,
+      "output": 3.6,
+      "cacheRead": 0.12,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "zai-org/GLM-5.3-Flash:peft:262144",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "GLM-5.3-Flash",
+    "family": "glm-flash",
+    "releaseDate": "2026-08-26",
+    "lastUpdated": "2026-08-26",
     "knowledgeCutoff": null,
     "contextWindow": 262144,
     "maxOutputTokens": 262144,
@@ -360,9 +1075,9 @@
       ]
     },
     "pricing": {
-      "input": 0.57,
-      "output": 1.44,
-      "cacheRead": 0.114,
+      "input": 0.6,
+      "output": 1.4,
+      "cacheRead": 0.12,
       "currency": "USD",
       "per": 1000000
     },
@@ -376,13 +1091,13 @@
     ]
   },
   {
-    "id": "moonshotai/Kimi-K3.1-Pro:peft:262144",
+    "id": "zai-org/GLM-5.3:peft:262144",
     "provider": "thinkingmachines",
     "providerName": "Thinking Machines",
-    "displayName": "Kimi K3.1 Pro",
-    "family": "kimi-pro",
-    "releaseDate": "2026-10-23",
-    "lastUpdated": "2026-10-23",
+    "displayName": "GLM-5.3",
+    "family": "glm",
+    "releaseDate": "2026-08-14",
+    "lastUpdated": "2026-08-14",
     "knowledgeCutoff": null,
     "contextWindow": 262144,
     "maxOutputTokens": 262144,
@@ -393,7 +1108,7 @@
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
-      "temperature": false,
+      "temperature": true,
       "attachment": false,
       "structured_output": false,
       "open_weights": true
@@ -407,9 +1122,9 @@
       ]
     },
     "pricing": {
-      "input": 6,
-      "output": 25,
-      "cacheRead": 1.2,
+      "input": 3.78,
+      "output": 12.15,
+      "cacheRead": 0.756,
       "currency": "USD",
       "per": 1000000
     },
@@ -423,14 +1138,14 @@
     ]
   },
   {
-    "id": "moonshotai/Kimi-K2.6",
+    "id": "openai/gpt-oss-120b",
     "provider": "thinkingmachines",
     "providerName": "Thinking Machines",
-    "displayName": "Kimi K2.6",
-    "family": "kimi",
-    "releaseDate": "2026-04-20",
-    "lastUpdated": "2026-04-20",
-    "knowledgeCutoff": "2025-01",
+    "displayName": "GPT OSS 120B",
+    "family": "gpt-oss",
+    "releaseDate": "2025-08-05",
+    "lastUpdated": "2025-08-05",
+    "knowledgeCutoff": "2024-06",
     "contextWindow": 32768,
     "maxOutputTokens": 32768,
     "capabilities": {
@@ -454,9 +1169,9 @@
       ]
     },
     "pricing": {
-      "input": 2.205,
-      "output": 5.49,
-      "cacheRead": 0.441,
+      "input": 0.33,
+      "output": 0.84,
+      "cacheRead": 0.066,
       "currency": "USD",
       "per": 1000000
     },
@@ -470,14 +1185,61 @@
     ]
   },
   {
-    "id": "moonshotai/Kimi-K2.6:peft:131072",
+    "id": "openai/gpt-oss-20b",
     "provider": "thinkingmachines",
     "providerName": "Thinking Machines",
-    "displayName": "Kimi K2.6",
-    "family": "kimi",
-    "releaseDate": "2026-04-20",
-    "lastUpdated": "2026-04-20",
-    "knowledgeCutoff": "2025-01",
+    "displayName": "GPT OSS 20B",
+    "family": "gpt-oss",
+    "releaseDate": "2025-08-05",
+    "lastUpdated": "2025-08-05",
+    "knowledgeCutoff": "2024-06",
+    "contextWindow": 32768,
+    "maxOutputTokens": 32768,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.18,
+      "output": 0.45,
+      "cacheRead": 0.036,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "deprecated",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "openai/gpt-oss-120b:peft:131072",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "GPT OSS 120B",
+    "family": "gpt-oss",
+    "releaseDate": "2025-08-05",
+    "lastUpdated": "2025-08-05",
+    "knowledgeCutoff": "2024-06",
     "contextWindow": 131072,
     "maxOutputTokens": 131072,
     "capabilities": {
@@ -501,9 +1263,9 @@
       ]
     },
     "pricing": {
-      "input": 2.205,
-      "output": 5.49,
-      "cacheRead": 0.441,
+      "input": 0.33,
+      "output": 0.84,
+      "cacheRead": 0.066,
       "currency": "USD",
       "per": 1000000
     },
@@ -517,13 +1279,201 @@
     ]
   },
   {
-    "id": "Qwen/Qwen3.5-4B:peft:262144",
+    "id": "Qwen/Qwen3.5-4B",
     "provider": "thinkingmachines",
     "providerName": "Thinking Machines",
     "displayName": "Qwen3.5 4B",
     "family": "qwen",
     "releaseDate": "2026-03-02",
     "lastUpdated": "2026-03-02",
+    "knowledgeCutoff": null,
+    "contextWindow": 65536,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.1,
+      "output": 0.5,
+      "cacheRead": 0.02,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "Qwen/Qwen3.5-9B",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "Qwen3.5 9B",
+    "family": "qwen",
+    "releaseDate": "2026-02-23",
+    "lastUpdated": "2026-02-23",
+    "knowledgeCutoff": null,
+    "contextWindow": 65536,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.3,
+      "output": 0.807,
+      "cacheRead": 0.06,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "Qwen/Qwen4-35B-A3B",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "Qwen4 35B-A3B",
+    "family": "qwen",
+    "releaseDate": "2026-12-04",
+    "lastUpdated": "2026-12-04",
+    "knowledgeCutoff": null,
+    "contextWindow": 65536,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.12,
+      "output": 0.96,
+      "cacheRead": 0.012,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "Qwen/Qwen3.6-35B-A3B",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "Qwen3.6 35B-A3B",
+    "family": "qwen",
+    "releaseDate": "2026-04-17",
+    "lastUpdated": "2026-04-17",
+    "knowledgeCutoff": null,
+    "contextWindow": 65536,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.45,
+      "output": 1.335,
+      "cacheRead": 0.09,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "Qwen/Qwen3.6-35B-A3B:peft:262144",
+    "provider": "thinkingmachines",
+    "providerName": "Thinking Machines",
+    "displayName": "Qwen3.6 35B-A3B",
+    "family": "qwen",
+    "releaseDate": "2026-04-17",
+    "lastUpdated": "2026-04-17",
     "knowledgeCutoff": null,
     "contextWindow": 262144,
     "maxOutputTokens": 262144,
@@ -548,9 +1498,9 @@
       ]
     },
     "pricing": {
-      "input": 0.33,
-      "output": 1.005,
-      "cacheRead": 0.066,
+      "input": 0.45,
+      "output": 1.335,
+      "cacheRead": 0.09,
       "currency": "USD",
       "per": 1000000
     },
@@ -595,9 +1545,9 @@
       ]
     },
     "pricing": {
-      "input": 0.6975,
-      "output": 5.595,
-      "cacheRead": 0.1395,
+      "input": 0.5,
+      "output": 3.5,
+      "cacheRead": 0.1,
       "currency": "USD",
       "per": 1000000
     },
@@ -705,13 +1655,13 @@
     ]
   },
   {
-    "id": "Qwen/Qwen3.8-27B:peft:262144",
+    "id": "Qwen/Qwen3.5-4B:peft:262144",
     "provider": "thinkingmachines",
     "providerName": "Thinking Machines",
-    "displayName": "Qwen3.8 27B",
+    "displayName": "Qwen3.5 4B",
     "family": "qwen",
-    "releaseDate": "2026-08-14",
-    "lastUpdated": "2026-08-14",
+    "releaseDate": "2026-03-02",
+    "lastUpdated": "2026-03-02",
     "knowledgeCutoff": null,
     "contextWindow": 262144,
     "maxOutputTokens": 262144,
@@ -736,9 +1686,9 @@
       ]
     },
     "pricing": {
-      "input": 0.6975,
-      "output": 5.595,
-      "cacheRead": 0.1395,
+      "input": 0.1,
+      "output": 0.5,
+      "cacheRead": 0.02,
       "currency": "USD",
       "per": 1000000
     },
@@ -752,16 +1702,16 @@
     ]
   },
   {
-    "id": "Qwen/Qwen3.5-9B",
+    "id": "Qwen/Qwen4-35B-A3B:peft:262144",
     "provider": "thinkingmachines",
     "providerName": "Thinking Machines",
-    "displayName": "Qwen3.5 9B",
+    "displayName": "Qwen4 35B-A3B",
     "family": "qwen",
-    "releaseDate": "2026-02-23",
-    "lastUpdated": "2026-02-23",
+    "releaseDate": "2026-12-04",
+    "lastUpdated": "2026-12-04",
     "knowledgeCutoff": null,
-    "contextWindow": 65536,
-    "maxOutputTokens": 65536,
+    "contextWindow": 262144,
+    "maxOutputTokens": 262144,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -783,9 +1733,9 @@
       ]
     },
     "pricing": {
-      "input": 0.3,
-      "output": 0.807,
-      "cacheRead": 0.06,
+      "input": 0.12,
+      "output": 0.96,
+      "cacheRead": 0.012,
       "currency": "USD",
       "per": 1000000
     },
@@ -846,16 +1796,16 @@
     ]
   },
   {
-    "id": "Qwen/Qwen3.5-397B-A17B",
+    "id": "Qwen/Qwen3.8-27B:peft:262144",
     "provider": "thinkingmachines",
     "providerName": "Thinking Machines",
-    "displayName": "Qwen3.5 397B-A17B",
+    "displayName": "Qwen3.8 27B",
     "family": "qwen",
-    "releaseDate": "2026-02-15",
-    "lastUpdated": "2026-02-15",
+    "releaseDate": "2026-08-14",
+    "lastUpdated": "2026-08-14",
     "knowledgeCutoff": null,
-    "contextWindow": 65536,
-    "maxOutputTokens": 65536,
+    "contextWindow": 262144,
+    "maxOutputTokens": 262144,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -877,56 +1827,9 @@
       ]
     },
     "pricing": {
-      "input": 1.65,
-      "output": 7.5,
-      "cacheRead": 0.33,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "Qwen/Qwen3.6-35B-A3B",
-    "provider": "thinkingmachines",
-    "providerName": "Thinking Machines",
-    "displayName": "Qwen3.6 35B-A3B",
-    "family": "qwen",
-    "releaseDate": "2026-04-17",
-    "lastUpdated": "2026-04-17",
-    "knowledgeCutoff": null,
-    "contextWindow": 65536,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.45,
-      "output": 1.335,
-      "cacheRead": 0.09,
+      "input": 0.5,
+      "output": 3.5,
+      "cacheRead": 0.1,
       "currency": "USD",
       "per": 1000000
     },
@@ -987,13 +1890,13 @@
     ]
   },
   {
-    "id": "Qwen/Qwen3.5-4B",
+    "id": "Qwen/Qwen3.5-397B-A17B",
     "provider": "thinkingmachines",
     "providerName": "Thinking Machines",
-    "displayName": "Qwen3.5 4B",
+    "displayName": "Qwen3.5 397B-A17B",
     "family": "qwen",
-    "releaseDate": "2026-03-02",
-    "lastUpdated": "2026-03-02",
+    "releaseDate": "2026-02-15",
+    "lastUpdated": "2026-02-15",
     "knowledgeCutoff": null,
     "contextWindow": 65536,
     "maxOutputTokens": 65536,
@@ -1018,9 +1921,9 @@
       ]
     },
     "pricing": {
-      "input": 0.33,
-      "output": 1.005,
-      "cacheRead": 0.066,
+      "input": 1.65,
+      "output": 7.5,
+      "cacheRead": 0.33,
       "currency": "USD",
       "per": 1000000
     },
@@ -1034,61 +1937,14 @@
     ]
   },
   {
-    "id": "Qwen/Qwen3.6-35B-A3B:peft:262144",
+    "id": "moonshotai/Kimi-K2.6",
     "provider": "thinkingmachines",
     "providerName": "Thinking Machines",
-    "displayName": "Qwen3.6 35B-A3B",
-    "family": "qwen",
-    "releaseDate": "2026-04-17",
-    "lastUpdated": "2026-04-17",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.45,
-      "output": 1.335,
-      "cacheRead": 0.09,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "openai/gpt-oss-120b",
-    "provider": "thinkingmachines",
-    "providerName": "Thinking Machines",
-    "displayName": "GPT OSS 120B",
-    "family": "gpt-oss",
-    "releaseDate": "2025-08-05",
-    "lastUpdated": "2025-08-05",
-    "knowledgeCutoff": "2024-06",
+    "displayName": "Kimi K2.6",
+    "family": "kimi",
+    "releaseDate": "2026-04-20",
+    "lastUpdated": "2026-04-20",
+    "knowledgeCutoff": "2025-01",
     "contextWindow": 32768,
     "maxOutputTokens": 32768,
     "capabilities": {
@@ -1112,9 +1968,9 @@
       ]
     },
     "pricing": {
-      "input": 0.33,
-      "output": 0.84,
-      "cacheRead": 0.066,
+      "input": 2.205,
+      "output": 5.49,
+      "cacheRead": 0.441,
       "currency": "USD",
       "per": 1000000
     },
@@ -1128,14 +1984,14 @@
     ]
   },
   {
-    "id": "openai/gpt-oss-120b:peft:131072",
+    "id": "moonshotai/Kimi-K2.6:peft:131072",
     "provider": "thinkingmachines",
     "providerName": "Thinking Machines",
-    "displayName": "GPT OSS 120B",
-    "family": "gpt-oss",
-    "releaseDate": "2025-08-05",
-    "lastUpdated": "2025-08-05",
-    "knowledgeCutoff": "2024-06",
+    "displayName": "Kimi K2.6",
+    "family": "kimi",
+    "releaseDate": "2026-04-20",
+    "lastUpdated": "2026-04-20",
+    "knowledgeCutoff": "2025-01",
     "contextWindow": 131072,
     "maxOutputTokens": 131072,
     "capabilities": {
@@ -1159,9 +2015,9 @@
       ]
     },
     "pricing": {
-      "input": 0.33,
-      "output": 0.84,
-      "cacheRead": 0.066,
+      "input": 2.205,
+      "output": 5.49,
+      "cacheRead": 0.441,
       "currency": "USD",
       "per": 1000000
     },
@@ -1175,16 +2031,16 @@
     ]
   },
   {
-    "id": "openai/gpt-oss-20b",
+    "id": "moonshotai/Kimi-K3.1-Pro:peft:262144",
     "provider": "thinkingmachines",
     "providerName": "Thinking Machines",
-    "displayName": "GPT OSS 20B",
-    "family": "gpt-oss",
-    "releaseDate": "2025-08-05",
-    "lastUpdated": "2025-08-05",
-    "knowledgeCutoff": "2024-06",
-    "contextWindow": 32768,
-    "maxOutputTokens": 32768,
+    "displayName": "Kimi K3.1 Pro",
+    "family": "kimi-pro",
+    "releaseDate": "2026-10-23",
+    "lastUpdated": "2026-10-23",
+    "knowledgeCutoff": null,
+    "contextWindow": 262144,
+    "maxOutputTokens": 262144,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -1192,7 +2048,7 @@
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
-      "temperature": true,
+      "temperature": false,
       "attachment": false,
       "structured_output": false,
       "open_weights": true
@@ -1206,677 +2062,9 @@
       ]
     },
     "pricing": {
-      "input": 0.18,
-      "output": 0.45,
-      "cacheRead": 0.036,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "deprecated",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "thinkingmachines/Inkling-Small",
-    "provider": "thinkingmachines",
-    "providerName": "Thinking Machines",
-    "displayName": "Inkling Small",
-    "family": "inkling-small",
-    "releaseDate": "2026-07-30",
-    "lastUpdated": "2026-07-30",
-    "knowledgeCutoff": null,
-    "contextWindow": 65536,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.58,
-      "output": 1.44,
-      "cacheRead": 0.116,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "thinkingmachines/Inkling-2-Small",
-    "provider": "thinkingmachines",
-    "providerName": "Thinking Machines",
-    "displayName": "Inkling 2 Small",
-    "family": "inkling-small",
-    "releaseDate": "2026-11-05",
-    "lastUpdated": "2026-11-12",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.3,
-      "output": 1,
-      "cacheRead": 0.03,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "thinkingmachines/Inkling-Small:peft:262144",
-    "provider": "thinkingmachines",
-    "providerName": "Thinking Machines",
-    "displayName": "Inkling Small",
-    "family": "inkling-small",
-    "releaseDate": "2026-07-30",
-    "lastUpdated": "2026-07-30",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.58,
-      "output": 1.44,
-      "cacheRead": 0.116,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "thinkingmachines/Inkling-2-Small:peft:262144",
-    "provider": "thinkingmachines",
-    "providerName": "Thinking Machines",
-    "displayName": "Inkling 2 Small",
-    "family": "inkling-small",
-    "releaseDate": "2026-11-05",
-    "lastUpdated": "2026-11-12",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.3,
-      "output": 1,
-      "cacheRead": 0.03,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "thinkingmachines/Inkling-2-Mini:peft:262144",
-    "provider": "thinkingmachines",
-    "providerName": "Thinking Machines",
-    "displayName": "Inkling 2 Mini",
-    "family": "inkling-mini",
-    "releaseDate": "2026-11-20",
-    "lastUpdated": "2026-11-20",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.15,
-      "output": 0.5,
-      "cacheRead": 0.015,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "thinkingmachines/Inkling:peft:262144",
-    "provider": "thinkingmachines",
-    "providerName": "Thinking Machines",
-    "displayName": "Inkling (256K)",
-    "family": "inkling",
-    "releaseDate": "2026-07-15",
-    "lastUpdated": "2026-07-15",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.87,
-      "output": 4.68,
-      "cacheRead": 0.374,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "deprecated",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "thinkingmachines/Inkling",
-    "provider": "thinkingmachines",
-    "providerName": "Thinking Machines",
-    "displayName": "Inkling",
-    "family": "inkling",
-    "releaseDate": "2026-07-15",
-    "lastUpdated": "2026-07-15",
-    "knowledgeCutoff": null,
-    "contextWindow": 65536,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.87,
-      "output": 4.68,
-      "cacheRead": 0.374,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "deprecated",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "thinkingmachines/Inkling-2-Mini",
-    "provider": "thinkingmachines",
-    "providerName": "Thinking Machines",
-    "displayName": "Inkling 2 Mini",
-    "family": "inkling-mini",
-    "releaseDate": "2026-11-20",
-    "lastUpdated": "2026-11-20",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.15,
-      "output": 0.5,
-      "cacheRead": 0.015,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "thinkingmachines/Inkling-Small:peft:262144:sampling-nvfp4",
-    "provider": "thinkingmachines",
-    "providerName": "Thinking Machines",
-    "displayName": "Inkling Small",
-    "family": "inkling-small",
-    "releaseDate": "2026-07-30",
-    "lastUpdated": "2026-07-30",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.3,
-      "output": 1.2,
-      "cacheRead": 0.06,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "thinkingmachines/Inkling:peft:262144:sampling-nvfp4",
-    "provider": "thinkingmachines",
-    "providerName": "Thinking Machines",
-    "displayName": "Inkling",
-    "family": "inkling",
-    "releaseDate": "2026-07-15",
-    "lastUpdated": "2026-07-15",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1,
-      "output": 4.05,
-      "cacheRead": 0.17,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "zai-org/GLM-5.3:peft:262144",
-    "provider": "thinkingmachines",
-    "providerName": "Thinking Machines",
-    "displayName": "GLM-5.3",
-    "family": "glm",
-    "releaseDate": "2026-08-14",
-    "lastUpdated": "2026-08-14",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 3.78,
-      "output": 12.15,
-      "cacheRead": 0.756,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "zai-org/GLM-5.3-Flash:peft:262144",
-    "provider": "thinkingmachines",
-    "providerName": "Thinking Machines",
-    "displayName": "GLM-5.3-Flash",
-    "family": "glm-flash",
-    "releaseDate": "2026-08-26",
-    "lastUpdated": "2026-08-26",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.84,
-      "output": 2.11,
-      "cacheRead": 0.168,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017:peft:262144",
-    "provider": "thinkingmachines",
-    "providerName": "Thinking Machines",
-    "displayName": "DeepSeek V4.1 Flash 1017",
-    "family": "deepseek-flash",
-    "releaseDate": "2026-10-17",
-    "lastUpdated": "2026-10-17",
-    "knowledgeCutoff": "2025-05",
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.6,
-      "output": 3.6,
-      "cacheRead": 0.12,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "deepseek-ai/DeepSeek-V4.1-Flash:peft:262144",
-    "provider": "thinkingmachines",
-    "providerName": "Thinking Machines",
-    "displayName": "DeepSeek V4.1 Flash",
-    "family": "deepseek-flash",
-    "releaseDate": "2026-09-10",
-    "lastUpdated": "2026-09-10",
-    "knowledgeCutoff": "2025-05",
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.6,
-      "output": 3.6,
-      "cacheRead": 0.12,
+      "input": 4,
+      "output": 15,
+      "cacheRead": 0.8,
       "currency": "USD",
       "per": 1000000
     },

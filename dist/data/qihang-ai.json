@@ -62,16 +62,16 @@
     ]
   },
   {
-    "id": "claude-haiku-4-5-20251001",
+    "id": "gemini-3-pro-preview",
     "provider": "qihang-ai",
     "providerName": "QiHang",
-    "displayName": "Claude Haiku 4.5",
-    "family": "claude-haiku",
-    "releaseDate": "2025-10-15",
-    "lastUpdated": "2025-10-15",
-    "knowledgeCutoff": "2025-02-28",
-    "contextWindow": 200000,
-    "maxOutputTokens": 64000,
+    "displayName": "Gemini 3 Pro Preview",
+    "family": "gemini-pro",
+    "releaseDate": "2025-11-18",
+    "lastUpdated": "2025-11-18",
+    "knowledgeCutoff": "2025-11",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 65000,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -88,15 +88,16 @@
       "input": [
         "text",
         "image",
-        "pdf"
+        "audio",
+        "video"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.14,
-      "output": 0.71,
+      "input": 0.57,
+      "output": 3.43,
       "currency": "USD",
       "per": 1000000
     },
@@ -172,55 +173,6 @@
     ]
   },
   {
-    "id": "gemini-3-pro-preview",
-    "provider": "qihang-ai",
-    "providerName": "QiHang",
-    "displayName": "Gemini 3 Pro Preview",
-    "family": "gemini-pro",
-    "releaseDate": "2025-11-18",
-    "lastUpdated": "2025-11-18",
-    "knowledgeCutoff": "2025-11",
-    "contextWindow": 1000000,
-    "maxOutputTokens": 65000,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.57,
-      "output": 3.43,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
     "id": "gpt-5-mini",
     "provider": "qihang-ai",
     "providerName": "QiHang",
@@ -228,7 +180,7 @@
     "family": "gpt-mini",
     "releaseDate": "2025-08-07",
     "lastUpdated": "2025-08-07",
-    "knowledgeCutoff": "2024-09-30",
+    "knowledgeCutoff": "2024-05-31",
     "contextWindow": 200000,
     "maxOutputTokens": 64000,
     "capabilities": {
@@ -255,6 +207,54 @@
     "pricing": {
       "input": 0.04,
       "output": 0.29,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "claude-haiku-4-5-20251001",
+    "provider": "qihang-ai",
+    "providerName": "QiHang",
+    "displayName": "Claude Haiku 4.5",
+    "family": "claude-haiku",
+    "releaseDate": "2025-10-15",
+    "lastUpdated": "2025-10-15",
+    "knowledgeCutoff": "2025-02-28",
+    "contextWindow": 200000,
+    "maxOutputTokens": 64000,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.14,
+      "output": 0.71,
       "currency": "USD",
       "per": 1000000
     },

@@ -1,15 +1,63 @@
 [
   {
-    "id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "id": "@cf/thinkingmachines/inkling-2-small",
     "provider": "cloudflare-workers-ai",
     "providerName": "Cloudflare Workers AI",
-    "displayName": "Mistral Small 3.1 24B Instruct",
-    "family": "mistral-small",
-    "releaseDate": "2025-03-17",
-    "lastUpdated": "2025-03-17",
-    "knowledgeCutoff": "2024-06",
-    "contextWindow": 128000,
-    "maxOutputTokens": 128000,
+    "displayName": "Inkling 2 Small",
+    "family": "inkling-small",
+    "releaseDate": "2026-11-05",
+    "lastUpdated": "2026-11-12",
+    "knowledgeCutoff": "2026-09",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 1048576,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.3,
+      "output": 1,
+      "cacheRead": 0.1,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "provider": "cloudflare-workers-ai",
+    "providerName": "Cloudflare Workers AI",
+    "displayName": "Llama 4 Scout 17B 16E Instruct",
+    "family": "llama",
+    "releaseDate": "2025-04-05",
+    "lastUpdated": "2025-04-05",
+    "knowledgeCutoff": "2024-08",
+    "contextWindow": 131000,
+    "maxOutputTokens": 16384,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -32,8 +80,8 @@
       ]
     },
     "pricing": {
-      "input": 0.351,
-      "output": 0.555,
+      "input": 0.27,
+      "output": 0.85,
       "currency": "USD",
       "per": 1000000
     },
@@ -47,131 +95,40 @@
     ]
   },
   {
-    "id": "@cf/ibm-granite/granite-4.0-h-micro",
+    "id": "@cf/meta/llama-3.2-11b-vision-instruct",
     "provider": "cloudflare-workers-ai",
     "providerName": "Cloudflare Workers AI",
-    "displayName": "Granite 4.0 H Micro",
-    "family": "granite-micro",
-    "releaseDate": "2025-10-02",
-    "lastUpdated": "2025-10-02",
-    "knowledgeCutoff": null,
-    "contextWindow": 131000,
-    "maxOutputTokens": 131000,
+    "displayName": "Llama 3.2 11B Vision Instruct",
+    "family": "llama",
+    "releaseDate": "2024-09-25",
+    "lastUpdated": "2024-09-25",
+    "knowledgeCutoff": "2023-12",
+    "contextWindow": 128000,
+    "maxOutputTokens": 128000,
     "capabilities": {
-      "tools": true,
-      "vision": false,
+      "tools": false,
+      "vision": true,
       "reasoning": false,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
+      "attachment": true,
       "structured_output": false,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.017,
-      "output": 0.112,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "@cf/openai/gpt-oss-120b",
-    "provider": "cloudflare-workers-ai",
-    "providerName": "Cloudflare Workers AI",
-    "displayName": "GPT OSS 120B",
-    "family": "gpt-oss",
-    "releaseDate": "2025-08-05",
-    "lastUpdated": "2025-08-05",
-    "knowledgeCutoff": "2024-06",
-    "contextWindow": 128000,
-    "maxOutputTokens": 16384,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.35,
-      "output": 0.75,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "@cf/openai/gpt-oss-20b",
-    "provider": "cloudflare-workers-ai",
-    "providerName": "Cloudflare Workers AI",
-    "displayName": "GPT OSS 20B",
-    "family": "gpt-oss",
-    "releaseDate": "2025-08-05",
-    "lastUpdated": "2025-08-05",
-    "knowledgeCutoff": "2024-06",
-    "contextWindow": 128000,
-    "maxOutputTokens": 16384,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.2,
-      "output": 0.3,
+      "input": 0.0485,
+      "output": 0.676,
       "currency": "USD",
       "per": 1000000
     },
@@ -277,108 +234,14 @@
     ]
   },
   {
-    "id": "@cf/meta/llama-3.2-11b-vision-instruct",
+    "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
     "provider": "cloudflare-workers-ai",
     "providerName": "Cloudflare Workers AI",
-    "displayName": "Llama 3.2 11B Vision Instruct",
-    "family": "llama",
-    "releaseDate": "2024-09-25",
-    "lastUpdated": "2024-09-25",
-    "knowledgeCutoff": "2023-12",
-    "contextWindow": 128000,
-    "maxOutputTokens": 128000,
-    "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.0485,
-      "output": 0.676,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "@cf/meta/llama-4-scout-17b-16e-instruct",
-    "provider": "cloudflare-workers-ai",
-    "providerName": "Cloudflare Workers AI",
-    "displayName": "Llama 4 Scout 17B 16E Instruct",
-    "family": "llama",
-    "releaseDate": "2025-04-05",
-    "lastUpdated": "2025-04-05",
-    "knowledgeCutoff": "2024-08",
-    "contextWindow": 131000,
-    "maxOutputTokens": 16384,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.27,
-      "output": 0.85,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "@cf/thinkingmachines/inkling-2-small",
-    "provider": "cloudflare-workers-ai",
-    "providerName": "Cloudflare Workers AI",
-    "displayName": "Inkling 2 Small",
-    "family": "inkling",
-    "releaseDate": "2026-11-09",
-    "lastUpdated": "2026-11-09",
-    "knowledgeCutoff": null,
+    "displayName": "DeepSeek V4.1 Flash 1017",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-10-17",
+    "lastUpdated": "2026-10-17",
+    "knowledgeCutoff": "2025-05",
     "contextWindow": 1048576,
     "maxOutputTokens": 1048576,
     "capabilities": {
@@ -404,8 +267,8 @@
     },
     "pricing": {
       "input": 0.3,
-      "output": 1,
-      "cacheRead": 0.1,
+      "output": 1.2,
+      "cacheRead": 0.006,
       "currency": "USD",
       "per": 1000000
     },
@@ -419,77 +282,30 @@
     ]
   },
   {
-    "id": "@cf/cloudflare/clairic-flash",
+    "id": "@cf/zai-org/glm-4.7-flash",
     "provider": "cloudflare-workers-ai",
     "providerName": "Cloudflare Workers AI",
-    "displayName": "Clairic Flash",
-    "family": null,
-    "releaseDate": "2026-10-29",
-    "lastUpdated": "2026-10-29",
-    "knowledgeCutoff": null,
-    "contextWindow": 65536,
-    "maxOutputTokens": 65536,
+    "displayName": "GLM-4.7-Flash",
+    "family": "glm-flash",
+    "releaseDate": "2026-01-19",
+    "lastUpdated": "2026-01-19",
+    "knowledgeCutoff": "2025-04",
+    "contextWindow": 131072,
+    "maxOutputTokens": 131072,
     "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": true,
+      "attachment": false,
       "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.1,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "@cf/daily-co/phonellm-mini-alpha-2",
-    "provider": "cloudflare-workers-ai",
-    "providerName": "Cloudflare Workers AI",
-    "displayName": "PhoneLLM Mini Alpha 2",
-    "family": "phonellm-mini",
-    "releaseDate": "2026-10-15",
-    "lastUpdated": "2026-10-15",
-    "knowledgeCutoff": null,
-    "contextWindow": 262140,
-    "maxOutputTokens": 262140,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
         "text"
       ],
       "output": [
@@ -497,8 +313,8 @@
       ]
     },
     "pricing": {
-      "input": 0.06,
-      "output": 0.24,
+      "input": 0.0605,
+      "output": 0.4,
       "currency": "USD",
       "per": 1000000
     },
@@ -559,16 +375,16 @@
     ]
   },
   {
-    "id": "@cf/zai-org/glm-4.7-flash",
+    "id": "@cf/openai/gpt-oss-120b",
     "provider": "cloudflare-workers-ai",
     "providerName": "Cloudflare Workers AI",
-    "displayName": "GLM-4.7-Flash",
-    "family": "glm-flash",
-    "releaseDate": "2026-01-19",
-    "lastUpdated": "2026-01-19",
-    "knowledgeCutoff": "2025-04",
-    "contextWindow": 131072,
-    "maxOutputTokens": 131072,
+    "displayName": "GPT OSS 120B",
+    "family": "gpt-oss",
+    "releaseDate": "2025-08-05",
+    "lastUpdated": "2025-08-05",
+    "knowledgeCutoff": "2024-06",
+    "contextWindow": 128000,
+    "maxOutputTokens": 16384,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -590,8 +406,8 @@
       ]
     },
     "pricing": {
-      "input": 0.0605,
-      "output": 0.4,
+      "input": 0.35,
+      "output": 0.75,
       "currency": "USD",
       "per": 1000000
     },
@@ -605,26 +421,26 @@
     ]
   },
   {
-    "id": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+    "id": "@cf/openai/gpt-oss-20b",
     "provider": "cloudflare-workers-ai",
     "providerName": "Cloudflare Workers AI",
-    "displayName": "Gemma Sea Lion V4 27B It",
-    "family": "sea-lion",
-    "releaseDate": "2025-09-23",
-    "lastUpdated": "2025-09-23",
-    "knowledgeCutoff": null,
+    "displayName": "GPT OSS 20B",
+    "family": "gpt-oss",
+    "releaseDate": "2025-08-05",
+    "lastUpdated": "2025-08-05",
+    "knowledgeCutoff": "2024-06",
     "contextWindow": 128000,
-    "maxOutputTokens": 128000,
+    "maxOutputTokens": 16384,
     "capabilities": {
-      "tools": false,
+      "tools": true,
       "vision": false,
-      "reasoning": false,
+      "reasoning": true,
       "streaming": true,
-      "json_mode": false,
+      "json_mode": true,
       "system_prompt": true,
       "temperature": true,
       "attachment": false,
-      "structured_output": false,
+      "structured_output": true,
       "open_weights": true
     },
     "modalities": {
@@ -636,8 +452,8 @@
       ]
     },
     "pricing": {
-      "input": 0.351,
-      "output": 0.555,
+      "input": 0.2,
+      "output": 0.3,
       "currency": "USD",
       "per": 1000000
     },
@@ -699,20 +515,20 @@
     ]
   },
   {
-    "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "id": "@cf/cloudflare/clairic-flash",
     "provider": "cloudflare-workers-ai",
     "providerName": "Cloudflare Workers AI",
-    "displayName": "DeepSeek V4.1 Flash 1017",
-    "family": "deepseek-flash",
-    "releaseDate": "2026-10-17",
-    "lastUpdated": "2026-10-17",
-    "knowledgeCutoff": "2025-05",
-    "contextWindow": 1048576,
-    "maxOutputTokens": 1048576,
+    "displayName": "Clairic Flash",
+    "family": null,
+    "releaseDate": "2026-10-29",
+    "lastUpdated": "2026-10-29",
+    "knowledgeCutoff": null,
+    "contextWindow": 65536,
+    "maxOutputTokens": 65536,
     "capabilities": {
-      "tools": true,
+      "tools": false,
       "vision": true,
-      "reasoning": true,
+      "reasoning": false,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
@@ -731,9 +547,54 @@
       ]
     },
     "pricing": {
-      "input": 0.3,
-      "output": 1.2,
-      "cacheRead": 0.006,
+      "input": 0.1,
+      "output": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+    "provider": "cloudflare-workers-ai",
+    "providerName": "Cloudflare Workers AI",
+    "displayName": "Gemma Sea Lion V4 27B It",
+    "family": "sea-lion",
+    "releaseDate": "2025-09-23",
+    "lastUpdated": "2025-09-23",
+    "knowledgeCutoff": null,
+    "contextWindow": 128000,
+    "maxOutputTokens": 128000,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.351,
+      "output": 0.555,
       "currency": "USD",
       "per": 1000000
     },
@@ -828,6 +689,145 @@
       "input": 0.45,
       "output": 3.2,
       "cacheRead": 0.05,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "@cf/ibm-granite/granite-4.0-h-micro",
+    "provider": "cloudflare-workers-ai",
+    "providerName": "Cloudflare Workers AI",
+    "displayName": "Granite 4.0 H Micro",
+    "family": "granite-micro",
+    "releaseDate": "2025-10-02",
+    "lastUpdated": "2025-10-02",
+    "knowledgeCutoff": null,
+    "contextWindow": 131000,
+    "maxOutputTokens": 131000,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.017,
+      "output": 0.112,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "@cf/daily-co/phonellm-mini-alpha-2",
+    "provider": "cloudflare-workers-ai",
+    "providerName": "Cloudflare Workers AI",
+    "displayName": "PhoneLLM Mini Alpha 2",
+    "family": "phonellm-mini",
+    "releaseDate": "2026-10-15",
+    "lastUpdated": "2026-10-15",
+    "knowledgeCutoff": null,
+    "contextWindow": 262140,
+    "maxOutputTokens": 262140,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.06,
+      "output": 0.24,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "provider": "cloudflare-workers-ai",
+    "providerName": "Cloudflare Workers AI",
+    "displayName": "Mistral Small 3.1 24B Instruct",
+    "family": "mistral-small",
+    "releaseDate": "2025-03-17",
+    "lastUpdated": "2025-03-17",
+    "knowledgeCutoff": "2024-06",
+    "contextWindow": 128000,
+    "maxOutputTokens": 128000,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.351,
+      "output": 0.555,
       "currency": "USD",
       "per": 1000000
     },
