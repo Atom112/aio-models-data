@@ -1,15 +1,15 @@
 [
   {
-    "id": "qwen3.8-flash",
+    "id": "kimi-k3.1-pro",
     "provider": "alibaba-cn",
     "providerName": "Alibaba (China)",
-    "displayName": "Qwen3.8 Flash",
-    "family": "qwen-flash",
-    "releaseDate": "2026-08-26",
-    "lastUpdated": "2026-08-26",
+    "displayName": "Kimi K3.1 Pro",
+    "family": "kimi-pro",
+    "releaseDate": "2026-10-23",
+    "lastUpdated": "2026-10-23",
     "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 131072,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 1048576,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -17,26 +17,24 @@
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
-      "temperature": true,
+      "temperature": false,
       "attachment": true,
       "structured_output": true,
-      "open_weights": false
+      "open_weights": true
     },
     "modalities": {
       "input": [
         "text",
-        "image",
-        "video"
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.11875,
-      "output": 0.40073,
-      "cacheRead": 0.014844,
-      "cacheWrite": 0.185547,
+      "input": 1.946312,
+      "output": 10.180709,
+      "cacheRead": 0.194631,
       "currency": "USD",
       "per": 1000000
     },
@@ -50,46 +48,96 @@
     ]
   },
   {
-    "id": "glm-5",
+    "id": "qwen3.6-27b",
     "provider": "alibaba-cn",
     "providerName": "Alibaba (China)",
-    "displayName": "GLM-5",
-    "family": "glm",
-    "releaseDate": "2026-02-12",
-    "lastUpdated": "2026-02-12",
+    "displayName": "Qwen3.6 27B",
+    "family": "qwen",
+    "releaseDate": "2026-04-22",
+    "lastUpdated": "2026-04-22",
     "knowledgeCutoff": null,
-    "contextWindow": 202752,
-    "maxOutputTokens": 16384,
+    "contextWindow": 262144,
+    "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
-      "vision": false,
+      "vision": true,
       "reasoning": true,
       "streaming": true,
-      "json_mode": false,
+      "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
-      "structured_output": false,
+      "attachment": true,
+      "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image",
+        "video"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.573,
-      "output": 2.58,
+      "input": 0.449149,
+      "output": 2.694894,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen3.5-27b",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Qwen3.5 27B",
+    "family": "qwen",
+    "releaseDate": "2026-02-23",
+    "lastUpdated": "2026-02-23",
+    "knowledgeCutoff": null,
+    "contextWindow": 262144,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.08983,
+      "output": 0.718638,
       "currency": "USD",
       "per": 1000000,
       "tiers": [
         {
-          "input": 0.86,
-          "output": 3.154,
-          "contextThreshold": 32000
+          "input": 0.269489,
+          "output": 2.155915,
+          "contextThreshold": 128000
         }
       ]
     },
@@ -196,16 +244,310 @@
     ]
   },
   {
-    "id": "qwen3.6-plus",
+    "id": "qwen-doc-turbo",
     "provider": "alibaba-cn",
     "providerName": "Alibaba (China)",
-    "displayName": "Qwen3.6 Plus",
-    "family": "qwen-plus",
-    "releaseDate": "2026-04-02",
-    "lastUpdated": "2026-04-02",
+    "displayName": "Qwen Doc Turbo",
+    "family": "qwen-turbo",
+    "releaseDate": "2024-01",
+    "lastUpdated": "2024-01",
+    "knowledgeCutoff": "2024-04",
+    "contextWindow": 131072,
+    "maxOutputTokens": 8192,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.087,
+      "output": 0.144,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen3.6-35b-a3b",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Qwen3.6 35B-A3B",
+    "family": "qwen",
+    "releaseDate": "2026-04-17",
+    "lastUpdated": "2026-04-17",
+    "knowledgeCutoff": null,
+    "contextWindow": 262144,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.269489,
+      "output": 1.616936,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen3.5-omni-plus",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Qwen3.5 Omni Plus",
+    "family": "qwen-omni",
+    "releaseDate": "2026-03-30",
+    "lastUpdated": "2026-03-30",
+    "knowledgeCutoff": null,
+    "contextWindow": 262144,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "output": [
+        "text",
+        "audio"
+      ]
+    },
+    "pricing": {
+      "input": 1.047805,
+      "output": 5.987459,
+      "inputAudio": 7.933384,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "glm-5.3-prime",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "GLM-5.3 Prime",
+    "family": "glm",
+    "releaseDate": "2026-08-14",
+    "lastUpdated": "2026-08-14",
     "knowledgeCutoff": null,
     "contextWindow": 1000000,
-    "maxOutputTokens": 65536,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 2.395461,
+      "output": 8.384113,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "glm-5.1",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "GLM-5.1",
+    "family": "glm",
+    "releaseDate": "2026-04-07",
+    "lastUpdated": "2026-04-07",
+    "knowledgeCutoff": null,
+    "contextWindow": 202745,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.825,
+      "output": 3.301,
+      "cacheRead": 0.165,
+      "cacheWrite": 1.03125,
+      "currency": "USD",
+      "per": 1000000,
+      "tiers": [
+        {
+          "input": 1.1,
+          "output": 3.851,
+          "contextThreshold": 32000
+        }
+      ]
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen3.7-max",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Qwen3.7 Max",
+    "family": "qwen-max",
+    "releaseDate": "2026-05-21",
+    "lastUpdated": "2026-05-21",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1.65,
+      "output": 4.951,
+      "cacheRead": 0.33,
+      "cacheWrite": 2.0625,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen3.7-plus",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Qwen3.7 Plus",
+    "family": "qwen-plus",
+    "releaseDate": "2026-06-02",
+    "lastUpdated": "2026-06-02",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 131072,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -229,121 +571,24 @@
       ]
     },
     "pricing": {
-      "input": 0.276,
-      "output": 1.651,
-      "cacheRead": 0.0276,
-      "cacheWrite": 0.345,
+      "input": 0.2208,
+      "output": 0.8808,
+      "cacheRead": 0.04416,
+      "cacheWrite": 0.276,
       "currency": "USD",
       "per": 1000000,
       "tiers": [
         {
-          "input": 1.101,
-          "output": 6.602,
+          "input": 0.6608,
+          "output": 2.6408,
           "contextThreshold": 256000
         }
       ],
       "contextOverThreshold": {
-        "input": 1.101,
-        "output": 6.602,
+        "input": 0.6608,
+        "output": 2.6408,
         "contextThreshold": 200000
       }
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen-deep-research",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Qwen Deep Research",
-    "family": "qwen-plus",
-    "releaseDate": "2024-01",
-    "lastUpdated": "2024-01",
-    "knowledgeCutoff": "2024-04",
-    "contextWindow": 1000000,
-    "maxOutputTokens": 32768,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 7.742,
-      "output": 23.367,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen3.8-max",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Qwen3.8 Max",
-    "family": "qwen-max",
-    "releaseDate": "2026-08-03",
-    "lastUpdated": "2026-08-03",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.77744,
-      "output": 5.33231,
-      "cacheRead": 0.22218,
-      "cacheWrite": 2.22179,
-      "currency": "USD",
-      "per": 1000000
     },
     "status": "active",
     "deprecationDate": null,
@@ -417,13 +662,13 @@
     ]
   },
   {
-    "id": "qwen3.5-122b-a10b",
+    "id": "qwen3.5-397b-a17b",
     "provider": "alibaba-cn",
     "providerName": "Alibaba (China)",
-    "displayName": "Qwen3.5 122B-A10B",
+    "displayName": "Qwen3.5 397B-A17B",
     "family": "qwen",
-    "releaseDate": "2026-02-23",
-    "lastUpdated": "2026-02-23",
+    "releaseDate": "2026-02-15",
+    "lastUpdated": "2026-02-15",
     "knowledgeCutoff": null,
     "contextWindow": 262144,
     "maxOutputTokens": 65536,
@@ -450,14 +695,14 @@
       ]
     },
     "pricing": {
-      "input": 0.119773,
-      "output": 0.958184,
+      "input": 0.172,
+      "output": 1.032,
       "currency": "USD",
       "per": 1000000,
       "tiers": [
         {
-          "input": 0.299433,
-          "output": 2.395461,
+          "input": 0.43,
+          "output": 2.58,
           "contextThreshold": 128000
         }
       ]
@@ -472,96 +717,45 @@
     ]
   },
   {
-    "id": "qwen-doc-turbo",
+    "id": "qwen3.8-omni-flash",
     "provider": "alibaba-cn",
     "providerName": "Alibaba (China)",
-    "displayName": "Qwen Doc Turbo",
-    "family": "qwen-turbo",
-    "releaseDate": "2024-01",
-    "lastUpdated": "2024-01",
-    "knowledgeCutoff": "2024-04",
-    "contextWindow": 131072,
-    "maxOutputTokens": 8192,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.087,
-      "output": 0.144,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "glm-5.1",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "GLM-5.1",
-    "family": "glm",
-    "releaseDate": "2026-04-07",
-    "lastUpdated": "2026-04-07",
+    "displayName": "Qwen3.8 Omni Flash",
+    "family": "qwen-omni-flash",
+    "releaseDate": "2026-09-17",
+    "lastUpdated": "2026-09-17",
     "knowledgeCutoff": null,
-    "contextWindow": 202745,
+    "contextWindow": 1000000,
     "maxOutputTokens": 131072,
     "capabilities": {
       "tools": true,
-      "vision": false,
+      "vision": true,
       "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
+      "attachment": true,
       "structured_output": true,
-      "open_weights": true
+      "open_weights": false
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image",
+        "audio",
+        "video"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.825,
-      "output": 3.301,
-      "cacheRead": 0.165,
-      "cacheWrite": 1.03125,
+      "input": 0.113,
+      "output": 0.382,
+      "cacheRead": 0.014,
       "currency": "USD",
-      "per": 1000000,
-      "tiers": [
-        {
-          "input": 1.1,
-          "output": 3.851,
-          "contextThreshold": 32000
-        }
-      ]
+      "per": 1000000
     },
     "status": "active",
     "deprecationDate": null,
@@ -623,189 +817,38 @@
     ]
   },
   {
-    "id": "kimi-k3.1-pro-prime",
+    "id": "qwen3-asr-flash",
     "provider": "alibaba-cn",
     "providerName": "Alibaba (China)",
-    "displayName": "Kimi K3.1 Pro Prime",
-    "family": "kimi-pro",
-    "releaseDate": "2026-10-23",
-    "lastUpdated": "2026-10-23",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 1048576,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 3.892624,
-      "output": 20.361418,
-      "cacheRead": 0.194631,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen4-35b-a3b",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Qwen4 35B-A3B",
-    "family": "qwen",
-    "releaseDate": "2026-12-04",
-    "lastUpdated": "2026-12-04",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.059939,
-      "output": 0.359633,
-      "cacheRead": 0.002997,
-      "cacheWrite": 0.074923,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "tongyi-intent-detect-v3",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Tongyi Intent Detect V3",
-    "family": "tongyi",
-    "releaseDate": "2024-01",
-    "lastUpdated": "2024-01",
+    "displayName": "Qwen3-ASR Flash",
+    "family": "qwen-asr-flash",
+    "releaseDate": "2025-09-08",
+    "lastUpdated": "2025-09-08",
     "knowledgeCutoff": "2024-04",
-    "contextWindow": 8192,
-    "maxOutputTokens": 1024,
+    "contextWindow": 53248,
+    "maxOutputTokens": 4096,
     "capabilities": {
       "tools": false,
-      "vision": false,
+      "vision": true,
       "reasoning": false,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
+      "temperature": false,
+      "attachment": true,
       "structured_output": false,
       "open_weights": false
     },
     "modalities": {
       "input": [
-        "text"
+        "audio"
       ],
       "output": [
         "text"
       ]
     },
-    "pricing": {
-      "input": 0.058,
-      "output": 0.144,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "glm-5.3",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "GLM-5.3",
-    "family": "glm",
-    "releaseDate": "2026-08-14",
-    "lastUpdated": "2026-08-14",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.1,
-      "output": 3.851,
-      "cacheRead": 0.275,
-      "cacheWrite": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
+    "pricing": null,
+    "status": "deprecated",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],
@@ -921,72 +964,10 @@
     ]
   },
   {
-    "id": "qwen3.7-plus",
+    "id": "glm-5.3",
     "provider": "alibaba-cn",
     "providerName": "Alibaba (China)",
-    "displayName": "Qwen3.7 Plus",
-    "family": "qwen-plus",
-    "releaseDate": "2026-06-02",
-    "lastUpdated": "2026-06-02",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.2208,
-      "output": 0.8808,
-      "cacheRead": 0.04416,
-      "cacheWrite": 0.276,
-      "currency": "USD",
-      "per": 1000000,
-      "tiers": [
-        {
-          "input": 0.6608,
-          "output": 2.6408,
-          "contextThreshold": 256000
-        }
-      ],
-      "contextOverThreshold": {
-        "input": 0.6608,
-        "output": 2.6408,
-        "contextThreshold": 200000
-      }
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "glm-5.3-prime",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "GLM-5.3 Prime",
+    "displayName": "GLM-5.3",
     "family": "glm",
     "releaseDate": "2026-08-14",
     "lastUpdated": "2026-08-14",
@@ -1014,8 +995,10 @@
       ]
     },
     "pricing": {
-      "input": 2.395461,
-      "output": 8.384113,
+      "input": 1.1,
+      "output": 3.851,
+      "cacheRead": 0.275,
+      "cacheWrite": 0,
       "currency": "USD",
       "per": 1000000
     },
@@ -1029,13 +1012,222 @@
     ]
   },
   {
-    "id": "qwen3.5-plus",
+    "id": "qwen3-omni-flash",
     "provider": "alibaba-cn",
     "providerName": "Alibaba (China)",
-    "displayName": "Qwen3.5 Plus",
+    "displayName": "Qwen3-Omni Flash",
+    "family": "qwen-omni-flash",
+    "releaseDate": "2025-09-15",
+    "lastUpdated": "2025-09-15",
+    "knowledgeCutoff": "2024-04",
+    "contextWindow": 65536,
+    "maxOutputTokens": 16384,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "output": [
+        "text",
+        "audio"
+      ]
+    },
+    "pricing": {
+      "input": 0.258,
+      "output": 0.989,
+      "inputAudio": 2.265,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "deprecated",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen-flash",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Qwen Flash",
+    "family": "qwen-flash",
+    "releaseDate": "2025-07-28",
+    "lastUpdated": "2025-07-28",
+    "knowledgeCutoff": "2024-04",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 32768,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.022,
+      "output": 0.216,
+      "cacheRead": 0.0044,
+      "cacheWrite": 0.0275,
+      "currency": "USD",
+      "per": 1000000,
+      "tiers": [
+        {
+          "input": 0.087,
+          "output": 0.861,
+          "contextThreshold": 128000
+        },
+        {
+          "input": 0.173,
+          "output": 1.721,
+          "contextThreshold": 256000
+        }
+      ]
+    },
+    "status": "deprecated",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "kimi-k2.6",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Kimi K2.6",
+    "family": "kimi",
+    "releaseDate": "2026-04-20",
+    "lastUpdated": "2026-04-20",
+    "knowledgeCutoff": "2025-01",
+    "contextWindow": 262144,
+    "maxOutputTokens": 16384,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.929,
+      "output": 3.858,
+      "cacheRead": 0.1858,
+      "cacheWrite": 1.16125,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "kimi-k3.1-pro-prime",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Kimi K3.1 Pro Prime",
+    "family": "kimi-pro",
+    "releaseDate": "2026-10-23",
+    "lastUpdated": "2026-10-23",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 1048576,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": false,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 3.892624,
+      "output": 20.361418,
+      "cacheRead": 0.194631,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen3.6-plus",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Qwen3.6 Plus",
     "family": "qwen-plus",
-    "releaseDate": "2026-02-16",
-    "lastUpdated": "2026-09-22",
+    "releaseDate": "2026-04-02",
+    "lastUpdated": "2026-04-02",
     "knowledgeCutoff": null,
     "contextWindow": 1000000,
     "maxOutputTokens": 65536,
@@ -1062,22 +1254,272 @@
       ]
     },
     "pricing": {
-      "input": 0.115,
-      "output": 0.688,
+      "input": 0.276,
+      "output": 1.651,
+      "cacheRead": 0.0276,
+      "cacheWrite": 0.345,
       "currency": "USD",
       "per": 1000000,
       "tiers": [
         {
-          "input": 0.287,
-          "output": 1.72,
-          "contextThreshold": 128000
+          "input": 1.101,
+          "output": 6.602,
+          "contextThreshold": 256000
+        }
+      ],
+      "contextOverThreshold": {
+        "input": 1.101,
+        "output": 6.602,
+        "contextThreshold": 200000
+      }
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "deepseek-v4.1-flash-1214",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "DeepSeek V4.1 Flash 1214",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "knowledgeCutoff": "2025-05",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 393216,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.298429,
+      "output": 1.193717,
+      "cacheRead": 0.005969,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen-deep-research",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Qwen Deep Research",
+    "family": "qwen-plus",
+    "releaseDate": "2024-01",
+    "lastUpdated": "2024-01",
+    "knowledgeCutoff": "2024-04",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 32768,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 7.742,
+      "output": 23.367,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen-long",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Qwen Long",
+    "family": "qwen-plus",
+    "releaseDate": "2025-01-25",
+    "lastUpdated": "2025-01-25",
+    "knowledgeCutoff": "2024-04",
+    "contextWindow": 10000000,
+    "maxOutputTokens": 8192,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.072,
+      "output": 0.287,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "deprecated",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen3.7-flash",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Qwen3.7 Flash",
+    "family": "qwen-flash",
+    "releaseDate": "2026-07-15",
+    "lastUpdated": "2026-07-15",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.02962,
+      "output": 0.1185,
+      "cacheRead": 0.005924,
+      "cacheWrite": 0.03703,
+      "currency": "USD",
+      "per": 1000000,
+      "tiers": [
+        {
+          "input": 0.08887,
+          "output": 0.35549,
+          "contextThreshold": 32000
         },
         {
-          "input": 0.573,
-          "output": 3.44,
+          "input": 0.17774,
+          "output": 0.71098,
           "contextThreshold": 256000
         }
       ]
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen-max",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Qwen Max",
+    "family": "qwen-max",
+    "releaseDate": "2024-04-03",
+    "lastUpdated": "2025-01-25",
+    "knowledgeCutoff": "2024-04",
+    "contextWindow": 32768,
+    "maxOutputTokens": 8192,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.345,
+      "output": 1.377,
+      "currency": "USD",
+      "per": 1000000
     },
     "status": "deprecated",
     "deprecationDate": null,
@@ -1135,16 +1577,16 @@
     ]
   },
   {
-    "id": "deepseek-v4-flash-0731",
+    "id": "glm-5",
     "provider": "alibaba-cn",
     "providerName": "Alibaba (China)",
-    "displayName": "DeepSeek V4 Flash 0731",
-    "family": "deepseek-flash",
-    "releaseDate": "2026-07-31",
-    "lastUpdated": "2026-07-31",
-    "knowledgeCutoff": "2025-05",
-    "contextWindow": 1000000,
-    "maxOutputTokens": 384000,
+    "displayName": "GLM-5",
+    "family": "glm",
+    "releaseDate": "2026-02-12",
+    "lastUpdated": "2026-02-12",
+    "knowledgeCutoff": null,
+    "contextWindow": 202752,
+    "maxOutputTokens": 16384,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -1166,263 +1608,15 @@
       ]
     },
     "pricing": {
-      "input": 0.449149,
-      "output": 1.347447,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "glm-5.2",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "GLM-5.2",
-    "family": "glm",
-    "releaseDate": "2026-06-16",
-    "lastUpdated": "2026-06-16",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 128000,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.1,
-      "output": 3.851,
-      "cacheRead": 0.275,
-      "cacheWrite": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen4-max",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Qwen4 Max",
-    "family": "qwen-max",
-    "releaseDate": "2026-11-16",
-    "lastUpdated": "2026-11-16",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.497163,
-      "output": 4.491489,
-      "cacheRead": 0.074858,
-      "cacheWrite": 1.871454,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "glm-5.4",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "GLM-5.4",
-    "family": "glm",
-    "releaseDate": "2026-11-23",
-    "lastUpdated": "2026-11-23",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.19672,
-      "output": 4.188521,
-      "cacheRead": 0.29918,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen3.6-27b",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Qwen3.6 27B",
-    "family": "qwen",
-    "releaseDate": "2026-04-22",
-    "lastUpdated": "2026-04-22",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.449149,
-      "output": 2.694894,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen-flash",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Qwen Flash",
-    "family": "qwen-flash",
-    "releaseDate": "2025-07-28",
-    "lastUpdated": "2025-07-28",
-    "knowledgeCutoff": "2024-04",
-    "contextWindow": 1000000,
-    "maxOutputTokens": 32768,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.022,
-      "output": 0.216,
-      "cacheRead": 0.0044,
-      "cacheWrite": 0.0275,
+      "input": 0.573,
+      "output": 2.58,
       "currency": "USD",
       "per": 1000000,
       "tiers": [
         {
-          "input": 0.087,
-          "output": 0.861,
-          "contextThreshold": 128000
-        },
-        {
-          "input": 0.173,
-          "output": 1.721,
-          "contextThreshold": 256000
+          "input": 0.86,
+          "output": 3.154,
+          "contextThreshold": 32000
         }
       ]
     },
@@ -1498,20 +1692,20 @@
     ]
   },
   {
-    "id": "qwen3.5-omni-plus",
+    "id": "qwen3.8-flash",
     "provider": "alibaba-cn",
     "providerName": "Alibaba (China)",
-    "displayName": "Qwen3.5 Omni Plus",
-    "family": "qwen-omni",
-    "releaseDate": "2026-03-30",
-    "lastUpdated": "2026-03-30",
+    "displayName": "Qwen3.8 Flash",
+    "family": "qwen-flash",
+    "releaseDate": "2026-08-26",
+    "lastUpdated": "2026-08-26",
     "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 65536,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 131072,
     "capabilities": {
       "tools": true,
       "vision": true,
-      "reasoning": false,
+      "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
@@ -1524,18 +1718,17 @@
       "input": [
         "text",
         "image",
-        "audio",
         "video"
       ],
       "output": [
-        "text",
-        "audio"
+        "text"
       ]
     },
     "pricing": {
-      "input": 1.047805,
-      "output": 5.987459,
-      "inputAudio": 7.933384,
+      "input": 0.11875,
+      "output": 0.40073,
+      "cacheRead": 0.014844,
+      "cacheWrite": 0.185547,
       "currency": "USD",
       "per": 1000000
     },
@@ -1549,41 +1742,40 @@
     ]
   },
   {
-    "id": "kimi-k3",
+    "id": "deepseek-v4-flash-0731",
     "provider": "alibaba-cn",
     "providerName": "Alibaba (China)",
-    "displayName": "Kimi K3",
-    "family": "kimi",
-    "releaseDate": "2026-07-16",
-    "lastUpdated": "2026-07-16",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 1048576,
+    "displayName": "DeepSeek V4 Flash 0731",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-07-31",
+    "lastUpdated": "2026-07-31",
+    "knowledgeCutoff": "2025-05",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 384000,
     "capabilities": {
       "tools": true,
-      "vision": true,
+      "vision": false,
       "reasoning": true,
       "streaming": true,
-      "json_mode": true,
+      "json_mode": false,
       "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
-      "structured_output": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text",
-        "image"
+        "text"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 2.827,
-      "output": 14.133,
-      "cacheRead": 0.283,
+      "input": 0.449149,
+      "output": 1.347447,
+      "cacheRead": 0.044915,
       "currency": "USD",
       "per": 1000000
     },
@@ -1606,7 +1798,7 @@
     "lastUpdated": "2024-01",
     "knowledgeCutoff": "2024-04",
     "contextWindow": 32768,
-    "maxOutputTokens": 4096,
+    "maxOutputTokens": 32768,
     "capabilities": {
       "tools": false,
       "vision": false,
@@ -1643,13 +1835,13 @@
     ]
   },
   {
-    "id": "qwen3.7-max",
+    "id": "glm-5.2",
     "provider": "alibaba-cn",
     "providerName": "Alibaba (China)",
-    "displayName": "Qwen3.7 Max",
-    "family": "qwen-max",
-    "releaseDate": "2026-05-21",
-    "lastUpdated": "2026-05-21",
+    "displayName": "GLM-5.2",
+    "family": "glm",
+    "releaseDate": "2026-06-16",
+    "lastUpdated": "2026-06-16",
     "knowledgeCutoff": null,
     "contextWindow": 1000000,
     "maxOutputTokens": 131072,
@@ -1663,7 +1855,7 @@
       "temperature": true,
       "attachment": false,
       "structured_output": true,
-      "open_weights": false
+      "open_weights": true
     },
     "modalities": {
       "input": [
@@ -1674,10 +1866,10 @@
       ]
     },
     "pricing": {
-      "input": 1.65,
-      "output": 4.951,
-      "cacheRead": 0.33,
-      "cacheWrite": 2.0625,
+      "input": 1.1,
+      "output": 3.851,
+      "cacheRead": 0.275,
+      "cacheWrite": 0,
       "currency": "USD",
       "per": 1000000
     },
@@ -1691,67 +1883,16 @@
     ]
   },
   {
-    "id": "qwen3.5-omni-flash",
+    "id": "qwen3.5-flash",
     "provider": "alibaba-cn",
     "providerName": "Alibaba (China)",
-    "displayName": "Qwen3.5 Omni Flash",
-    "family": "qwen-omni-flash",
-    "releaseDate": "2026-03-30",
-    "lastUpdated": "2026-03-30",
+    "displayName": "Qwen3.5 Flash",
+    "family": "qwen-flash",
+    "releaseDate": "2026-02-23",
+    "lastUpdated": "2026-09-22",
     "knowledgeCutoff": null,
-    "contextWindow": 262144,
+    "contextWindow": 1000000,
     "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio",
-        "video"
-      ],
-      "output": [
-        "text",
-        "audio"
-      ]
-    },
-    "pricing": {
-      "input": 0.32931,
-      "output": 1.99083,
-      "inputAudio": 2.694357,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "kimi-k3.1-pro",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Kimi K3.1 Pro",
-    "family": "kimi-pro",
-    "releaseDate": "2026-10-23",
-    "lastUpdated": "2026-10-23",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 1048576,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -1759,28 +1900,40 @@
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
-      "temperature": false,
+      "temperature": true,
       "attachment": true,
       "structured_output": true,
-      "open_weights": true
+      "open_weights": false
     },
     "modalities": {
       "input": [
         "text",
-        "image"
+        "image",
+        "video"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 1.946312,
-      "output": 10.180709,
-      "cacheRead": 0.194631,
+      "input": 0.029,
+      "output": 0.287,
       "currency": "USD",
-      "per": 1000000
+      "per": 1000000,
+      "tiers": [
+        {
+          "input": 0.115,
+          "output": 1.147,
+          "contextThreshold": 128000
+        },
+        {
+          "input": 0.172,
+          "output": 1.72,
+          "contextThreshold": 256000
+        }
+      ]
     },
-    "status": "active",
+    "status": "deprecated",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],
@@ -1855,62 +2008,12 @@
     ]
   },
   {
-    "id": "kimi-k2.6",
+    "id": "qwen3.5-plus",
     "provider": "alibaba-cn",
     "providerName": "Alibaba (China)",
-    "displayName": "Kimi K2.6",
-    "family": "kimi",
-    "releaseDate": "2026-04-20",
-    "lastUpdated": "2026-04-20",
-    "knowledgeCutoff": "2025-01",
-    "contextWindow": 262144,
-    "maxOutputTokens": 16384,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.929,
-      "output": 3.858,
-      "cacheRead": 0.1858,
-      "cacheWrite": 1.16125,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen3.5-flash",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Qwen3.5 Flash",
-    "family": "qwen-flash",
-    "releaseDate": "2026-02-23",
+    "displayName": "Qwen3.5 Plus",
+    "family": "qwen-plus",
+    "releaseDate": "2026-02-16",
     "lastUpdated": "2026-09-22",
     "knowledgeCutoff": null,
     "contextWindow": 1000000,
@@ -1938,191 +2041,23 @@
       ]
     },
     "pricing": {
-      "input": 0.029,
-      "output": 0.287,
+      "input": 0.115,
+      "output": 0.688,
       "currency": "USD",
       "per": 1000000,
       "tiers": [
         {
-          "input": 0.115,
-          "output": 1.147,
-          "contextThreshold": 128000
-        },
-        {
-          "input": 0.172,
+          "input": 0.287,
           "output": 1.72,
-          "contextThreshold": 256000
-        }
-      ]
-    },
-    "status": "deprecated",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen3.5-397b-a17b",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Qwen3.5 397B-A17B",
-    "family": "qwen",
-    "releaseDate": "2026-02-15",
-    "lastUpdated": "2026-02-15",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.172,
-      "output": 1.032,
-      "currency": "USD",
-      "per": 1000000,
-      "tiers": [
-        {
-          "input": 0.43,
-          "output": 2.58,
           "contextThreshold": 128000
-        }
-      ]
-    },
-    "status": "deprecated",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen3.7-flash",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Qwen3.7 Flash",
-    "family": "qwen-flash",
-    "releaseDate": "2026-07-15",
-    "lastUpdated": "2026-07-15",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.02962,
-      "output": 0.1185,
-      "cacheRead": 0.005924,
-      "cacheWrite": 0.03703,
-      "currency": "USD",
-      "per": 1000000,
-      "tiers": [
-        {
-          "input": 0.08887,
-          "output": 0.35549,
-          "contextThreshold": 32000
         },
         {
-          "input": 0.17774,
-          "output": 0.71098,
+          "input": 0.573,
+          "output": 3.44,
           "contextThreshold": 256000
         }
       ]
     },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen3-omni-flash",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Qwen3-Omni Flash",
-    "family": "qwen-omni-flash",
-    "releaseDate": "2025-09-15",
-    "lastUpdated": "2025-09-15",
-    "knowledgeCutoff": "2024-04",
-    "contextWindow": 65536,
-    "maxOutputTokens": 16384,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio",
-        "video"
-      ],
-      "output": [
-        "text",
-        "audio"
-      ]
-    },
-    "pricing": {
-      "input": 0.258,
-      "output": 0.989,
-      "inputAudio": 2.265,
-      "currency": "USD",
-      "per": 1000000
-    },
     "status": "deprecated",
     "deprecationDate": null,
     "replacedBy": null,
@@ -2133,331 +2068,43 @@
     ]
   },
   {
-    "id": "qwen-long",
+    "id": "tongyi-intent-detect-v3",
     "provider": "alibaba-cn",
     "providerName": "Alibaba (China)",
-    "displayName": "Qwen Long",
-    "family": "qwen-plus",
-    "releaseDate": "2025-01-25",
-    "lastUpdated": "2025-01-25",
+    "displayName": "Tongyi Intent Detect V3",
+    "family": "tongyi",
+    "releaseDate": "2024-01",
+    "lastUpdated": "2024-01",
     "knowledgeCutoff": "2024-04",
-    "contextWindow": 10000000,
-    "maxOutputTokens": 8192,
+    "contextWindow": 8192,
+    "maxOutputTokens": 1024,
     "capabilities": {
       "tools": false,
       "vision": false,
       "reasoning": false,
       "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.072,
-      "output": 0.287,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "deprecated",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen3.6-35b-a3b",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Qwen3.6 35B-A3B",
-    "family": "qwen",
-    "releaseDate": "2026-04-17",
-    "lastUpdated": "2026-04-17",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.269489,
-      "output": 1.616936,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen-max",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Qwen Max",
-    "family": "qwen-max",
-    "releaseDate": "2024-04-03",
-    "lastUpdated": "2025-01-25",
-    "knowledgeCutoff": "2024-04",
-    "contextWindow": 32768,
-    "maxOutputTokens": 8192,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.345,
-      "output": 1.377,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "deprecated",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "deepseek-v4.1-flash",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "DeepSeek V4.1 Flash",
-    "family": "deepseek-flash",
-    "releaseDate": "2026-09-10",
-    "lastUpdated": "2026-09-10",
-    "knowledgeCutoff": "2025-05",
-    "contextWindow": 1000000,
-    "maxOutputTokens": 384000,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.29754,
-      "output": 1.19015,
-      "cacheRead": 0.01488,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen3.5-27b",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Qwen3.5 27B",
-    "family": "qwen",
-    "releaseDate": "2026-02-23",
-    "lastUpdated": "2026-02-23",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.08983,
-      "output": 0.718638,
-      "currency": "USD",
-      "per": 1000000,
-      "tiers": [
-        {
-          "input": 0.269489,
-          "output": 2.155915,
-          "contextThreshold": 128000
-        }
-      ]
-    },
-    "status": "deprecated",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen3.8-omni-flash",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Qwen3.8 Omni Flash",
-    "family": "qwen-omni-flash",
-    "releaseDate": "2026-09-17",
-    "lastUpdated": "2026-09-17",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.113,
-      "output": 0.382,
-      "cacheRead": 0.014,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "qwen3-asr-flash",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Qwen3-ASR Flash",
-    "family": "qwen-asr-flash",
-    "releaseDate": "2025-09-08",
-    "lastUpdated": "2025-09-08",
-    "knowledgeCutoff": "2024-04",
-    "contextWindow": 53248,
-    "maxOutputTokens": 4096,
-    "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
       "json_mode": false,
       "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
+      "temperature": true,
+      "attachment": false,
       "structured_output": false,
       "open_weights": false
     },
     "modalities": {
       "input": [
-        "audio"
+        "text"
       ],
       "output": [
         "text"
       ]
     },
-    "pricing": null,
-    "status": "deprecated",
+    "pricing": {
+      "input": 0.058,
+      "output": 0.144,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],
@@ -2522,111 +2169,163 @@
     ]
   },
   {
-    "id": "kimi/kimi-k3",
+    "id": "deepseek-v4.1-flash",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "DeepSeek V4.1 Flash",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-09-10",
+    "lastUpdated": "2026-09-10",
+    "knowledgeCutoff": "2025-05",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 384000,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.29754,
+      "output": 1.19015,
+      "cacheRead": 0.005951,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen4-max",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Qwen4 Max",
+    "family": "qwen-max",
+    "releaseDate": "2026-11-16",
+    "lastUpdated": "2026-11-16",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 262144,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1.497163,
+      "output": 4.491489,
+      "cacheRead": 0.074858,
+      "cacheWrite": 1.871454,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen3.5-omni-flash",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Qwen3.5 Omni Flash",
+    "family": "qwen-omni-flash",
+    "releaseDate": "2026-03-30",
+    "lastUpdated": "2026-03-30",
+    "knowledgeCutoff": null,
+    "contextWindow": 262144,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "output": [
+        "text",
+        "audio"
+      ]
+    },
+    "pricing": {
+      "input": 0.32931,
+      "output": 1.99083,
+      "inputAudio": 2.694357,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "kimi-k3",
     "provider": "alibaba-cn",
     "providerName": "Alibaba (China)",
     "displayName": "Kimi K3",
     "family": "kimi",
     "releaseDate": "2026-07-16",
     "lastUpdated": "2026-07-16",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 1048576,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 2.99373,
-      "output": 14.968648,
-      "cacheRead": 0.299373,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "kimi/kimi-k3.1-pro",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Kimi K3.1 Pro",
-    "family": "kimi-pro",
-    "releaseDate": "2026-10-23",
-    "lastUpdated": "2026-10-23",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 1048576,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.945924,
-      "output": 10.178681,
-      "cacheRead": 0.194592,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "kimi/kimi-k3.1-pro-highspeed",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Kimi K3.1 Pro Highspeed",
-    "family": "kimi-pro",
-    "releaseDate": "2026-10-23",
-    "lastUpdated": "2026-10-23",
     "knowledgeCutoff": null,
     "contextWindow": 1048576,
     "maxOutputTokens": 1048576,
@@ -2652,9 +2351,260 @@
       ]
     },
     "pricing": {
-      "input": 3.895136,
-      "output": 20.374556,
-      "cacheRead": 0.194757,
+      "input": 2.827,
+      "output": 14.133,
+      "cacheRead": 0.283,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen3.8-max",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Qwen3.8 Max",
+    "family": "qwen-max",
+    "releaseDate": "2026-08-03",
+    "lastUpdated": "2026-08-03",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1.77744,
+      "output": 5.33231,
+      "cacheRead": 0.22218,
+      "cacheWrite": 2.22179,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen3.5-122b-a10b",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Qwen3.5 122B-A10B",
+    "family": "qwen",
+    "releaseDate": "2026-02-23",
+    "lastUpdated": "2026-02-23",
+    "knowledgeCutoff": null,
+    "contextWindow": 262144,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.119773,
+      "output": 0.958184,
+      "currency": "USD",
+      "per": 1000000,
+      "tiers": [
+        {
+          "input": 0.299433,
+          "output": 2.395461,
+          "contextThreshold": 128000
+        }
+      ]
+    },
+    "status": "deprecated",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen4-35b-a3b",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Qwen4 35B-A3B",
+    "family": "qwen",
+    "releaseDate": "2026-12-04",
+    "lastUpdated": "2026-12-04",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 262144,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.059939,
+      "output": 0.359633,
+      "cacheRead": 0.002997,
+      "cacheWrite": 0.074923,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "glm-5.2-fast-preview",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "GLM-5.2 Fast Preview",
+    "family": "glm",
+    "releaseDate": "2026-06-16",
+    "lastUpdated": "2026-06-16",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 2.2,
+      "output": 7.702,
+      "cacheRead": 0.55,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "beta",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "glm-5.4",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "GLM-5.4",
+    "family": "glm",
+    "releaseDate": "2026-11-23",
+    "lastUpdated": "2026-11-23",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1.19672,
+      "output": 4.188521,
+      "cacheRead": 0.29918,
       "currency": "USD",
       "per": 1000000
     },
@@ -2701,6 +2651,55 @@
     "pricing": {
       "input": 1.347178,
       "output": 4.041535,
+      "cacheRead": 0.044906,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "vanchin/deepseek-v4.1-flash-1214",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "vanchin/deepseek-v4.1-flash-1214",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "knowledgeCutoff": "2025-05",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 393216,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.299373,
+      "output": 1.197492,
+      "cacheRead": 0.005987,
       "currency": "USD",
       "per": 1000000
     },
@@ -2796,288 +2795,6 @@
       "input": 0.299373,
       "output": 1.197492,
       "cacheRead": 0.005987,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "stepfun/step-5",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Step 5",
-    "family": "step",
-    "releaseDate": "2026-12-01",
-    "lastUpdated": "2026-12-01",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.047805,
-      "output": 2.99373,
-      "cacheRead": 0.104781,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "stepfun/step-3.7-flash",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "Step 3.7 Flash",
-    "family": "step-flash",
-    "releaseDate": "2026-05-29",
-    "lastUpdated": "2026-05-29",
-    "knowledgeCutoff": "2026-03-01",
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.202247,
-      "output": 1.213485,
-      "cacheRead": 0.040449,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "siliconflow/deepseek-r1-0528",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "siliconflow/deepseek-r1-0528",
-    "family": "deepseek-r",
-    "releaseDate": "2025-05-28",
-    "lastUpdated": "2025-11-25",
-    "knowledgeCutoff": null,
-    "contextWindow": 163840,
-    "maxOutputTokens": 32768,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.5,
-      "output": 2.18,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "siliconflow/deepseek-v3-0324",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "siliconflow/deepseek-v3-0324",
-    "family": "deepseek",
-    "releaseDate": "2025-03-24",
-    "lastUpdated": "2025-11-25",
-    "knowledgeCutoff": null,
-    "contextWindow": 163840,
-    "maxOutputTokens": 163840,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.25,
-      "output": 1,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "siliconflow/deepseek-v3.1-terminus",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "siliconflow/deepseek-v3.1-terminus",
-    "family": "deepseek",
-    "releaseDate": "2025-09-22",
-    "lastUpdated": "2025-11-25",
-    "knowledgeCutoff": null,
-    "contextWindow": 163840,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.27,
-      "output": 1,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "siliconflow/deepseek-v3.2",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "siliconflow/deepseek-v3.2",
-    "family": "deepseek",
-    "releaseDate": "2025-12-01",
-    "lastUpdated": "2025-12-01",
-    "knowledgeCutoff": "2024-07",
-    "contextWindow": 163840,
-    "maxOutputTokens": 65536,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.27,
-      "output": 0.42,
       "currency": "USD",
       "per": 1000000
     },
@@ -3236,40 +2953,42 @@
     ]
   },
   {
-    "id": "MiniMax/MiniMax-M2.1",
+    "id": "stepfun/step-5",
     "provider": "alibaba-cn",
     "providerName": "Alibaba (China)",
-    "displayName": "MiniMax-M2.1",
-    "family": "minimax-m",
-    "releaseDate": "2025-12-23",
-    "lastUpdated": "2025-12-23",
+    "displayName": "Step 5",
+    "family": "step",
+    "releaseDate": "2026-12-01",
+    "lastUpdated": "2026-12-01",
     "knowledgeCutoff": null,
-    "contextWindow": 204800,
-    "maxOutputTokens": 131072,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
-      "vision": false,
+      "vision": true,
       "reasoning": true,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
+      "attachment": true,
       "structured_output": false,
-      "open_weights": true
+      "open_weights": false
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image",
+        "video"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.314607,
-      "output": 1.258428,
-      "cacheRead": 0.031461,
+      "input": 1.047805,
+      "output": 2.99373,
+      "cacheRead": 0.104781,
       "currency": "USD",
       "per": 1000000
     },
@@ -3283,72 +3002,24 @@
     ]
   },
   {
-    "id": "MiniMax/MiniMax-M4",
+    "id": "stepfun/step-3.7-flash",
     "provider": "alibaba-cn",
     "providerName": "Alibaba (China)",
-    "displayName": "MiniMax-M4",
-    "family": "minimax-m",
-    "releaseDate": "2026-12-03",
-    "lastUpdated": "2026-12-03",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
+    "displayName": "Step 3.7 Flash",
+    "family": "step-flash",
+    "releaseDate": "2026-05-29",
+    "lastUpdated": "2026-05-29",
+    "knowledgeCutoff": "2026-03-01",
+    "contextWindow": 262144,
     "maxOutputTokens": 262144,
     "capabilities": {
       "tools": true,
       "vision": true,
       "reasoning": true,
       "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.748432,
-      "output": 2.99373,
-      "cacheRead": 0.044906,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "MiniMax/MiniMax-M3.1-Flash",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "MiniMax-M3.1-Flash",
-    "family": "minimax-m-flash",
-    "releaseDate": "2026-10-19",
-    "lastUpdated": "2026-10-19",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 524288,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
       "json_mode": false,
       "system_prompt": true,
-      "temperature": false,
+      "temperature": true,
       "attachment": true,
       "structured_output": false,
       "open_weights": true
@@ -3364,214 +3035,9 @@
       ]
     },
     "pricing": {
-      "input": 0.149813,
-      "output": 0.599252,
-      "cacheRead": 0.014981,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "MiniMax/MiniMax-M2.7",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "MiniMax-M2.7",
-    "family": "minimax-m",
-    "releaseDate": "2026-03-18",
-    "lastUpdated": "2026-03-18",
-    "knowledgeCutoff": null,
-    "contextWindow": 204800,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.31513,
-      "output": 1.260521,
-      "cacheRead": 0.063026,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "MiniMax/MiniMax-M3",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "MiniMax-M3",
-    "family": "minimax-m",
-    "releaseDate": "2026-06-01",
-    "lastUpdated": "2026-06-01",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 524288,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.314607,
-      "output": 1.258428,
-      "cacheRead": 0.062921,
-      "currency": "USD",
-      "per": 1000000,
-      "tiers": [
-        {
-          "input": 0.629214,
-          "output": 2.516857,
-          "contextThreshold": 512000
-        }
-      ],
-      "contextOverThreshold": {
-        "input": 0.629214,
-        "output": 2.516857,
-        "contextThreshold": 200000
-      }
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "ZHIPU/GLM-5.3",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "GLM-5.3",
-    "family": "glm",
-    "releaseDate": "2026-08-14",
-    "lastUpdated": "2026-08-14",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.197492,
-      "output": 4.191221,
-      "cacheRead": 0.299373,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "ZHIPU/GLM-5.4",
-    "provider": "alibaba-cn",
-    "providerName": "Alibaba (China)",
-    "displayName": "GLM-5.4",
-    "family": "glm",
-    "releaseDate": "2026-11-23",
-    "lastUpdated": "2026-11-23",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.198775,
-      "output": 4.195713,
-      "cacheRead": 0.299694,
+      "input": 0.202247,
+      "output": 1.213485,
+      "cacheRead": 0.040449,
       "currency": "USD",
       "per": 1000000
     },
@@ -3671,6 +3137,686 @@
       "input": 0.11985,
       "output": 0.419476,
       "cacheRead": 0.034457,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "ZHIPU/GLM-5.4",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "GLM-5.4",
+    "family": "glm",
+    "releaseDate": "2026-11-23",
+    "lastUpdated": "2026-11-23",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1.198775,
+      "output": 4.195713,
+      "cacheRead": 0.299694,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "ZHIPU/GLM-5.3",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "GLM-5.3",
+    "family": "glm",
+    "releaseDate": "2026-08-14",
+    "lastUpdated": "2026-08-14",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1.197492,
+      "output": 4.191221,
+      "cacheRead": 0.299373,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "siliconflow/deepseek-r1-0528",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "siliconflow/deepseek-r1-0528",
+    "family": "deepseek-r",
+    "releaseDate": "2025-05-28",
+    "lastUpdated": "2025-11-25",
+    "knowledgeCutoff": null,
+    "contextWindow": 163840,
+    "maxOutputTokens": 32768,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.59686,
+      "output": 2.387441,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "siliconflow/deepseek-v3.1-terminus",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "siliconflow/deepseek-v3.1-terminus",
+    "family": "deepseek",
+    "releaseDate": "2025-09-22",
+    "lastUpdated": "2025-11-25",
+    "knowledgeCutoff": null,
+    "contextWindow": 163840,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.59686,
+      "output": 1.790581,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "siliconflow/deepseek-v3.2",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "siliconflow/deepseek-v3.2",
+    "family": "deepseek",
+    "releaseDate": "2025-12-01",
+    "lastUpdated": "2025-12-01",
+    "knowledgeCutoff": "2024-07",
+    "contextWindow": 163840,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.29843,
+      "output": 0.447645,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "siliconflow/deepseek-v3-0324",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "siliconflow/deepseek-v3-0324",
+    "family": "deepseek",
+    "releaseDate": "2025-03-24",
+    "lastUpdated": "2025-11-25",
+    "knowledgeCutoff": null,
+    "contextWindow": 163840,
+    "maxOutputTokens": 163840,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.29843,
+      "output": 1.19372,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "kimi/kimi-k3.1-pro",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Kimi K3.1 Pro",
+    "family": "kimi-pro",
+    "releaseDate": "2026-10-23",
+    "lastUpdated": "2026-10-23",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 1048576,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": false,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1.945924,
+      "output": 10.178681,
+      "cacheRead": 0.194592,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "kimi/kimi-k3.1-pro-highspeed",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Kimi K3.1 Pro Highspeed",
+    "family": "kimi-pro",
+    "releaseDate": "2026-10-23",
+    "lastUpdated": "2026-10-23",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 1048576,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": false,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 3.895136,
+      "output": 20.374556,
+      "cacheRead": 0.194757,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "kimi/kimi-k3",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "Kimi K3",
+    "family": "kimi",
+    "releaseDate": "2026-07-16",
+    "lastUpdated": "2026-07-16",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 1048576,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": false,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 2.99373,
+      "output": 14.968648,
+      "cacheRead": 0.299373,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "MiniMax/MiniMax-M3",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "MiniMax-M3",
+    "family": "minimax-m",
+    "releaseDate": "2026-06-01",
+    "lastUpdated": "2026-06-01",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 524288,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": false,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.314607,
+      "output": 1.258428,
+      "cacheRead": 0.062921,
+      "currency": "USD",
+      "per": 1000000,
+      "tiers": [
+        {
+          "input": 0.629214,
+          "output": 2.516857,
+          "contextThreshold": 512000
+        }
+      ],
+      "contextOverThreshold": {
+        "input": 0.629214,
+        "output": 2.516857,
+        "contextThreshold": 200000
+      }
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "MiniMax/MiniMax-M2.7",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "MiniMax-M2.7",
+    "family": "minimax-m",
+    "releaseDate": "2026-03-18",
+    "lastUpdated": "2026-03-18",
+    "knowledgeCutoff": null,
+    "contextWindow": 204800,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": false,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.31513,
+      "output": 1.260521,
+      "cacheRead": 0.063026,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "MiniMax/MiniMax-M2.1",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "MiniMax-M2.1",
+    "family": "minimax-m",
+    "releaseDate": "2025-12-23",
+    "lastUpdated": "2025-12-23",
+    "knowledgeCutoff": null,
+    "contextWindow": 204800,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.314607,
+      "output": 1.258428,
+      "cacheRead": 0.031461,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "MiniMax/MiniMax-M4",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "MiniMax-M4",
+    "family": "minimax-m",
+    "releaseDate": "2026-12-03",
+    "lastUpdated": "2026-12-03",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 262144,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": false,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.748432,
+      "output": 2.99373,
+      "cacheRead": 0.044906,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "MiniMax/MiniMax-M3.1-Flash",
+    "provider": "alibaba-cn",
+    "providerName": "Alibaba (China)",
+    "displayName": "MiniMax-M3.1-Flash",
+    "family": "minimax-m-flash",
+    "releaseDate": "2026-10-19",
+    "lastUpdated": "2026-10-19",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 524288,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": false,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.149813,
+      "output": 0.599252,
+      "cacheRead": 0.014981,
       "currency": "USD",
       "per": 1000000
     },

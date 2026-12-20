@@ -1,12 +1,12 @@
 [
   {
-    "id": "LongCat-2.5",
+    "id": "LongCat-2.6-Flash-Preview",
     "provider": "longcat",
     "providerName": "LongCat",
-    "displayName": "LongCat-2.5",
-    "family": "longcat",
-    "releaseDate": "2026-11-02",
-    "lastUpdated": "2026-11-02",
+    "displayName": "LongCat-2.6-Flash-Preview",
+    "family": "longcat-flash",
+    "releaseDate": "2026-12-18",
+    "lastUpdated": "2026-12-18",
     "knowledgeCutoff": null,
     "contextWindow": 1048576,
     "maxOutputTokens": 262144,
@@ -20,7 +20,7 @@
       "temperature": false,
       "attachment": true,
       "structured_output": false,
-      "open_weights": true
+      "open_weights": false
     },
     "modalities": {
       "input": [
@@ -32,14 +32,8 @@
         "text"
       ]
     },
-    "pricing": {
-      "input": 0.3,
-      "output": 1.2,
-      "cacheRead": 0.006,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
+    "pricing": null,
+    "status": "beta",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],
@@ -74,6 +68,55 @@
     "modalities": {
       "input": [
         "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.3,
+      "output": 1.2,
+      "cacheRead": 0.006,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "LongCat-2.5",
+    "provider": "longcat",
+    "providerName": "LongCat",
+    "displayName": "LongCat-2.5",
+    "family": "longcat",
+    "releaseDate": "2026-11-02",
+    "lastUpdated": "2026-11-02",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 262144,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": false,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
       ],
       "output": [
         "text"

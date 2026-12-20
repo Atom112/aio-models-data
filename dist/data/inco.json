@@ -1,15 +1,15 @@
 [
   {
-    "id": "deepseek-v4.1-flash:fast",
+    "id": "glm-5.3-flash:fast",
     "provider": "inco",
     "providerName": "Inco",
-    "displayName": "DeepSeek V4.1 Flash",
-    "family": "deepseek-flash",
-    "releaseDate": "2026-09-10",
-    "lastUpdated": "2026-09-10",
-    "knowledgeCutoff": "2025-05",
+    "displayName": "GLM-5.3-Flash",
+    "family": "glm-flash",
+    "releaseDate": "2026-08-26",
+    "lastUpdated": "2026-08-26",
+    "knowledgeCutoff": null,
     "contextWindow": 1000000,
-    "maxOutputTokens": 384000,
+    "maxOutputTokens": 131072,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -25,16 +25,18 @@
     "modalities": {
       "input": [
         "text",
-        "image"
+        "image",
+        "video",
+        "pdf"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.6,
-      "output": 2.4,
-      "cacheRead": 0.012,
+      "input": 0.3,
+      "output": 1,
+      "cacheRead": 0.06,
       "currency": "USD",
       "per": 1000000
     },
@@ -95,16 +97,16 @@
     ]
   },
   {
-    "id": "glm-5.3-flash:fast",
+    "id": "deepseek-v4.1-flash:fast",
     "provider": "inco",
     "providerName": "Inco",
-    "displayName": "GLM-5.3-Flash",
-    "family": "glm-flash",
-    "releaseDate": "2026-08-26",
-    "lastUpdated": "2026-08-26",
-    "knowledgeCutoff": null,
+    "displayName": "DeepSeek V4.1 Flash",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-09-10",
+    "lastUpdated": "2026-09-10",
+    "knowledgeCutoff": "2025-05",
     "contextWindow": 1000000,
-    "maxOutputTokens": 131072,
+    "maxOutputTokens": 384000,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -120,18 +122,16 @@
     "modalities": {
       "input": [
         "text",
-        "image",
-        "video",
-        "pdf"
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.3,
-      "output": 1,
-      "cacheRead": 0.06,
+      "input": 0.6,
+      "output": 2.4,
+      "cacheRead": 0.012,
       "currency": "USD",
       "per": 1000000
     },

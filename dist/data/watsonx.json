@@ -1,38 +1,39 @@
 [
   {
-    "id": "ibm/granite-4-h-small",
+    "id": "meta-llama/llama-4-maverick-17b-128e-instruct-fp8",
     "provider": "watsonx",
     "providerName": "watsonx.ai",
-    "displayName": "Granite-4.0-H-Small",
-    "family": "granite-small",
-    "releaseDate": "2025-10-02",
-    "lastUpdated": "2025-10-02",
-    "knowledgeCutoff": null,
+    "displayName": "Llama 4 Maverick 17B 128E Instruct FP8",
+    "family": "llama",
+    "releaseDate": "2025-04-05",
+    "lastUpdated": "2025-04-05",
+    "knowledgeCutoff": "2024-08",
     "contextWindow": 131072,
-    "maxOutputTokens": 131072,
+    "maxOutputTokens": 8192,
     "capabilities": {
       "tools": true,
-      "vision": false,
+      "vision": true,
       "reasoning": false,
       "streaming": true,
-      "json_mode": true,
+      "json_mode": false,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
-      "structured_output": true,
+      "attachment": true,
+      "structured_output": false,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.0636,
-      "output": 0.265,
+      "input": 0.371,
+      "output": 1.484,
       "currency": "USD",
       "per": 1000000
     },
@@ -92,26 +93,26 @@
     ]
   },
   {
-    "id": "meta-llama/llama-4-maverick-17b-128e-instruct-fp8",
+    "id": "mistralai/mistral-small-3-1-24b-instruct-2503",
     "provider": "watsonx",
     "providerName": "watsonx.ai",
-    "displayName": "Llama 4 Maverick 17B 128E Instruct FP8",
-    "family": "llama",
-    "releaseDate": "2025-04-05",
-    "lastUpdated": "2025-04-05",
-    "knowledgeCutoff": "2024-08",
-    "contextWindow": 131072,
-    "maxOutputTokens": 8192,
+    "displayName": "Mistral Small 3.1 24B",
+    "family": "mistral-small",
+    "releaseDate": "2025-03-17",
+    "lastUpdated": "2025-03-17",
+    "knowledgeCutoff": "2024-06",
+    "contextWindow": 128000,
+    "maxOutputTokens": 16384,
     "capabilities": {
       "tools": true,
       "vision": true,
       "reasoning": false,
       "streaming": true,
-      "json_mode": false,
+      "json_mode": true,
       "system_prompt": true,
       "temperature": true,
       "attachment": true,
-      "structured_output": false,
+      "structured_output": true,
       "open_weights": true
     },
     "modalities": {
@@ -124,8 +125,54 @@
       ]
     },
     "pricing": {
-      "input": 0.371,
-      "output": 1.484,
+      "input": 0.106,
+      "output": 0.318,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": false,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "ibm/granite-4-h-small",
+    "provider": "watsonx",
+    "providerName": "watsonx.ai",
+    "displayName": "Granite-4.0-H-Small",
+    "family": "granite-small",
+    "releaseDate": "2025-10-02",
+    "lastUpdated": "2025-10-02",
+    "knowledgeCutoff": null,
+    "contextWindow": 131072,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.0636,
+      "output": 0.265,
       "currency": "USD",
       "per": 1000000
     },
@@ -172,53 +219,6 @@
     "pricing": {
       "input": 0.159,
       "output": 0.636,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": false,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "mistralai/mistral-small-3-1-24b-instruct-2503",
-    "provider": "watsonx",
-    "providerName": "watsonx.ai",
-    "displayName": "Mistral Small 3.1 24B",
-    "family": "mistral-small",
-    "releaseDate": "2025-03-17",
-    "lastUpdated": "2025-03-17",
-    "knowledgeCutoff": "2024-06",
-    "contextWindow": 128000,
-    "maxOutputTokens": 16384,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.106,
-      "output": 0.318,
       "currency": "USD",
       "per": 1000000
     },

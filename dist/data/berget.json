@@ -1,5 +1,53 @@
 [
   {
+    "id": "moonshotai/Kimi-K3.1-Pro",
+    "provider": "berget",
+    "providerName": "Berget.AI",
+    "displayName": "Kimi K3.1 Pro",
+    "family": "kimi-pro",
+    "releaseDate": "2026-10-23",
+    "lastUpdated": "2026-10-23",
+    "knowledgeCutoff": null,
+    "contextWindow": 327680,
+    "maxOutputTokens": 32768,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": false,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 3.2967,
+      "output": 10.989,
+      "cacheRead": 0.98901,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
     "id": "zai-org/GLM-5.3-Flash",
     "provider": "berget",
     "providerName": "Berget.AI",
@@ -9,7 +57,7 @@
     "lastUpdated": "2026-08-26",
     "knowledgeCutoff": null,
     "contextWindow": 1048576,
-    "maxOutputTokens": 16384,
+    "maxOutputTokens": 32768,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -48,55 +96,6 @@
     ]
   },
   {
-    "id": "google/gemma-4-31B-it",
-    "provider": "berget",
-    "providerName": "Berget.AI",
-    "displayName": "Gemma 4 31B Instruct",
-    "family": "gemma",
-    "releaseDate": "2026-04-02",
-    "lastUpdated": "2026-04-02",
-    "knowledgeCutoff": "2025-12",
-    "contextWindow": 128000,
-    "maxOutputTokens": 8192,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "audio",
-        "image",
-        "text",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.280375,
-      "output": 0.56075,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
     "id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
     "provider": "berget",
     "providerName": "Berget.AI",
@@ -105,8 +104,8 @@
     "releaseDate": "2025-06-20",
     "lastUpdated": "2025-06-20",
     "knowledgeCutoff": "2025-09",
-    "contextWindow": 32000,
-    "maxOutputTokens": 8192,
+    "contextWindow": 32768,
+    "maxOutputTokens": 16384,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -143,16 +142,16 @@
     ]
   },
   {
-    "id": "moonshotai/Kimi-K3.1-Pro",
+    "id": "google/gemma-4-31B-it",
     "provider": "berget",
     "providerName": "Berget.AI",
-    "displayName": "Kimi K3.1 Pro",
-    "family": "kimi-pro",
-    "releaseDate": "2026-10-23",
-    "lastUpdated": "2026-10-23",
-    "knowledgeCutoff": null,
-    "contextWindow": 327680,
-    "maxOutputTokens": 32768,
+    "displayName": "Gemma 4 31B Instruct",
+    "family": "gemma",
+    "releaseDate": "2026-04-02",
+    "lastUpdated": "2026-04-02",
+    "knowledgeCutoff": "2025-12",
+    "contextWindow": 262144,
+    "maxOutputTokens": 8192,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -160,24 +159,25 @@
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
-      "temperature": false,
+      "temperature": true,
       "attachment": true,
       "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
+        "audio",
+        "image",
         "text",
-        "image"
+        "video"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 3.2967,
-      "output": 10.989,
-      "cacheRead": 0.98901,
+      "input": 0.280375,
+      "output": 0.56075,
       "currency": "USD",
       "per": 1000000
     },

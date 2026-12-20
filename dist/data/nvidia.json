@@ -1,15 +1,15 @@
 [
   {
-    "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+    "id": "minimaxai/minimax-m3.1-flash",
     "provider": "nvidia",
     "providerName": "Nvidia",
-    "displayName": "Nemotron 3 Nano Omni",
-    "family": "nemotron-nano",
-    "releaseDate": "2026-04-28",
-    "lastUpdated": "2026-04-28",
+    "displayName": "MiniMax-M3.1-Flash",
+    "family": "minimax-m-flash",
+    "releaseDate": "2026-10-19",
+    "lastUpdated": "2026-10-19",
     "knowledgeCutoff": null,
-    "contextWindow": 256000,
-    "maxOutputTokens": 65536,
+    "contextWindow": 262144,
+    "maxOutputTokens": 262144,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -26,8 +26,288 @@
       "input": [
         "text",
         "image",
-        "video",
-        "audio"
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0,
+      "output": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "moonshotai/kimi-k3.1-pro",
+    "provider": "nvidia",
+    "providerName": "Nvidia",
+    "displayName": "Kimi K3.1 Pro",
+    "family": "kimi-pro",
+    "releaseDate": "2026-10-23",
+    "lastUpdated": "2026-10-23",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": false,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0,
+      "output": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "poolside/laguna-xs-2.1",
+    "provider": "nvidia",
+    "providerName": "Nvidia",
+    "displayName": "Laguna XS 2.1",
+    "family": "laguna-xs",
+    "releaseDate": "2026-07-02",
+    "lastUpdated": "2026-07-02",
+    "knowledgeCutoff": null,
+    "contextWindow": 262144,
+    "maxOutputTokens": 16384,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0,
+      "output": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "thinkingmachines/inkling-2-mini",
+    "provider": "nvidia",
+    "providerName": "Nvidia",
+    "displayName": "Inkling 2 Mini",
+    "family": "inkling-mini",
+    "releaseDate": "2026-11-20",
+    "lastUpdated": "2026-11-20",
+    "knowledgeCutoff": "2026-09",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0,
+      "output": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "thinkingmachines/inkling-2-small",
+    "provider": "nvidia",
+    "providerName": "Nvidia",
+    "displayName": "Inkling 2 Small",
+    "family": "inkling-small",
+    "releaseDate": "2026-11-05",
+    "lastUpdated": "2026-11-12",
+    "knowledgeCutoff": "2026-09",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0,
+      "output": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "stepfun-ai/step-5-preview",
+    "provider": "nvidia",
+    "providerName": "Nvidia",
+    "displayName": "Step 5 Preview",
+    "family": "step",
+    "releaseDate": "2026-09-16",
+    "lastUpdated": "2026-09-20",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 1048576,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0,
+      "output": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "beta",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "nvidia/ising-calibration-1.5-31b",
+    "provider": "nvidia",
+    "providerName": "Nvidia",
+    "displayName": "Ising Calibration 1.5 31B",
+    "family": null,
+    "releaseDate": "2026-07-20",
+    "lastUpdated": "2026-07-20",
+    "knowledgeCutoff": null,
+    "contextWindow": 131072,
+    "maxOutputTokens": 32768,
+    "capabilities": {
+      "tools": false,
+      "vision": true,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
       ],
       "output": [
         "text"
@@ -74,53 +354,6 @@
     "modalities": {
       "input": [
         "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "nvidia/ising-calibration-1.5-31b",
-    "provider": "nvidia",
-    "providerName": "Nvidia",
-    "displayName": "Ising Calibration 1.5 31B",
-    "family": null,
-    "releaseDate": "2026-07-20",
-    "lastUpdated": "2026-07-20",
-    "knowledgeCutoff": null,
-    "contextWindow": 131072,
-    "maxOutputTokens": 32768,
-    "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
       ],
       "output": [
         "text"
@@ -189,62 +422,16 @@
     ]
   },
   {
-    "id": "nvidia/studiovoice",
+    "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
     "provider": "nvidia",
     "providerName": "Nvidia",
-    "displayName": "studiovoice",
-    "family": null,
-    "releaseDate": "2024-10-03",
-    "lastUpdated": "2025-06-13",
-    "knowledgeCutoff": null,
-    "contextWindow": 0,
-    "maxOutputTokens": 0,
-    "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "audio"
-      ],
-      "output": [
-        "audio"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "nvidia/nemotron-3-ultra-550b-a55b",
-    "provider": "nvidia",
-    "providerName": "Nvidia",
-    "displayName": "Nemotron 3 Ultra 550B A55B",
-    "family": "nemotron-ultra",
-    "releaseDate": "2026-06-04",
-    "lastUpdated": "2026-06-04",
+    "displayName": "Nemotron 3.5 Lightning 30B A3B",
+    "family": "nemotron-lightning",
+    "releaseDate": "2026-08-11",
+    "lastUpdated": "2026-08-11",
     "knowledgeCutoff": "2025-09",
-    "contextWindow": 1000000,
-    "maxOutputTokens": 65536,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 1048576,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -255,98 +442,6 @@
       "temperature": true,
       "attachment": false,
       "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "nvidia/streampetr",
-    "provider": "nvidia",
-    "providerName": "Nvidia",
-    "displayName": "streampetr",
-    "family": null,
-    "releaseDate": "2025-11-13",
-    "lastUpdated": "2025-11-13",
-    "knowledgeCutoff": null,
-    "contextWindow": 128000,
-    "maxOutputTokens": 8192,
-    "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "nvidia/riva-translate-4b-instruct-v2",
-    "provider": "nvidia",
-    "providerName": "Nvidia",
-    "displayName": "Riva Translate 4B Instruct v2",
-    "family": null,
-    "releaseDate": "2026-07-27",
-    "lastUpdated": "2026-07-27",
-    "knowledgeCutoff": null,
-    "contextWindow": 8192,
-    "maxOutputTokens": 4096,
-    "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
       "open_weights": true
     },
     "modalities": {
@@ -419,52 +514,6 @@
     ]
   },
   {
-    "id": "nvidia/sparsedrive",
-    "provider": "nvidia",
-    "providerName": "Nvidia",
-    "displayName": "sparsedrive",
-    "family": null,
-    "releaseDate": "2025-03-18",
-    "lastUpdated": "2025-07-20",
-    "knowledgeCutoff": null,
-    "contextWindow": 128000,
-    "maxOutputTokens": 8192,
-    "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
     "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
     "provider": "nvidia",
     "providerName": "Nvidia",
@@ -474,17 +523,17 @@
     "lastUpdated": "2026-10-15",
     "knowledgeCutoff": null,
     "contextWindow": 1048576,
-    "maxOutputTokens": 8192,
+    "maxOutputTokens": 131072,
     "capabilities": {
       "tools": true,
       "vision": true,
       "reasoning": true,
       "streaming": true,
-      "json_mode": false,
+      "json_mode": true,
       "system_prompt": true,
       "temperature": true,
       "attachment": true,
-      "structured_output": false,
+      "structured_output": true,
       "open_weights": true
     },
     "modalities": {
@@ -503,7 +552,7 @@
       "currency": "USD",
       "per": 1000000
     },
-    "status": "active",
+    "status": "beta",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],
@@ -559,16 +608,16 @@
     ]
   },
   {
-    "id": "nvidia/bevformer",
+    "id": "nvidia/studiovoice",
     "provider": "nvidia",
     "providerName": "Nvidia",
-    "displayName": "bevformer",
+    "displayName": "studiovoice",
     "family": null,
-    "releaseDate": "2025-03-18",
-    "lastUpdated": "2025-07-20",
+    "releaseDate": "2024-10-03",
+    "lastUpdated": "2025-06-13",
     "knowledgeCutoff": null,
-    "contextWindow": 128000,
-    "maxOutputTokens": 8192,
+    "contextWindow": 0,
+    "maxOutputTokens": 0,
     "capabilities": {
       "tools": false,
       "vision": true,
@@ -583,56 +632,10 @@
     },
     "modalities": {
       "input": [
-        "video"
+        "audio"
       ],
       "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
-    "provider": "nvidia",
-    "providerName": "Nvidia",
-    "displayName": "Nemotron 3.5 Lightning 30B A3B",
-    "family": "nemotron-lightning",
-    "releaseDate": "2026-08-11",
-    "lastUpdated": "2026-08-11",
-    "knowledgeCutoff": "2025-09",
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
+        "audio"
       ]
     },
     "pricing": {
@@ -659,7 +662,7 @@
     "releaseDate": "2025-10-28",
     "lastUpdated": "2025-10-28",
     "knowledgeCutoff": null,
-    "contextWindow": 128000,
+    "contextWindow": 8192,
     "maxOutputTokens": 4096,
     "capabilities": {
       "tools": false,
@@ -697,110 +700,16 @@
     ]
   },
   {
-    "id": "nvidia/nemotron-3.5-content-safety",
+    "id": "nvidia/riva-translate-4b-instruct-v2",
     "provider": "nvidia",
     "providerName": "Nvidia",
-    "displayName": "Nemotron 3.5 Content Safety",
-    "family": "nemotron-safety",
-    "releaseDate": "2026-06-02",
-    "lastUpdated": "2026-06-02",
+    "displayName": "Riva Translate 4B Instruct v2",
+    "family": null,
+    "releaseDate": "2026-07-27",
+    "lastUpdated": "2026-07-27",
     "knowledgeCutoff": null,
-    "contextWindow": 131072,
-    "maxOutputTokens": 8192,
-    "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "black-forest-labs/flux_1-kontext-dev",
-    "provider": "nvidia",
-    "providerName": "Nvidia",
-    "displayName": "FLUX.1-Kontext-dev",
-    "family": "flux-kontext-dev",
-    "releaseDate": "2025-05-29",
-    "lastUpdated": "2025-05-29",
-    "knowledgeCutoff": null,
-    "contextWindow": 0,
-    "maxOutputTokens": 0,
-    "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "image"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "black-forest-labs/flux.1-dev",
-    "provider": "nvidia",
-    "providerName": "Nvidia",
-    "displayName": "FLUX.1-dev",
-    "family": "flux-dev",
-    "releaseDate": "2024-08-01",
-    "lastUpdated": "2024-08-01",
-    "knowledgeCutoff": "2024-08",
-    "contextWindow": 0,
-    "maxOutputTokens": 0,
+    "contextWindow": 8192,
+    "maxOutputTokens": 4096,
     "capabilities": {
       "tools": false,
       "vision": false,
@@ -808,7 +717,7 @@
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
-      "temperature": false,
+      "temperature": true,
       "attachment": false,
       "structured_output": false,
       "open_weights": true
@@ -818,146 +727,6 @@
         "text"
       ],
       "output": [
-        "image"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "black-forest-labs/flux_1-schnell",
-    "provider": "nvidia",
-    "providerName": "Nvidia",
-    "displayName": "FLUX.1-schnell",
-    "family": "flux-schnell",
-    "releaseDate": "2024-08-01",
-    "lastUpdated": "2024-08-01",
-    "knowledgeCutoff": "2024-07",
-    "contextWindow": 0,
-    "maxOutputTokens": 0,
-    "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "image"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "black-forest-labs/flux_2-klein-4b",
-    "provider": "nvidia",
-    "providerName": "Nvidia",
-    "displayName": "FLUX.2 Klein 4B",
-    "family": "flux-klein",
-    "releaseDate": "2026-01-15",
-    "lastUpdated": "2026-01-15",
-    "knowledgeCutoff": "2025-06",
-    "contextWindow": 0,
-    "maxOutputTokens": 0,
-    "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "image"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "thinkingmachines/inkling-2-small",
-    "provider": "nvidia",
-    "providerName": "Nvidia",
-    "displayName": "Inkling 2 Small",
-    "family": "inkling-small",
-    "releaseDate": "2026-11-05",
-    "lastUpdated": "2026-11-12",
-    "knowledgeCutoff": "2026-09",
-    "contextWindow": 1048576,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
         "text"
       ]
     },
@@ -977,15 +746,15 @@
     ]
   },
   {
-    "id": "thinkingmachines/inkling-2-mini",
+    "id": "nvidia/nemotron-3-ultra-550b-a55b",
     "provider": "nvidia",
     "providerName": "Nvidia",
-    "displayName": "Inkling 2 Mini",
-    "family": "inkling-mini",
-    "releaseDate": "2026-11-20",
-    "lastUpdated": "2026-11-20",
-    "knowledgeCutoff": "2026-09",
-    "contextWindow": 1048576,
+    "displayName": "Nemotron 3 Ultra 550B A55B",
+    "family": "nemotron-ultra",
+    "releaseDate": "2026-06-04",
+    "lastUpdated": "2026-06-04",
+    "knowledgeCutoff": "2025-09",
+    "contextWindow": 1000000,
     "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
@@ -1023,109 +792,16 @@
     ]
   },
   {
-    "id": "openai/whisper-large-v3",
+    "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
     "provider": "nvidia",
     "providerName": "Nvidia",
-    "displayName": "Whisper Large v3",
-    "family": "whisper",
-    "releaseDate": "2023-11-06",
-    "lastUpdated": "2023-11-06",
-    "knowledgeCutoff": "2023-09",
-    "contextWindow": 448,
-    "maxOutputTokens": 448,
-    "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "google/google-paligemma",
-    "provider": "nvidia",
-    "providerName": "Nvidia",
-    "displayName": "paligemma",
-    "family": null,
-    "releaseDate": "2024-05-14",
-    "lastUpdated": "2024-08-26",
+    "displayName": "Nemotron 3 Nano Omni",
+    "family": "nemotron-nano",
+    "releaseDate": "2026-04-28",
+    "lastUpdated": "2026-04-28",
     "knowledgeCutoff": null,
-    "contextWindow": 8192,
-    "maxOutputTokens": 8192,
-    "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "minimaxai/minimax-m3.1-flash",
-    "provider": "nvidia",
-    "providerName": "Nvidia",
-    "displayName": "MiniMax-M3.1-Flash",
-    "family": "minimax-m-flash",
-    "releaseDate": "2026-10-19",
-    "lastUpdated": "2026-10-19",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
+    "contextWindow": 256000,
+    "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -1142,54 +818,8 @@
       "input": [
         "text",
         "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "z-ai/glm-5.3-flash",
-    "provider": "nvidia",
-    "providerName": "Nvidia",
-    "displayName": "GLM-5.3-Flash",
-    "family": "glm-flash",
-    "releaseDate": "2026-08-26",
-    "lastUpdated": "2026-08-26",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
+        "video",
+        "audio"
       ],
       "output": [
         "text"
@@ -1304,13 +934,13 @@
     ]
   },
   {
-    "id": "stepfun-ai/step-5-preview",
+    "id": "qwen/qwen4-35b-a3b",
     "provider": "nvidia",
     "providerName": "Nvidia",
-    "displayName": "Step 5 Preview",
-    "family": "step",
-    "releaseDate": "2026-09-16",
-    "lastUpdated": "2026-09-20",
+    "displayName": "Qwen4 35B-A3B",
+    "family": "qwen",
+    "releaseDate": "2026-12-04",
+    "lastUpdated": "2026-12-04",
     "knowledgeCutoff": null,
     "contextWindow": 1048576,
     "maxOutputTokens": 1048576,
@@ -1319,99 +949,6 @@
       "vision": true,
       "reasoning": true,
       "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "poolside/laguna-xs-2.1",
-    "provider": "nvidia",
-    "providerName": "Nvidia",
-    "displayName": "Laguna XS 2.1",
-    "family": "laguna-xs",
-    "releaseDate": "2026-07-02",
-    "lastUpdated": "2026-07-02",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 16384,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0,
-      "output": 0,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "mistralai/mistral-large-4-1t-a52b",
-    "provider": "nvidia",
-    "providerName": "Nvidia",
-    "displayName": "Mistral Large 4",
-    "family": "mistral-large",
-    "releaseDate": "2026-10-05",
-    "lastUpdated": "2026-10-05",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
@@ -1444,33 +981,79 @@
     ]
   },
   {
-    "id": "moonshotai/kimi-k3.1-pro",
+    "id": "black-forest-labs/flux_2-klein-4b",
     "provider": "nvidia",
     "providerName": "Nvidia",
-    "displayName": "Kimi K3.1 Pro",
-    "family": "kimi-pro",
-    "releaseDate": "2026-10-23",
-    "lastUpdated": "2026-10-23",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 65536,
+    "displayName": "FLUX.2 Klein 4B",
+    "family": "flux-klein",
+    "releaseDate": "2026-01-15",
+    "lastUpdated": "2026-01-15",
+    "knowledgeCutoff": "2025-06",
+    "contextWindow": 0,
+    "maxOutputTokens": 0,
     "capabilities": {
-      "tools": true,
+      "tools": false,
       "vision": true,
-      "reasoning": true,
+      "reasoning": false,
       "streaming": true,
-      "json_mode": true,
+      "json_mode": false,
       "system_prompt": true,
       "temperature": false,
       "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "image"
+      ]
+    },
+    "pricing": {
+      "input": 0,
+      "output": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "z-ai/glm-5.3-flash",
+    "provider": "nvidia",
+    "providerName": "Nvidia",
+    "displayName": "GLM-5.3-Flash",
+    "family": "glm-flash",
+    "releaseDate": "2026-08-26",
+    "lastUpdated": "2026-08-26",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
       "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
         "text",
-        "image",
-        "video"
+        "image"
       ],
       "output": [
         "text"

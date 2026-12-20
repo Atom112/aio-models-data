@@ -1,110 +1,12 @@
 [
   {
-    "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
+    "id": "fastino/gliguard-LLMGuardrails-300M",
     "provider": "pioneer",
     "providerName": "Pioneer",
-    "displayName": "Nemotron 3.5 Super VL 120B A12B",
-    "family": "nemotron-super",
-    "releaseDate": "2026-10-15",
-    "lastUpdated": "2026-10-15",
-    "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 4096,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.08,
-      "output": 0.45,
-      "cacheRead": 0.04,
-      "cacheWrite": 0.08,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
-    "provider": "pioneer",
-    "providerName": "Pioneer",
-    "displayName": "Nemotron 3.5 Lightning 30B A3B",
-    "family": "nemotron-lightning",
-    "releaseDate": "2026-08-11",
-    "lastUpdated": "2026-08-11",
-    "knowledgeCutoff": "2025-09",
-    "contextWindow": 65536,
-    "maxOutputTokens": 4096,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.07,
-      "output": 0.2,
-      "cacheRead": 0.035,
-      "cacheWrite": 0.07,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "fastino/gliner2-multi-v1",
-    "provider": "pioneer",
-    "providerName": "Pioneer",
-    "displayName": "GLiNER2 Multi",
+    "displayName": "GLiGuard LLM Guardrails 300M",
     "family": null,
-    "releaseDate": "2025-11-30",
-    "lastUpdated": "2025-11-30",
+    "releaseDate": "2026-04-30",
+    "lastUpdated": "2026-04-30",
     "knowledgeCutoff": null,
     "contextWindow": 8192,
     "maxOutputTokens": 8192,
@@ -129,10 +31,10 @@
       ]
     },
     "pricing": {
-      "input": 0.03,
-      "output": 0,
-      "cacheRead": 0.03,
-      "cacheWrite": 0.03,
+      "input": 0.15,
+      "output": 0.15,
+      "cacheRead": 0.15,
+      "cacheWrite": 0.15,
       "currency": "USD",
       "per": 1000000
     },
@@ -146,16 +48,64 @@
     ]
   },
   {
-    "id": "fastino/gliner2.5-multi-v1",
+    "id": "fastino/gliguard-PII-multi",
     "provider": "pioneer",
     "providerName": "Pioneer",
-    "displayName": "GLiNER 2.5 Multi",
+    "displayName": "GLiNER2-Guardrails-PII-Multi",
     "family": null,
-    "releaseDate": "2026-08-24",
-    "lastUpdated": "2026-08-24",
+    "releaseDate": "2026-07-08",
+    "lastUpdated": "2026-07-08",
     "knowledgeCutoff": null,
-    "contextWindow": 4096,
-    "maxOutputTokens": 4096,
+    "contextWindow": 8192,
+    "maxOutputTokens": 8192,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.15,
+      "output": 0.15,
+      "cacheRead": 0.15,
+      "cacheWrite": 0.15,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "fastino/gliner2-base-v1",
+    "provider": "pioneer",
+    "providerName": "Pioneer",
+    "displayName": "GLiNER2 Base",
+    "family": null,
+    "releaseDate": "2025-06-30",
+    "lastUpdated": "2025-06-30",
+    "knowledgeCutoff": null,
+    "contextWindow": 2048,
+    "maxOutputTokens": 2048,
     "capabilities": {
       "tools": false,
       "vision": false,
@@ -201,54 +151,6 @@
     "family": null,
     "releaseDate": "2025-11-30",
     "lastUpdated": "2025-11-30",
-    "knowledgeCutoff": null,
-    "contextWindow": 8192,
-    "maxOutputTokens": 8192,
-    "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.03,
-      "output": 0,
-      "cacheRead": 0.03,
-      "cacheWrite": 0.03,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "fastino/gliner2-privacy-filter-PII-multi",
-    "provider": "pioneer",
-    "providerName": "Pioneer",
-    "displayName": "GLiNER2 Privacy Filter PII (Multi)",
-    "family": null,
-    "releaseDate": "2026-04-30",
-    "lastUpdated": "2026-04-30",
     "knowledgeCutoff": null,
     "contextWindow": 8192,
     "maxOutputTokens": 8192,
@@ -338,13 +240,13 @@
     ]
   },
   {
-    "id": "fastino/GLiNER-2.5-Decide",
+    "id": "fastino/gliner2-privacy-filter-PII-multi",
     "provider": "pioneer",
     "providerName": "Pioneer",
-    "displayName": "GLiNER-2.5-Decide",
+    "displayName": "GLiNER2 Privacy Filter PII (Multi)",
     "family": null,
-    "releaseDate": "2026-09-24",
-    "lastUpdated": "2026-09-24",
+    "releaseDate": "2026-04-30",
+    "lastUpdated": "2026-04-30",
     "knowledgeCutoff": null,
     "contextWindow": 8192,
     "maxOutputTokens": 8192,
@@ -373,102 +275,6 @@
       "output": 0,
       "cacheRead": 0.03,
       "cacheWrite": 0.03,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "fastino/gliner2-base-v1",
-    "provider": "pioneer",
-    "providerName": "Pioneer",
-    "displayName": "GLiNER2 Base",
-    "family": null,
-    "releaseDate": "2025-06-30",
-    "lastUpdated": "2025-06-30",
-    "knowledgeCutoff": null,
-    "contextWindow": 2048,
-    "maxOutputTokens": 2048,
-    "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.03,
-      "output": 0,
-      "cacheRead": 0.03,
-      "cacheWrite": 0.03,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "fastino/gliguard-PII-multi",
-    "provider": "pioneer",
-    "providerName": "Pioneer",
-    "displayName": "GLiNER2-Guardrails-PII-Multi",
-    "family": null,
-    "releaseDate": "2026-07-08",
-    "lastUpdated": "2026-07-08",
-    "knowledgeCutoff": null,
-    "contextWindow": 8192,
-    "maxOutputTokens": 8192,
-    "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.15,
-      "output": 0.15,
-      "cacheRead": 0.15,
-      "cacheWrite": 0.15,
       "currency": "USD",
       "per": 1000000
     },
@@ -530,13 +336,13 @@
     ]
   },
   {
-    "id": "fastino/gliguard-LLMGuardrails-300M",
+    "id": "fastino/GLiNER-2.5-Decide",
     "provider": "pioneer",
     "providerName": "Pioneer",
-    "displayName": "GLiGuard LLM Guardrails 300M",
+    "displayName": "GLiNER-2.5-Decide",
     "family": null,
-    "releaseDate": "2026-04-30",
-    "lastUpdated": "2026-04-30",
+    "releaseDate": "2026-09-24",
+    "lastUpdated": "2026-09-24",
     "knowledgeCutoff": null,
     "contextWindow": 8192,
     "maxOutputTokens": 8192,
@@ -561,10 +367,204 @@
       ]
     },
     "pricing": {
-      "input": 0.15,
-      "output": 0.15,
-      "cacheRead": 0.15,
-      "cacheWrite": 0.15,
+      "input": 0.03,
+      "output": 0,
+      "cacheRead": 0.03,
+      "cacheWrite": 0.03,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "fastino/gliner2.5-multi-v1",
+    "provider": "pioneer",
+    "providerName": "Pioneer",
+    "displayName": "GLiNER 2.5 Multi",
+    "family": null,
+    "releaseDate": "2026-08-24",
+    "lastUpdated": "2026-08-24",
+    "knowledgeCutoff": null,
+    "contextWindow": 4096,
+    "maxOutputTokens": 4096,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.03,
+      "output": 0,
+      "cacheRead": 0.03,
+      "cacheWrite": 0.03,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "fastino/gliner2-multi-v1",
+    "provider": "pioneer",
+    "providerName": "Pioneer",
+    "displayName": "GLiNER2 Multi",
+    "family": null,
+    "releaseDate": "2025-11-30",
+    "lastUpdated": "2025-11-30",
+    "knowledgeCutoff": null,
+    "contextWindow": 8192,
+    "maxOutputTokens": 8192,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.03,
+      "output": 0,
+      "cacheRead": 0.03,
+      "cacheWrite": 0.03,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+    "provider": "pioneer",
+    "providerName": "Pioneer",
+    "displayName": "Nemotron 3.5 Lightning 30B A3B",
+    "family": "nemotron-lightning",
+    "releaseDate": "2026-08-11",
+    "lastUpdated": "2026-08-11",
+    "knowledgeCutoff": "2025-09",
+    "contextWindow": 65536,
+    "maxOutputTokens": 4096,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.07,
+      "output": 0.2,
+      "cacheRead": 0.035,
+      "cacheWrite": 0.07,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
+    "provider": "pioneer",
+    "providerName": "Pioneer",
+    "displayName": "Nemotron 3.5 Super VL 120B A12B",
+    "family": "nemotron-super",
+    "releaseDate": "2026-10-15",
+    "lastUpdated": "2026-10-15",
+    "knowledgeCutoff": null,
+    "contextWindow": 262144,
+    "maxOutputTokens": 4096,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.08,
+      "output": 0.45,
+      "cacheRead": 0.04,
+      "cacheWrite": 0.08,
       "currency": "USD",
       "per": 1000000
     },
