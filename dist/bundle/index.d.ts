@@ -1,8 +1,25 @@
 import { z } from 'zod';
 
-declare const ModalitySchema: z.ZodEnum<["text", "image", "audio", "video", "pdf"]>;
+declare const ModalitySchema: z.ZodEnum<{
+    text: "text";
+    image: "image";
+    audio: "audio";
+    video: "video";
+    pdf: "pdf";
+}>;
 type Modality = z.infer<typeof ModalitySchema>;
-declare const CapabilitySchema: z.ZodEnum<["tools", "vision", "reasoning", "streaming", "json_mode", "system_prompt", "temperature", "attachment", "structured_output", "open_weights"]>;
+declare const CapabilitySchema: z.ZodEnum<{
+    tools: "tools";
+    vision: "vision";
+    reasoning: "reasoning";
+    streaming: "streaming";
+    json_mode: "json_mode";
+    system_prompt: "system_prompt";
+    temperature: "temperature";
+    attachment: "attachment";
+    structured_output: "structured_output";
+    open_weights: "open_weights";
+}>;
 type Capability = z.infer<typeof CapabilitySchema>;
 declare const PricingSchema: z.ZodObject<{
     input: z.ZodNumber;
@@ -16,65 +33,13 @@ declare const PricingSchema: z.ZodObject<{
         input: z.ZodNumber;
         output: z.ZodNumber;
         contextThreshold: z.ZodNumber;
-    }, "strip", z.ZodTypeAny, {
-        input: number;
-        output: number;
-        contextThreshold: number;
-    }, {
-        input: number;
-        output: number;
-        contextThreshold: number;
-    }>, "many">>;
+    }, z.core.$strip>>>;
     contextOverThreshold: z.ZodOptional<z.ZodObject<{
         input: z.ZodNumber;
         output: z.ZodNumber;
         contextThreshold: z.ZodNumber;
-    }, "strip", z.ZodTypeAny, {
-        input: number;
-        output: number;
-        contextThreshold: number;
-    }, {
-        input: number;
-        output: number;
-        contextThreshold: number;
-    }>>;
-}, "strip", z.ZodTypeAny, {
-    input: number;
-    output: number;
-    currency: "USD";
-    per: 1000000;
-    cacheRead?: number | undefined;
-    cacheWrite?: number | undefined;
-    inputAudio?: number | undefined;
-    tiers?: {
-        input: number;
-        output: number;
-        contextThreshold: number;
-    }[] | undefined;
-    contextOverThreshold?: {
-        input: number;
-        output: number;
-        contextThreshold: number;
-    } | undefined;
-}, {
-    input: number;
-    output: number;
-    cacheRead?: number | undefined;
-    cacheWrite?: number | undefined;
-    inputAudio?: number | undefined;
-    currency?: "USD" | undefined;
-    per?: 1000000 | undefined;
-    tiers?: {
-        input: number;
-        output: number;
-        contextThreshold: number;
-    }[] | undefined;
-    contextOverThreshold?: {
-        input: number;
-        output: number;
-        contextThreshold: number;
-    } | undefined;
-}>;
+    }, z.core.$strip>>;
+}, z.core.$strip>;
 type Pricing = z.infer<typeof PricingSchema>;
 declare const ModelMetaSchema: z.ZodObject<{
     id: z.ZodString;
@@ -98,39 +63,23 @@ declare const ModelMetaSchema: z.ZodObject<{
         attachment: z.ZodDefault<z.ZodBoolean>;
         structured_output: z.ZodDefault<z.ZodBoolean>;
         open_weights: z.ZodDefault<z.ZodBoolean>;
-    }, "strip", z.ZodTypeAny, {
-        tools: boolean;
-        vision: boolean;
-        reasoning: boolean;
-        streaming: boolean;
-        json_mode: boolean;
-        system_prompt: boolean;
-        temperature: boolean;
-        attachment: boolean;
-        structured_output: boolean;
-        open_weights: boolean;
-    }, {
-        tools?: boolean | undefined;
-        vision?: boolean | undefined;
-        reasoning?: boolean | undefined;
-        streaming?: boolean | undefined;
-        json_mode?: boolean | undefined;
-        system_prompt?: boolean | undefined;
-        temperature?: boolean | undefined;
-        attachment?: boolean | undefined;
-        structured_output?: boolean | undefined;
-        open_weights?: boolean | undefined;
-    }>;
+    }, z.core.$strip>;
     modalities: z.ZodObject<{
-        input: z.ZodArray<z.ZodEnum<["text", "image", "audio", "video", "pdf"]>, "many">;
-        output: z.ZodArray<z.ZodEnum<["text", "image", "audio", "video", "pdf"]>, "many">;
-    }, "strip", z.ZodTypeAny, {
-        input: ("text" | "image" | "audio" | "video" | "pdf")[];
-        output: ("text" | "image" | "audio" | "video" | "pdf")[];
-    }, {
-        input: ("text" | "image" | "audio" | "video" | "pdf")[];
-        output: ("text" | "image" | "audio" | "video" | "pdf")[];
-    }>;
+        input: z.ZodArray<z.ZodEnum<{
+            text: "text";
+            image: "image";
+            audio: "audio";
+            video: "video";
+            pdf: "pdf";
+        }>>;
+        output: z.ZodArray<z.ZodEnum<{
+            text: "text";
+            image: "image";
+            audio: "audio";
+            video: "video";
+            pdf: "pdf";
+        }>>;
+    }, z.core.$strip>;
     pricing: z.ZodNullable<z.ZodObject<{
         input: z.ZodNumber;
         output: z.ZodNumber;
@@ -143,205 +92,39 @@ declare const ModelMetaSchema: z.ZodObject<{
             input: z.ZodNumber;
             output: z.ZodNumber;
             contextThreshold: z.ZodNumber;
-        }, "strip", z.ZodTypeAny, {
-            input: number;
-            output: number;
-            contextThreshold: number;
-        }, {
-            input: number;
-            output: number;
-            contextThreshold: number;
-        }>, "many">>;
+        }, z.core.$strip>>>;
         contextOverThreshold: z.ZodOptional<z.ZodObject<{
             input: z.ZodNumber;
             output: z.ZodNumber;
             contextThreshold: z.ZodNumber;
-        }, "strip", z.ZodTypeAny, {
-            input: number;
-            output: number;
-            contextThreshold: number;
-        }, {
-            input: number;
-            output: number;
-            contextThreshold: number;
-        }>>;
-    }, "strip", z.ZodTypeAny, {
-        input: number;
-        output: number;
-        currency: "USD";
-        per: 1000000;
-        cacheRead?: number | undefined;
-        cacheWrite?: number | undefined;
-        inputAudio?: number | undefined;
-        tiers?: {
-            input: number;
-            output: number;
-            contextThreshold: number;
-        }[] | undefined;
-        contextOverThreshold?: {
-            input: number;
-            output: number;
-            contextThreshold: number;
-        } | undefined;
-    }, {
-        input: number;
-        output: number;
-        cacheRead?: number | undefined;
-        cacheWrite?: number | undefined;
-        inputAudio?: number | undefined;
-        currency?: "USD" | undefined;
-        per?: 1000000 | undefined;
-        tiers?: {
-            input: number;
-            output: number;
-            contextThreshold: number;
-        }[] | undefined;
-        contextOverThreshold?: {
-            input: number;
-            output: number;
-            contextThreshold: number;
-        } | undefined;
+        }, z.core.$strip>>;
+    }, z.core.$strip>>;
+    status: z.ZodDefault<z.ZodEnum<{
+        active: "active";
+        deprecated: "deprecated";
+        preview: "preview";
+        experimental: "experimental";
+        beta: "beta";
+        alpha: "alpha";
+        unlisted: "unlisted";
     }>>;
-    status: z.ZodDefault<z.ZodEnum<["active", "deprecated", "preview", "experimental", "beta", "alpha", "unlisted"]>>;
     deprecationDate: z.ZodNullable<z.ZodString>;
     replacedBy: z.ZodNullable<z.ZodString>;
-    aliases: z.ZodDefault<z.ZodArray<z.ZodString, "many">>;
+    aliases: z.ZodDefault<z.ZodArray<z.ZodString>>;
     isAggregator: z.ZodDefault<z.ZodBoolean>;
-    sources: z.ZodDefault<z.ZodArray<z.ZodString, "many">>;
-}, "strip", z.ZodTypeAny, {
-    status: "active" | "deprecated" | "preview" | "experimental" | "beta" | "alpha" | "unlisted";
-    id: string;
-    provider: string;
-    providerName: string;
-    displayName: string;
-    family: string | null;
-    releaseDate: string | null;
-    lastUpdated: string | null;
-    knowledgeCutoff: string | null;
-    contextWindow: number;
-    maxOutputTokens: number | null;
-    capabilities: {
-        tools: boolean;
-        vision: boolean;
-        reasoning: boolean;
-        streaming: boolean;
-        json_mode: boolean;
-        system_prompt: boolean;
-        temperature: boolean;
-        attachment: boolean;
-        structured_output: boolean;
-        open_weights: boolean;
-    };
-    modalities: {
-        input: ("text" | "image" | "audio" | "video" | "pdf")[];
-        output: ("text" | "image" | "audio" | "video" | "pdf")[];
-    };
-    pricing: {
-        input: number;
-        output: number;
-        currency: "USD";
-        per: 1000000;
-        cacheRead?: number | undefined;
-        cacheWrite?: number | undefined;
-        inputAudio?: number | undefined;
-        tiers?: {
-            input: number;
-            output: number;
-            contextThreshold: number;
-        }[] | undefined;
-        contextOverThreshold?: {
-            input: number;
-            output: number;
-            contextThreshold: number;
-        } | undefined;
-    } | null;
-    deprecationDate: string | null;
-    replacedBy: string | null;
-    aliases: string[];
-    isAggregator: boolean;
-    sources: string[];
-}, {
-    id: string;
-    provider: string;
-    providerName: string;
-    displayName: string;
-    family: string | null;
-    releaseDate: string | null;
-    lastUpdated: string | null;
-    knowledgeCutoff: string | null;
-    contextWindow: number;
-    maxOutputTokens: number | null;
-    capabilities: {
-        tools?: boolean | undefined;
-        vision?: boolean | undefined;
-        reasoning?: boolean | undefined;
-        streaming?: boolean | undefined;
-        json_mode?: boolean | undefined;
-        system_prompt?: boolean | undefined;
-        temperature?: boolean | undefined;
-        attachment?: boolean | undefined;
-        structured_output?: boolean | undefined;
-        open_weights?: boolean | undefined;
-    };
-    modalities: {
-        input: ("text" | "image" | "audio" | "video" | "pdf")[];
-        output: ("text" | "image" | "audio" | "video" | "pdf")[];
-    };
-    pricing: {
-        input: number;
-        output: number;
-        cacheRead?: number | undefined;
-        cacheWrite?: number | undefined;
-        inputAudio?: number | undefined;
-        currency?: "USD" | undefined;
-        per?: 1000000 | undefined;
-        tiers?: {
-            input: number;
-            output: number;
-            contextThreshold: number;
-        }[] | undefined;
-        contextOverThreshold?: {
-            input: number;
-            output: number;
-            contextThreshold: number;
-        } | undefined;
-    } | null;
-    deprecationDate: string | null;
-    replacedBy: string | null;
-    status?: "active" | "deprecated" | "preview" | "experimental" | "beta" | "alpha" | "unlisted" | undefined;
-    aliases?: string[] | undefined;
-    isAggregator?: boolean | undefined;
-    sources?: string[] | undefined;
-}>;
+    sources: z.ZodDefault<z.ZodArray<z.ZodString>>;
+}, z.core.$strip>;
 type ModelMeta = z.infer<typeof ModelMetaSchema>;
 declare const ProviderMetaSchema: z.ZodObject<{
     id: z.ZodString;
     name: z.ZodString;
-    env: z.ZodDefault<z.ZodArray<z.ZodString, "many">>;
+    env: z.ZodDefault<z.ZodArray<z.ZodString>>;
     npm: z.ZodNullable<z.ZodString>;
     api: z.ZodNullable<z.ZodString>;
     doc: z.ZodNullable<z.ZodString>;
     modelCount: z.ZodNumber;
     isAggregator: z.ZodBoolean;
-}, "strip", z.ZodTypeAny, {
-    id: string;
-    isAggregator: boolean;
-    name: string;
-    env: string[];
-    npm: string | null;
-    api: string | null;
-    doc: string | null;
-    modelCount: number;
-}, {
-    id: string;
-    isAggregator: boolean;
-    name: string;
-    npm: string | null;
-    api: string | null;
-    doc: string | null;
-    modelCount: number;
-    env?: string[] | undefined;
-}>;
+}, z.core.$strip>;
 type ProviderMeta = z.infer<typeof ProviderMetaSchema>;
 declare const CatalogSchema: z.ZodObject<{
     version: z.ZodString;
@@ -352,31 +135,13 @@ declare const CatalogSchema: z.ZodObject<{
     providers: z.ZodArray<z.ZodObject<{
         id: z.ZodString;
         name: z.ZodString;
-        env: z.ZodDefault<z.ZodArray<z.ZodString, "many">>;
+        env: z.ZodDefault<z.ZodArray<z.ZodString>>;
         npm: z.ZodNullable<z.ZodString>;
         api: z.ZodNullable<z.ZodString>;
         doc: z.ZodNullable<z.ZodString>;
         modelCount: z.ZodNumber;
         isAggregator: z.ZodBoolean;
-    }, "strip", z.ZodTypeAny, {
-        id: string;
-        isAggregator: boolean;
-        name: string;
-        env: string[];
-        npm: string | null;
-        api: string | null;
-        doc: string | null;
-        modelCount: number;
-    }, {
-        id: string;
-        isAggregator: boolean;
-        name: string;
-        npm: string | null;
-        api: string | null;
-        doc: string | null;
-        modelCount: number;
-        env?: string[] | undefined;
-    }>, "many">;
+    }, z.core.$strip>>;
     models: z.ZodArray<z.ZodObject<{
         id: z.ZodString;
         provider: z.ZodString;
@@ -399,39 +164,23 @@ declare const CatalogSchema: z.ZodObject<{
             attachment: z.ZodDefault<z.ZodBoolean>;
             structured_output: z.ZodDefault<z.ZodBoolean>;
             open_weights: z.ZodDefault<z.ZodBoolean>;
-        }, "strip", z.ZodTypeAny, {
-            tools: boolean;
-            vision: boolean;
-            reasoning: boolean;
-            streaming: boolean;
-            json_mode: boolean;
-            system_prompt: boolean;
-            temperature: boolean;
-            attachment: boolean;
-            structured_output: boolean;
-            open_weights: boolean;
-        }, {
-            tools?: boolean | undefined;
-            vision?: boolean | undefined;
-            reasoning?: boolean | undefined;
-            streaming?: boolean | undefined;
-            json_mode?: boolean | undefined;
-            system_prompt?: boolean | undefined;
-            temperature?: boolean | undefined;
-            attachment?: boolean | undefined;
-            structured_output?: boolean | undefined;
-            open_weights?: boolean | undefined;
-        }>;
+        }, z.core.$strip>;
         modalities: z.ZodObject<{
-            input: z.ZodArray<z.ZodEnum<["text", "image", "audio", "video", "pdf"]>, "many">;
-            output: z.ZodArray<z.ZodEnum<["text", "image", "audio", "video", "pdf"]>, "many">;
-        }, "strip", z.ZodTypeAny, {
-            input: ("text" | "image" | "audio" | "video" | "pdf")[];
-            output: ("text" | "image" | "audio" | "video" | "pdf")[];
-        }, {
-            input: ("text" | "image" | "audio" | "video" | "pdf")[];
-            output: ("text" | "image" | "audio" | "video" | "pdf")[];
-        }>;
+            input: z.ZodArray<z.ZodEnum<{
+                text: "text";
+                image: "image";
+                audio: "audio";
+                video: "video";
+                pdf: "pdf";
+            }>>;
+            output: z.ZodArray<z.ZodEnum<{
+                text: "text";
+                image: "image";
+                audio: "audio";
+                video: "video";
+                pdf: "pdf";
+            }>>;
+        }, z.core.$strip>;
         pricing: z.ZodNullable<z.ZodObject<{
             input: z.ZodNumber;
             output: z.ZodNumber;
@@ -444,315 +193,29 @@ declare const CatalogSchema: z.ZodObject<{
                 input: z.ZodNumber;
                 output: z.ZodNumber;
                 contextThreshold: z.ZodNumber;
-            }, "strip", z.ZodTypeAny, {
-                input: number;
-                output: number;
-                contextThreshold: number;
-            }, {
-                input: number;
-                output: number;
-                contextThreshold: number;
-            }>, "many">>;
+            }, z.core.$strip>>>;
             contextOverThreshold: z.ZodOptional<z.ZodObject<{
                 input: z.ZodNumber;
                 output: z.ZodNumber;
                 contextThreshold: z.ZodNumber;
-            }, "strip", z.ZodTypeAny, {
-                input: number;
-                output: number;
-                contextThreshold: number;
-            }, {
-                input: number;
-                output: number;
-                contextThreshold: number;
-            }>>;
-        }, "strip", z.ZodTypeAny, {
-            input: number;
-            output: number;
-            currency: "USD";
-            per: 1000000;
-            cacheRead?: number | undefined;
-            cacheWrite?: number | undefined;
-            inputAudio?: number | undefined;
-            tiers?: {
-                input: number;
-                output: number;
-                contextThreshold: number;
-            }[] | undefined;
-            contextOverThreshold?: {
-                input: number;
-                output: number;
-                contextThreshold: number;
-            } | undefined;
-        }, {
-            input: number;
-            output: number;
-            cacheRead?: number | undefined;
-            cacheWrite?: number | undefined;
-            inputAudio?: number | undefined;
-            currency?: "USD" | undefined;
-            per?: 1000000 | undefined;
-            tiers?: {
-                input: number;
-                output: number;
-                contextThreshold: number;
-            }[] | undefined;
-            contextOverThreshold?: {
-                input: number;
-                output: number;
-                contextThreshold: number;
-            } | undefined;
+            }, z.core.$strip>>;
+        }, z.core.$strip>>;
+        status: z.ZodDefault<z.ZodEnum<{
+            active: "active";
+            deprecated: "deprecated";
+            preview: "preview";
+            experimental: "experimental";
+            beta: "beta";
+            alpha: "alpha";
+            unlisted: "unlisted";
         }>>;
-        status: z.ZodDefault<z.ZodEnum<["active", "deprecated", "preview", "experimental", "beta", "alpha", "unlisted"]>>;
         deprecationDate: z.ZodNullable<z.ZodString>;
         replacedBy: z.ZodNullable<z.ZodString>;
-        aliases: z.ZodDefault<z.ZodArray<z.ZodString, "many">>;
+        aliases: z.ZodDefault<z.ZodArray<z.ZodString>>;
         isAggregator: z.ZodDefault<z.ZodBoolean>;
-        sources: z.ZodDefault<z.ZodArray<z.ZodString, "many">>;
-    }, "strip", z.ZodTypeAny, {
-        status: "active" | "deprecated" | "preview" | "experimental" | "beta" | "alpha" | "unlisted";
-        id: string;
-        provider: string;
-        providerName: string;
-        displayName: string;
-        family: string | null;
-        releaseDate: string | null;
-        lastUpdated: string | null;
-        knowledgeCutoff: string | null;
-        contextWindow: number;
-        maxOutputTokens: number | null;
-        capabilities: {
-            tools: boolean;
-            vision: boolean;
-            reasoning: boolean;
-            streaming: boolean;
-            json_mode: boolean;
-            system_prompt: boolean;
-            temperature: boolean;
-            attachment: boolean;
-            structured_output: boolean;
-            open_weights: boolean;
-        };
-        modalities: {
-            input: ("text" | "image" | "audio" | "video" | "pdf")[];
-            output: ("text" | "image" | "audio" | "video" | "pdf")[];
-        };
-        pricing: {
-            input: number;
-            output: number;
-            currency: "USD";
-            per: 1000000;
-            cacheRead?: number | undefined;
-            cacheWrite?: number | undefined;
-            inputAudio?: number | undefined;
-            tiers?: {
-                input: number;
-                output: number;
-                contextThreshold: number;
-            }[] | undefined;
-            contextOverThreshold?: {
-                input: number;
-                output: number;
-                contextThreshold: number;
-            } | undefined;
-        } | null;
-        deprecationDate: string | null;
-        replacedBy: string | null;
-        aliases: string[];
-        isAggregator: boolean;
-        sources: string[];
-    }, {
-        id: string;
-        provider: string;
-        providerName: string;
-        displayName: string;
-        family: string | null;
-        releaseDate: string | null;
-        lastUpdated: string | null;
-        knowledgeCutoff: string | null;
-        contextWindow: number;
-        maxOutputTokens: number | null;
-        capabilities: {
-            tools?: boolean | undefined;
-            vision?: boolean | undefined;
-            reasoning?: boolean | undefined;
-            streaming?: boolean | undefined;
-            json_mode?: boolean | undefined;
-            system_prompt?: boolean | undefined;
-            temperature?: boolean | undefined;
-            attachment?: boolean | undefined;
-            structured_output?: boolean | undefined;
-            open_weights?: boolean | undefined;
-        };
-        modalities: {
-            input: ("text" | "image" | "audio" | "video" | "pdf")[];
-            output: ("text" | "image" | "audio" | "video" | "pdf")[];
-        };
-        pricing: {
-            input: number;
-            output: number;
-            cacheRead?: number | undefined;
-            cacheWrite?: number | undefined;
-            inputAudio?: number | undefined;
-            currency?: "USD" | undefined;
-            per?: 1000000 | undefined;
-            tiers?: {
-                input: number;
-                output: number;
-                contextThreshold: number;
-            }[] | undefined;
-            contextOverThreshold?: {
-                input: number;
-                output: number;
-                contextThreshold: number;
-            } | undefined;
-        } | null;
-        deprecationDate: string | null;
-        replacedBy: string | null;
-        status?: "active" | "deprecated" | "preview" | "experimental" | "beta" | "alpha" | "unlisted" | undefined;
-        aliases?: string[] | undefined;
-        isAggregator?: boolean | undefined;
-        sources?: string[] | undefined;
-    }>, "many">;
-}, "strip", z.ZodTypeAny, {
-    modelCount: number;
-    version: string;
-    generatedAt: string;
-    source: string;
-    providerCount: number;
-    providers: {
-        id: string;
-        isAggregator: boolean;
-        name: string;
-        env: string[];
-        npm: string | null;
-        api: string | null;
-        doc: string | null;
-        modelCount: number;
-    }[];
-    models: {
-        status: "active" | "deprecated" | "preview" | "experimental" | "beta" | "alpha" | "unlisted";
-        id: string;
-        provider: string;
-        providerName: string;
-        displayName: string;
-        family: string | null;
-        releaseDate: string | null;
-        lastUpdated: string | null;
-        knowledgeCutoff: string | null;
-        contextWindow: number;
-        maxOutputTokens: number | null;
-        capabilities: {
-            tools: boolean;
-            vision: boolean;
-            reasoning: boolean;
-            streaming: boolean;
-            json_mode: boolean;
-            system_prompt: boolean;
-            temperature: boolean;
-            attachment: boolean;
-            structured_output: boolean;
-            open_weights: boolean;
-        };
-        modalities: {
-            input: ("text" | "image" | "audio" | "video" | "pdf")[];
-            output: ("text" | "image" | "audio" | "video" | "pdf")[];
-        };
-        pricing: {
-            input: number;
-            output: number;
-            currency: "USD";
-            per: 1000000;
-            cacheRead?: number | undefined;
-            cacheWrite?: number | undefined;
-            inputAudio?: number | undefined;
-            tiers?: {
-                input: number;
-                output: number;
-                contextThreshold: number;
-            }[] | undefined;
-            contextOverThreshold?: {
-                input: number;
-                output: number;
-                contextThreshold: number;
-            } | undefined;
-        } | null;
-        deprecationDate: string | null;
-        replacedBy: string | null;
-        aliases: string[];
-        isAggregator: boolean;
-        sources: string[];
-    }[];
-}, {
-    modelCount: number;
-    version: string;
-    generatedAt: string;
-    source: string;
-    providerCount: number;
-    providers: {
-        id: string;
-        isAggregator: boolean;
-        name: string;
-        npm: string | null;
-        api: string | null;
-        doc: string | null;
-        modelCount: number;
-        env?: string[] | undefined;
-    }[];
-    models: {
-        id: string;
-        provider: string;
-        providerName: string;
-        displayName: string;
-        family: string | null;
-        releaseDate: string | null;
-        lastUpdated: string | null;
-        knowledgeCutoff: string | null;
-        contextWindow: number;
-        maxOutputTokens: number | null;
-        capabilities: {
-            tools?: boolean | undefined;
-            vision?: boolean | undefined;
-            reasoning?: boolean | undefined;
-            streaming?: boolean | undefined;
-            json_mode?: boolean | undefined;
-            system_prompt?: boolean | undefined;
-            temperature?: boolean | undefined;
-            attachment?: boolean | undefined;
-            structured_output?: boolean | undefined;
-            open_weights?: boolean | undefined;
-        };
-        modalities: {
-            input: ("text" | "image" | "audio" | "video" | "pdf")[];
-            output: ("text" | "image" | "audio" | "video" | "pdf")[];
-        };
-        pricing: {
-            input: number;
-            output: number;
-            cacheRead?: number | undefined;
-            cacheWrite?: number | undefined;
-            inputAudio?: number | undefined;
-            currency?: "USD" | undefined;
-            per?: 1000000 | undefined;
-            tiers?: {
-                input: number;
-                output: number;
-                contextThreshold: number;
-            }[] | undefined;
-            contextOverThreshold?: {
-                input: number;
-                output: number;
-                contextThreshold: number;
-            } | undefined;
-        } | null;
-        deprecationDate: string | null;
-        replacedBy: string | null;
-        status?: "active" | "deprecated" | "preview" | "experimental" | "beta" | "alpha" | "unlisted" | undefined;
-        aliases?: string[] | undefined;
-        isAggregator?: boolean | undefined;
-        sources?: string[] | undefined;
-    }[];
-}>;
+        sources: z.ZodDefault<z.ZodArray<z.ZodString>>;
+    }, z.core.$strip>>;
+}, z.core.$strip>;
 type Catalog = z.infer<typeof CatalogSchema>;
 
 interface NormalizeResult {
@@ -766,54 +229,22 @@ declare const OverridesFileSchema: z.ZodObject<{
     deprecations: z.ZodDefault<z.ZodArray<z.ZodObject<{
         id: z.ZodString;
         provider: z.ZodString;
-        status: z.ZodOptional<z.ZodEnum<["active", "deprecated", "preview", "experimental", "beta", "alpha", "unlisted"]>>;
+        status: z.ZodOptional<z.ZodEnum<{
+            active: "active";
+            deprecated: "deprecated";
+            preview: "preview";
+            experimental: "experimental";
+            beta: "beta";
+            alpha: "alpha";
+            unlisted: "unlisted";
+        }>>;
         deprecationDate: z.ZodOptional<z.ZodNullable<z.ZodString>>;
         replacedBy: z.ZodOptional<z.ZodNullable<z.ZodString>>;
-        aliases: z.ZodOptional<z.ZodArray<z.ZodString, "many">>;
+        aliases: z.ZodOptional<z.ZodArray<z.ZodString>>;
         displayName: z.ZodOptional<z.ZodString>;
-    }, "strip", z.ZodTypeAny, {
-        id: string;
-        provider: string;
-        status?: "active" | "deprecated" | "preview" | "experimental" | "beta" | "alpha" | "unlisted" | undefined;
-        displayName?: string | undefined;
-        deprecationDate?: string | null | undefined;
-        replacedBy?: string | null | undefined;
-        aliases?: string[] | undefined;
-    }, {
-        id: string;
-        provider: string;
-        status?: "active" | "deprecated" | "preview" | "experimental" | "beta" | "alpha" | "unlisted" | undefined;
-        displayName?: string | undefined;
-        deprecationDate?: string | null | undefined;
-        replacedBy?: string | null | undefined;
-        aliases?: string[] | undefined;
-    }>, "many">>;
-    extraAliases: z.ZodDefault<z.ZodRecord<z.ZodString, z.ZodRecord<z.ZodString, z.ZodArray<z.ZodString, "many">>>>;
-}, "strip", z.ZodTypeAny, {
-    deprecations: {
-        id: string;
-        provider: string;
-        status?: "active" | "deprecated" | "preview" | "experimental" | "beta" | "alpha" | "unlisted" | undefined;
-        displayName?: string | undefined;
-        deprecationDate?: string | null | undefined;
-        replacedBy?: string | null | undefined;
-        aliases?: string[] | undefined;
-    }[];
-    extraAliases: Record<string, Record<string, string[]>>;
-    comments?: string | undefined;
-}, {
-    comments?: string | undefined;
-    deprecations?: {
-        id: string;
-        provider: string;
-        status?: "active" | "deprecated" | "preview" | "experimental" | "beta" | "alpha" | "unlisted" | undefined;
-        displayName?: string | undefined;
-        deprecationDate?: string | null | undefined;
-        replacedBy?: string | null | undefined;
-        aliases?: string[] | undefined;
-    }[] | undefined;
-    extraAliases?: Record<string, Record<string, string[]>> | undefined;
-}>;
+    }, z.core.$strip>>>;
+    extraAliases: z.ZodDefault<z.ZodRecord<z.ZodString, z.ZodRecord<z.ZodString, z.ZodArray<z.ZodString>>>>;
+}, z.core.$strip>;
 type OverridesFile = z.infer<typeof OverridesFileSchema>;
 declare function loadOverrides(path?: string): Promise<OverridesFile>;
 declare function applyOverrides(models: ModelMeta[], ov: OverridesFile): ModelMeta[];
