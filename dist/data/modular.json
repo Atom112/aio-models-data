@@ -1,52 +1,5 @@
 [
   {
-    "id": "zai-org/glm-5.3",
-    "provider": "modular",
-    "providerName": "Modular",
-    "displayName": "GLM-5.3",
-    "family": "glm",
-    "releaseDate": "2026-08-14",
-    "lastUpdated": "2026-08-14",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048560,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.4,
-      "output": 4.4,
-      "cacheRead": 0.26,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
     "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B",
     "provider": "modular",
     "providerName": "Modular",
@@ -143,16 +96,16 @@
     ]
   },
   {
-    "id": "meta-models/Muse-Glimmer-30B",
+    "id": "minimax/minimax-m3",
     "provider": "modular",
     "providerName": "Modular",
-    "displayName": "Muse Glimmer 30B",
-    "family": "muse-glimmer",
-    "releaseDate": "2026-08-10",
-    "lastUpdated": "2026-08-10",
-    "knowledgeCutoff": "2026-01-04",
-    "contextWindow": 131072,
-    "maxOutputTokens": 131072,
+    "displayName": "MiniMax-M3",
+    "family": "minimax-m",
+    "releaseDate": "2026-06-01",
+    "lastUpdated": "2026-06-01",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 524288,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -168,7 +121,8 @@
     "modalities": {
       "input": [
         "text",
-        "image"
+        "image",
+        "video"
       ],
       "output": [
         "text"
@@ -177,7 +131,56 @@
     "pricing": {
       "input": 0.3,
       "output": 1.2,
-      "cacheRead": 0.04,
+      "cacheRead": 0.06,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "MiniMaxAI/MiniMax-M3.1-Flash",
+    "provider": "modular",
+    "providerName": "Modular",
+    "displayName": "MiniMax-M3.1-Flash",
+    "family": "minimax-m-flash",
+    "releaseDate": "2026-10-19",
+    "lastUpdated": "2026-10-19",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048553,
+    "maxOutputTokens": 524288,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.15,
+      "output": 0.6,
+      "cacheRead": 0.015,
       "currency": "USD",
       "per": 1000000
     },
@@ -239,16 +242,16 @@
     ]
   },
   {
-    "id": "minimax/minimax-m3",
+    "id": "meta-models/Muse-Glimmer-30B",
     "provider": "modular",
     "providerName": "Modular",
-    "displayName": "MiniMax-M3",
-    "family": "minimax-m",
-    "releaseDate": "2026-06-01",
-    "lastUpdated": "2026-06-01",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 524288,
+    "displayName": "Muse Glimmer 30B",
+    "family": "muse-glimmer",
+    "releaseDate": "2026-08-10",
+    "lastUpdated": "2026-08-10",
+    "knowledgeCutoff": "2026-01-04",
+    "contextWindow": 131072,
+    "maxOutputTokens": 131072,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -264,8 +267,7 @@
     "modalities": {
       "input": [
         "text",
-        "image",
-        "video"
+        "image"
       ],
       "output": [
         "text"
@@ -274,7 +276,7 @@
     "pricing": {
       "input": 0.3,
       "output": 1.2,
-      "cacheRead": 0.06,
+      "cacheRead": 0.04,
       "currency": "USD",
       "per": 1000000
     },
@@ -336,42 +338,40 @@
     ]
   },
   {
-    "id": "MiniMaxAI/MiniMax-M3.1-Flash",
+    "id": "zai-org/glm-5.3",
     "provider": "modular",
     "providerName": "Modular",
-    "displayName": "MiniMax-M3.1-Flash",
-    "family": "minimax-m-flash",
-    "releaseDate": "2026-10-19",
-    "lastUpdated": "2026-10-19",
+    "displayName": "GLM-5.3",
+    "family": "glm",
+    "releaseDate": "2026-08-14",
+    "lastUpdated": "2026-08-14",
     "knowledgeCutoff": null,
-    "contextWindow": 1048553,
-    "maxOutputTokens": 524288,
+    "contextWindow": 1048560,
+    "maxOutputTokens": 131072,
     "capabilities": {
       "tools": true,
-      "vision": true,
+      "vision": false,
       "reasoning": true,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
       "temperature": true,
-      "attachment": true,
+      "attachment": false,
       "structured_output": false,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text",
-        "image",
-        "video"
+        "text"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.15,
-      "output": 0.6,
-      "cacheRead": 0.015,
+      "input": 1.4,
+      "output": 4.4,
+      "cacheRead": 0.26,
       "currency": "USD",
       "per": 1000000
     },

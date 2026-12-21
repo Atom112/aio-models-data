@@ -1,144 +1,5 @@
 [
   {
-    "id": "@cf/daily-co/phonellm-mini-alpha-2",
-    "provider": "cloudflare-workers-ai",
-    "providerName": "Cloudflare Workers AI",
-    "displayName": "PhoneLLM Mini Alpha 2",
-    "family": "phonellm-mini",
-    "releaseDate": "2026-10-15",
-    "lastUpdated": "2026-10-15",
-    "knowledgeCutoff": null,
-    "contextWindow": 262140,
-    "maxOutputTokens": 262140,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.06,
-      "output": 0.24,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "@cf/zai-org/glm-5.3",
-    "provider": "cloudflare-workers-ai",
-    "providerName": "Cloudflare Workers AI",
-    "displayName": "Glm 5.3",
-    "family": "glm",
-    "releaseDate": "2026-08-14",
-    "lastUpdated": "2026-08-14",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 1048576,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.4,
-      "output": 4.4,
-      "cacheRead": 0.26,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "@cf/zai-org/glm-4.7-flash",
-    "provider": "cloudflare-workers-ai",
-    "providerName": "Cloudflare Workers AI",
-    "displayName": "GLM-4.7-Flash",
-    "family": "glm-flash",
-    "releaseDate": "2026-01-19",
-    "lastUpdated": "2026-01-19",
-    "knowledgeCutoff": "2025-04",
-    "contextWindow": 131072,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.0605,
-      "output": 0.4,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
     "id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
     "provider": "cloudflare-workers-ai",
     "providerName": "Cloudflare Workers AI",
@@ -186,16 +47,110 @@
     ]
   },
   {
-    "id": "@cf/thinkingmachines/inkling-2-small",
+    "id": "@cf/qwen/qwen3.8-27b",
     "provider": "cloudflare-workers-ai",
     "providerName": "Cloudflare Workers AI",
-    "displayName": "Inkling 2 Small",
-    "family": "inkling-small",
-    "releaseDate": "2026-11-05",
-    "lastUpdated": "2026-11-12",
-    "knowledgeCutoff": "2026-09",
+    "displayName": "Qwen3.8 27B",
+    "family": "qwen",
+    "releaseDate": "2026-08-14",
+    "lastUpdated": "2026-08-14",
+    "knowledgeCutoff": null,
+    "contextWindow": 262144,
+    "maxOutputTokens": 262144,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.45,
+      "output": 3.2,
+      "cacheRead": 0.05,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "@cf/qwen/qwen2.5-coder-32b-instruct",
+    "provider": "cloudflare-workers-ai",
+    "providerName": "Cloudflare Workers AI",
+    "displayName": "Qwen2.5 Coder 32B Instruct",
+    "family": "qwen-coder",
+    "releaseDate": "2024-11-12",
+    "lastUpdated": "2024-11-12",
+    "knowledgeCutoff": null,
+    "contextWindow": 32768,
+    "maxOutputTokens": 32768,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.66,
+      "output": 1,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "provider": "cloudflare-workers-ai",
+    "providerName": "Cloudflare Workers AI",
+    "displayName": "DeepSeek V4.1 Flash 1017",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-10-17",
+    "lastUpdated": "2026-10-17",
+    "knowledgeCutoff": "2025-05",
     "contextWindow": 1048576,
-    "maxOutputTokens": 1048576,
+    "maxOutputTokens": 384000,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -219,8 +174,8 @@
     },
     "pricing": {
       "input": 0.3,
-      "output": 1,
-      "cacheRead": 0.1,
+      "output": 1.2,
+      "cacheRead": 0.006,
       "currency": "USD",
       "per": 1000000
     },
@@ -234,39 +189,41 @@
     ]
   },
   {
-    "id": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+    "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
     "provider": "cloudflare-workers-ai",
     "providerName": "Cloudflare Workers AI",
-    "displayName": "Gemma Sea Lion V4 27B It",
-    "family": "sea-lion",
-    "releaseDate": "2025-09-23",
-    "lastUpdated": "2025-09-23",
-    "knowledgeCutoff": null,
-    "contextWindow": 128000,
-    "maxOutputTokens": 128000,
+    "displayName": "DeepSeek V4.1 Flash 1214",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "knowledgeCutoff": "2025-05",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 384000,
     "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": false,
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
       "streaming": true,
-      "json_mode": false,
+      "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
-      "structured_output": false,
+      "attachment": true,
+      "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.351,
-      "output": 0.555,
+      "input": 0.3,
+      "output": 1.2,
+      "cacheRead": 0.006,
       "currency": "USD",
       "per": 1000000
     },
@@ -418,16 +375,62 @@
     ]
   },
   {
-    "id": "@cf/qwen/qwen3.8-27b",
+    "id": "@cf/daily-co/phonellm-mini-alpha-2",
     "provider": "cloudflare-workers-ai",
     "providerName": "Cloudflare Workers AI",
-    "displayName": "Qwen3.8 27B",
-    "family": "qwen",
-    "releaseDate": "2026-08-14",
-    "lastUpdated": "2026-08-14",
+    "displayName": "PhoneLLM Mini Alpha 2",
+    "family": "phonellm-mini",
+    "releaseDate": "2026-10-15",
+    "lastUpdated": "2026-10-15",
     "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 262144,
+    "contextWindow": 262140,
+    "maxOutputTokens": 262140,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.06,
+      "output": 0.24,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "@cf/thinkingmachines/inkling-2-small",
+    "provider": "cloudflare-workers-ai",
+    "providerName": "Cloudflare Workers AI",
+    "displayName": "Inkling 2 Small",
+    "family": "inkling-small",
+    "releaseDate": "2026-11-05",
+    "lastUpdated": "2026-11-12",
+    "knowledgeCutoff": "2026-09",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 1048576,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -450,9 +453,9 @@
       ]
     },
     "pricing": {
-      "input": 0.45,
-      "output": 3.2,
-      "cacheRead": 0.05,
+      "input": 0.3,
+      "output": 1,
+      "cacheRead": 0.1,
       "currency": "USD",
       "per": 1000000
     },
@@ -466,39 +469,40 @@
     ]
   },
   {
-    "id": "@cf/qwen/qwen2.5-coder-32b-instruct",
+    "id": "@cf/meta/llama-4-scout-17b-16e-instruct",
     "provider": "cloudflare-workers-ai",
     "providerName": "Cloudflare Workers AI",
-    "displayName": "Qwen2.5 Coder 32B Instruct",
-    "family": "qwen-coder",
-    "releaseDate": "2024-11-12",
-    "lastUpdated": "2024-11-12",
-    "knowledgeCutoff": null,
-    "contextWindow": 32768,
-    "maxOutputTokens": 32768,
+    "displayName": "Llama 4 Scout 17B 16E Instruct",
+    "family": "llama",
+    "releaseDate": "2025-04-05",
+    "lastUpdated": "2025-04-05",
+    "knowledgeCutoff": "2024-08",
+    "contextWindow": 131000,
+    "maxOutputTokens": 16384,
     "capabilities": {
-      "tools": false,
-      "vision": false,
+      "tools": true,
+      "vision": true,
       "reasoning": false,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
+      "attachment": true,
       "structured_output": false,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.66,
-      "output": 1,
+      "input": 0.27,
+      "output": 0.85,
       "currency": "USD",
       "per": 1000000
     },
@@ -651,136 +655,39 @@
     ]
   },
   {
-    "id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "id": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
     "provider": "cloudflare-workers-ai",
     "providerName": "Cloudflare Workers AI",
-    "displayName": "Llama 4 Scout 17B 16E Instruct",
-    "family": "llama",
-    "releaseDate": "2025-04-05",
-    "lastUpdated": "2025-04-05",
-    "knowledgeCutoff": "2024-08",
-    "contextWindow": 131000,
-    "maxOutputTokens": 16384,
+    "displayName": "Gemma Sea Lion V4 27B It",
+    "family": "sea-lion",
+    "releaseDate": "2025-09-23",
+    "lastUpdated": "2025-09-23",
+    "knowledgeCutoff": null,
+    "contextWindow": 128000,
+    "maxOutputTokens": 128000,
     "capabilities": {
-      "tools": true,
-      "vision": true,
+      "tools": false,
+      "vision": false,
       "reasoning": false,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
       "temperature": true,
-      "attachment": true,
+      "attachment": false,
       "structured_output": false,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text",
-        "image"
+        "text"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.27,
-      "output": 0.85,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
-    "provider": "cloudflare-workers-ai",
-    "providerName": "Cloudflare Workers AI",
-    "displayName": "DeepSeek V4.1 Flash 1017",
-    "family": "deepseek-flash",
-    "releaseDate": "2026-10-17",
-    "lastUpdated": "2026-10-17",
-    "knowledgeCutoff": "2025-05",
-    "contextWindow": 1048576,
-    "maxOutputTokens": 384000,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.3,
-      "output": 1.2,
-      "cacheRead": 0.006,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
-    "provider": "cloudflare-workers-ai",
-    "providerName": "Cloudflare Workers AI",
-    "displayName": "DeepSeek V4.1 Flash 1214",
-    "family": "deepseek-flash",
-    "releaseDate": "2026-12-14",
-    "lastUpdated": "2026-12-14",
-    "knowledgeCutoff": "2025-05",
-    "contextWindow": 1048576,
-    "maxOutputTokens": 384000,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.3,
-      "output": 1.2,
-      "cacheRead": 0.006,
+      "input": 0.351,
+      "output": 0.555,
       "currency": "USD",
       "per": 1000000
     },
@@ -829,6 +736,99 @@
       "input": 0.1,
       "output": 0.3,
       "cacheRead": 0.05,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "@cf/zai-org/glm-4.7-flash",
+    "provider": "cloudflare-workers-ai",
+    "providerName": "Cloudflare Workers AI",
+    "displayName": "GLM-4.7-Flash",
+    "family": "glm-flash",
+    "releaseDate": "2026-01-19",
+    "lastUpdated": "2026-01-19",
+    "knowledgeCutoff": "2025-04",
+    "contextWindow": 131072,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.0605,
+      "output": 0.4,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "@cf/zai-org/glm-5.3",
+    "provider": "cloudflare-workers-ai",
+    "providerName": "Cloudflare Workers AI",
+    "displayName": "Glm 5.3",
+    "family": "glm",
+    "releaseDate": "2026-08-14",
+    "lastUpdated": "2026-08-14",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 1048576,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1.4,
+      "output": 4.4,
+      "cacheRead": 0.26,
       "currency": "USD",
       "per": 1000000
     },

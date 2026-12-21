@@ -1,5 +1,51 @@
 [
   {
+    "id": "sonar-deep-research",
+    "provider": "perplexity",
+    "providerName": "Perplexity",
+    "displayName": "Perplexity Sonar Deep Research",
+    "family": "sonar-deep-research",
+    "releaseDate": "2025-02-01",
+    "lastUpdated": "2025-09-01",
+    "knowledgeCutoff": "2025-01",
+    "contextWindow": 128000,
+    "maxOutputTokens": 32768,
+    "capabilities": {
+      "tools": false,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": false,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 2,
+      "output": 8,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "deprecated",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": false,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
     "id": "sonar-reasoning-pro",
     "provider": "perplexity",
     "providerName": "Perplexity",
@@ -34,53 +80,6 @@
     "pricing": {
       "input": 2,
       "output": 8,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "deprecated",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": false,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "sonar-pro",
-    "provider": "perplexity",
-    "providerName": "Perplexity",
-    "displayName": "Sonar Pro",
-    "family": "sonar-pro",
-    "releaseDate": "2025-01-21",
-    "lastUpdated": "2025-09-01",
-    "knowledgeCutoff": "2025-09-01",
-    "contextWindow": 200000,
-    "maxOutputTokens": 8192,
-    "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 3,
-      "output": 15,
       "currency": "USD",
       "per": 1000000
     },
@@ -140,39 +139,40 @@
     ]
   },
   {
-    "id": "sonar-deep-research",
+    "id": "sonar-pro",
     "provider": "perplexity",
     "providerName": "Perplexity",
-    "displayName": "Perplexity Sonar Deep Research",
-    "family": "sonar-deep-research",
-    "releaseDate": "2025-02-01",
+    "displayName": "Sonar Pro",
+    "family": "sonar-pro",
+    "releaseDate": "2025-01-21",
     "lastUpdated": "2025-09-01",
-    "knowledgeCutoff": "2025-01",
-    "contextWindow": 128000,
-    "maxOutputTokens": 32768,
+    "knowledgeCutoff": "2025-09-01",
+    "contextWindow": 200000,
+    "maxOutputTokens": 8192,
     "capabilities": {
       "tools": false,
-      "vision": false,
-      "reasoning": true,
+      "vision": true,
+      "reasoning": false,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
-      "temperature": false,
-      "attachment": false,
+      "temperature": true,
+      "attachment": true,
       "structured_output": false,
       "open_weights": false
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 2,
-      "output": 8,
+      "input": 3,
+      "output": 15,
       "currency": "USD",
       "per": 1000000
     },

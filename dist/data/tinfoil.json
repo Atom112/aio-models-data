@@ -1,51 +1,5 @@
 [
   {
-    "id": "gpt-oss-120b",
-    "provider": "tinfoil",
-    "providerName": "Tinfoil",
-    "displayName": "gpt-oss-120b",
-    "family": "gpt-oss",
-    "releaseDate": "2025-08-05",
-    "lastUpdated": "2025-08-05",
-    "knowledgeCutoff": "2024-06",
-    "contextWindow": 131072,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.15,
-      "output": 0.6,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
     "id": "glm-5-3",
     "provider": "tinfoil",
     "providerName": "Tinfoil",
@@ -93,41 +47,39 @@
     ]
   },
   {
-    "id": "deepseek-v4-1-flash-1214",
+    "id": "nomic-embed-text",
     "provider": "tinfoil",
     "providerName": "Tinfoil",
-    "displayName": "DeepSeek V4.1 Flash 1214",
-    "family": "deepseek-flash",
-    "releaseDate": "2026-12-14",
-    "lastUpdated": "2026-12-14",
-    "knowledgeCutoff": "2025-05",
-    "contextWindow": 1048576,
-    "maxOutputTokens": 384000,
+    "displayName": "Nomic Embed Text v1.5",
+    "family": null,
+    "releaseDate": "2024-02",
+    "lastUpdated": "2024-02",
+    "knowledgeCutoff": null,
+    "contextWindow": 8192,
+    "maxOutputTokens": 768,
     "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
+      "tools": false,
+      "vision": false,
+      "reasoning": false,
       "streaming": true,
-      "json_mode": true,
+      "json_mode": false,
       "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
+      "temperature": false,
+      "attachment": false,
+      "structured_output": false,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text",
-        "image"
+        "text"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.6,
-      "output": 1.45,
-      "cacheRead": 0.01,
+      "input": 0.016,
+      "output": 0,
       "currency": "USD",
       "per": 1000000
     },
@@ -188,26 +140,26 @@
     ]
   },
   {
-    "id": "llama3-3-70b",
+    "id": "gpt-oss-120b",
     "provider": "tinfoil",
     "providerName": "Tinfoil",
-    "displayName": "Llama-3.3-70B-Instruct",
-    "family": "llama",
-    "releaseDate": "2024-12-06",
-    "lastUpdated": "2024-12-06",
-    "knowledgeCutoff": "2023-12",
+    "displayName": "gpt-oss-120b",
+    "family": "gpt-oss",
+    "releaseDate": "2025-08-05",
+    "lastUpdated": "2025-08-05",
+    "knowledgeCutoff": "2024-06",
     "contextWindow": 131072,
-    "maxOutputTokens": 128000,
+    "maxOutputTokens": 131072,
     "capabilities": {
       "tools": true,
       "vision": false,
-      "reasoning": false,
+      "reasoning": true,
       "streaming": true,
-      "json_mode": false,
+      "json_mode": true,
       "system_prompt": true,
       "temperature": true,
       "attachment": false,
-      "structured_output": false,
+      "structured_output": true,
       "open_weights": true
     },
     "modalities": {
@@ -219,54 +171,8 @@
       ]
     },
     "pricing": {
-      "input": 1.75,
-      "output": 2.75,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "nomic-embed-text",
-    "provider": "tinfoil",
-    "providerName": "Tinfoil",
-    "displayName": "Nomic Embed Text v1.5",
-    "family": null,
-    "releaseDate": "2024-02",
-    "lastUpdated": "2024-02",
-    "knowledgeCutoff": null,
-    "contextWindow": 8192,
-    "maxOutputTokens": 768,
-    "capabilities": {
-      "tools": false,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.016,
-      "output": 0,
+      "input": 0.15,
+      "output": 0.6,
       "currency": "USD",
       "per": 1000000
     },
@@ -315,6 +221,54 @@
       "input": 4,
       "output": 20,
       "cacheRead": 0.4,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "inkling-2-small",
+    "provider": "tinfoil",
+    "providerName": "Tinfoil",
+    "displayName": "Inkling 2 Small",
+    "family": "inkling-small",
+    "releaseDate": "2026-11-05",
+    "lastUpdated": "2026-11-12",
+    "knowledgeCutoff": "2026-09",
+    "contextWindow": 524288,
+    "maxOutputTokens": 262144,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.3,
+      "output": 1,
+      "cacheRead": 0.03,
       "currency": "USD",
       "per": 1000000
     },
@@ -422,16 +376,62 @@
     ]
   },
   {
-    "id": "inkling-2-small",
+    "id": "llama3-3-70b",
     "provider": "tinfoil",
     "providerName": "Tinfoil",
-    "displayName": "Inkling 2 Small",
-    "family": "inkling-small",
-    "releaseDate": "2026-11-05",
-    "lastUpdated": "2026-11-12",
-    "knowledgeCutoff": "2026-09",
-    "contextWindow": 524288,
-    "maxOutputTokens": 262144,
+    "displayName": "Llama-3.3-70B-Instruct",
+    "family": "llama",
+    "releaseDate": "2024-12-06",
+    "lastUpdated": "2024-12-06",
+    "knowledgeCutoff": "2023-12",
+    "contextWindow": 131072,
+    "maxOutputTokens": 128000,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1.75,
+      "output": 2.75,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "deepseek-v4-1-flash-1214",
+    "provider": "tinfoil",
+    "providerName": "Tinfoil",
+    "displayName": "DeepSeek V4.1 Flash 1214",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "knowledgeCutoff": "2025-05",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 384000,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -454,9 +454,9 @@
       ]
     },
     "pricing": {
-      "input": 0.3,
-      "output": 1,
-      "cacheRead": 0.03,
+      "input": 0.6,
+      "output": 1.45,
+      "cacheRead": 0.01,
       "currency": "USD",
       "per": 1000000
     },

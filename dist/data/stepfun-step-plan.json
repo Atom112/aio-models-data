@@ -41,31 +41,32 @@
     ]
   },
   {
-    "id": "step-router-v1",
+    "id": "stepaudio-2.5-chat",
     "provider": "stepfun-step-plan",
     "providerName": "StepFun Step Plan (China)",
-    "displayName": "Step Router v1",
-    "family": null,
-    "releaseDate": "2026-05-29",
-    "lastUpdated": "2026-05-29",
-    "knowledgeCutoff": "2025-01",
-    "contextWindow": 256000,
-    "maxOutputTokens": 65536,
+    "displayName": "StepAudio 2.5 Chat",
+    "family": "step-audio",
+    "releaseDate": "2026-05-09",
+    "lastUpdated": "2026-05-09",
+    "knowledgeCutoff": null,
+    "contextWindow": 0,
+    "maxOutputTokens": 0,
     "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
+      "tools": false,
+      "vision": true,
+      "reasoning": false,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
+      "attachment": true,
       "structured_output": false,
       "open_weights": false
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "audio"
       ],
       "output": [
         "text"
@@ -166,32 +167,31 @@
     ]
   },
   {
-    "id": "stepaudio-2.5-chat",
+    "id": "step-router-v1",
     "provider": "stepfun-step-plan",
     "providerName": "StepFun Step Plan (China)",
-    "displayName": "StepAudio 2.5 Chat",
-    "family": "step-audio",
-    "releaseDate": "2026-05-09",
-    "lastUpdated": "2026-05-09",
-    "knowledgeCutoff": null,
-    "contextWindow": 0,
-    "maxOutputTokens": 0,
+    "displayName": "Step Router v1",
+    "family": null,
+    "releaseDate": "2026-05-29",
+    "lastUpdated": "2026-05-29",
+    "knowledgeCutoff": "2025-01",
+    "contextWindow": 256000,
+    "maxOutputTokens": 65536,
     "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
       "temperature": true,
-      "attachment": true,
+      "attachment": false,
       "structured_output": false,
       "open_weights": false
     },
     "modalities": {
       "input": [
-        "text",
-        "audio"
+        "text"
       ],
       "output": [
         "text"

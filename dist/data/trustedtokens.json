@@ -1,15 +1,57 @@
 [
   {
-    "id": "zai-org/GLM-5.3-Flash",
+    "id": "auto",
     "provider": "trustedtokens",
     "providerName": "TrustedTokens",
-    "displayName": "GLM-5.3-Flash",
-    "family": "glm-flash",
-    "releaseDate": "2026-08-26",
-    "lastUpdated": "2026-08-26",
+    "displayName": "auto",
+    "family": "auto",
+    "releaseDate": "2026-12-17",
+    "lastUpdated": "2026-12-17",
     "knowledgeCutoff": null,
     "contextWindow": 1000000,
-    "maxOutputTokens": 131072,
+    "maxOutputTokens": 1000000,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": null,
+    "status": "beta",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
+    "provider": "trustedtokens",
+    "providerName": "TrustedTokens",
+    "displayName": "Nemotron 3.5 Super VL 120B A12B",
+    "family": "nemotron-super",
+    "releaseDate": "2026-10-15",
+    "lastUpdated": "2026-10-15",
+    "knowledgeCutoff": null,
+    "contextWindow": 262144,
+    "maxOutputTokens": 8192,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -42,31 +84,74 @@
     ]
   },
   {
-    "id": "zai-org/GLM-5.2",
+    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
     "provider": "trustedtokens",
     "providerName": "TrustedTokens",
-    "displayName": "GLM-5.2",
-    "family": "glm",
-    "releaseDate": "2026-06-16",
-    "lastUpdated": "2026-06-16",
-    "knowledgeCutoff": null,
+    "displayName": "DeepSeek V4.1 Flash 1017",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-10-17",
+    "lastUpdated": "2026-10-17",
+    "knowledgeCutoff": "2025-05",
     "contextWindow": 1000000,
-    "maxOutputTokens": 131072,
+    "maxOutputTokens": 384000,
     "capabilities": {
       "tools": true,
-      "vision": false,
+      "vision": true,
       "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
+      "attachment": true,
       "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
+        "text",
+        "image"
+      ],
+      "output": [
         "text"
+      ]
+    },
+    "pricing": null,
+    "status": "deprecated",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "provider": "trustedtokens",
+    "providerName": "TrustedTokens",
+    "displayName": "DeepSeek V4.1 Flash 1214",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "knowledgeCutoff": "2025-05",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 384000,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
       ],
       "output": [
         "text"
@@ -83,16 +168,16 @@
     ]
   },
   {
-    "id": "zai-org/GLM-5.3",
+    "id": "tngtech/DeepSeek-TNG-R1T2-Chimera",
     "provider": "trustedtokens",
     "providerName": "TrustedTokens",
-    "displayName": "GLM-5.3",
-    "family": "glm",
-    "releaseDate": "2026-08-14",
-    "lastUpdated": "2026-08-14",
+    "displayName": "DeepSeek R1T2 Chimera",
+    "family": "chimera",
+    "releaseDate": "2025-07-02",
+    "lastUpdated": "2025-07-02",
     "knowledgeCutoff": null,
-    "contextWindow": 230000,
-    "maxOutputTokens": 131072,
+    "contextWindow": 65536,
+    "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -166,16 +251,16 @@
     ]
   },
   {
-    "id": "Qwen/Qwen3.8-27B",
+    "id": "Qwen/Qwen4-35B-A3B-FP8",
     "provider": "trustedtokens",
     "providerName": "TrustedTokens",
-    "displayName": "Qwen3.8 27B",
+    "displayName": "Qwen4 35B-A3B",
     "family": "qwen",
-    "releaseDate": "2026-08-14",
-    "lastUpdated": "2026-08-14",
+    "releaseDate": "2026-12-04",
+    "lastUpdated": "2026-12-04",
     "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 131072,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 262144,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -198,7 +283,7 @@
       ]
     },
     "pricing": null,
-    "status": "active",
+    "status": "beta",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],
@@ -208,16 +293,16 @@
     ]
   },
   {
-    "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
+    "id": "Qwen/Qwen3.8-27B",
     "provider": "trustedtokens",
     "providerName": "TrustedTokens",
-    "displayName": "Nemotron 3.5 Super VL 120B A12B",
-    "family": "nemotron-super",
-    "releaseDate": "2026-10-15",
-    "lastUpdated": "2026-10-15",
+    "displayName": "Qwen3.8 27B",
+    "family": "qwen",
+    "releaseDate": "2026-08-14",
+    "lastUpdated": "2026-08-14",
     "knowledgeCutoff": null,
     "contextWindow": 262144,
-    "maxOutputTokens": 8192,
+    "maxOutputTokens": 131072,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -291,16 +376,16 @@
     ]
   },
   {
-    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "id": "thinkingmachines/Inkling-2-Mini",
     "provider": "trustedtokens",
     "providerName": "TrustedTokens",
-    "displayName": "DeepSeek V4.1 Flash 1017",
-    "family": "deepseek-flash",
-    "releaseDate": "2026-10-17",
-    "lastUpdated": "2026-10-17",
-    "knowledgeCutoff": "2025-05",
-    "contextWindow": 1000000,
-    "maxOutputTokens": 384000,
+    "displayName": "Inkling 2 Mini",
+    "family": "inkling-mini",
+    "releaseDate": "2026-11-20",
+    "lastUpdated": "2026-11-20",
+    "knowledgeCutoff": "2026-09",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -323,7 +408,7 @@
       ]
     },
     "pricing": null,
-    "status": "active",
+    "status": "beta",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],
@@ -333,26 +418,26 @@
     ]
   },
   {
-    "id": "google/diffusiongemma-26B-A4B-it",
+    "id": "tencent/Hy4-flash-FP8",
     "provider": "trustedtokens",
     "providerName": "TrustedTokens",
-    "displayName": "DiffusionGemma 26B A4B IT",
-    "family": "gemma-diffusion",
-    "releaseDate": "2026-06-09",
-    "lastUpdated": "2026-07-15",
-    "knowledgeCutoff": "2025-01",
-    "contextWindow": 262144,
-    "maxOutputTokens": 32768,
+    "displayName": "Hy4 flash",
+    "family": "hy-flash",
+    "releaseDate": "2026-11-16",
+    "lastUpdated": "2026-11-16",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
       "vision": true,
       "reasoning": true,
       "streaming": true,
-      "json_mode": false,
+      "json_mode": true,
       "system_prompt": true,
-      "temperature": false,
+      "temperature": true,
       "attachment": true,
-      "structured_output": false,
+      "structured_output": true,
       "open_weights": true
     },
     "modalities": {
@@ -365,7 +450,7 @@
       ]
     },
     "pricing": null,
-    "status": "active",
+    "status": "beta",
     "deprecationDate": null,
     "replacedBy": null,
     "aliases": [],
@@ -401,6 +486,89 @@
       "input": [
         "text",
         "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": null,
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "zai-org/GLM-5.3-Flash",
+    "provider": "trustedtokens",
+    "providerName": "TrustedTokens",
+    "displayName": "GLM-5.3-Flash",
+    "family": "glm-flash",
+    "releaseDate": "2026-08-26",
+    "lastUpdated": "2026-08-26",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": null,
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "zai-org/GLM-5.3",
+    "provider": "trustedtokens",
+    "providerName": "TrustedTokens",
+    "displayName": "GLM-5.3",
+    "family": "glm",
+    "releaseDate": "2026-08-14",
+    "lastUpdated": "2026-08-14",
+    "knowledgeCutoff": null,
+    "contextWindow": 230000,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
       ],
       "output": [
         "text"

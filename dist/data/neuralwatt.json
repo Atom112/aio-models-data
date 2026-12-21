@@ -1,15 +1,15 @@
 [
   {
-    "id": "mimo-v2.6-pro-flex",
+    "id": "nw-large-flex",
     "provider": "neuralwatt",
     "providerName": "Neuralwatt",
-    "displayName": "MiMo-V2.6-Pro Flex",
-    "family": "mimo-pro",
-    "releaseDate": "2026-09-27",
-    "lastUpdated": "2026-09-27",
+    "displayName": "Neuralwatt Large (flex)",
+    "family": "kimi-pro",
+    "releaseDate": "2026-10-23",
+    "lastUpdated": "2026-10-23",
     "knowledgeCutoff": null,
     "contextWindow": 1048560,
-    "maxOutputTokens": 393216,
+    "maxOutputTokens": 1048560,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -17,7 +17,7 @@
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
-      "temperature": true,
+      "temperature": false,
       "attachment": true,
       "structured_output": true,
       "open_weights": true
@@ -25,17 +25,16 @@
     "modalities": {
       "input": [
         "text",
-        "image",
-        "audio"
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.28275,
-      "output": 0.5655,
-      "cacheRead": 0.00234,
+      "input": 1.3,
+      "output": 6.5,
+      "cacheRead": 0.13,
       "currency": "USD",
       "per": 1000000
     },
@@ -97,16 +96,16 @@
     ]
   },
   {
-    "id": "qwen3.6-35b",
+    "id": "mimo-v2.6-pro",
     "provider": "neuralwatt",
     "providerName": "Neuralwatt",
-    "displayName": "Qwen3.6 35B",
-    "family": "qwen",
-    "releaseDate": "2026-04-17",
-    "lastUpdated": "2026-04-17",
+    "displayName": "MiMo-V2.6-Pro",
+    "family": "mimo-pro",
+    "releaseDate": "2026-09-27",
+    "lastUpdated": "2026-09-27",
     "knowledgeCutoff": null,
-    "contextWindow": 262128,
-    "maxOutputTokens": 131056,
+    "contextWindow": 1048560,
+    "maxOutputTokens": 393216,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -122,16 +121,17 @@
     "modalities": {
       "input": [
         "text",
-        "image"
+        "image",
+        "audio"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.29,
-      "output": 1.15,
-      "cacheRead": 0.029,
+      "input": 0.435,
+      "output": 0.87,
+      "cacheRead": 0.0036,
       "currency": "USD",
       "per": 1000000
     },
@@ -145,10 +145,10 @@
     ]
   },
   {
-    "id": "nw-small",
+    "id": "qwen-3.8-27b-flex",
     "provider": "neuralwatt",
     "providerName": "Neuralwatt",
-    "displayName": "Neuralwatt Small",
+    "displayName": "Qwen3.8 27B Flex",
     "family": "qwen",
     "releaseDate": "2026-08-14",
     "lastUpdated": "2026-08-14",
@@ -177,57 +177,9 @@
       ]
     },
     "pricing": {
-      "input": 0.45,
-      "output": 3.2,
-      "cacheRead": 0.25,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "deepseek-v4.1-flash-speed",
-    "provider": "neuralwatt",
-    "providerName": "Neuralwatt",
-    "displayName": "DeepSeek V4.1 Flash (Speed)",
-    "family": "deepseek-flash",
-    "releaseDate": "2026-12-14",
-    "lastUpdated": "2026-12-14",
-    "knowledgeCutoff": "2025-05",
-    "contextWindow": 1048560,
-    "maxOutputTokens": 393216,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.15,
-      "output": 0.6,
-      "cacheRead": 0.015,
+      "input": 0.2925,
+      "output": 2.08,
+      "cacheRead": 0.1625,
       "currency": "USD",
       "per": 1000000
     },
@@ -337,20 +289,20 @@
     ]
   },
   {
-    "id": "qwen3.6-35b-fast",
+    "id": "deepseek-v4.1-flash",
     "provider": "neuralwatt",
     "providerName": "Neuralwatt",
-    "displayName": "Qwen3.6 35B Fast",
-    "family": "qwen",
-    "releaseDate": "2026-04-17",
-    "lastUpdated": "2026-04-17",
-    "knowledgeCutoff": null,
-    "contextWindow": 262128,
-    "maxOutputTokens": 131056,
+    "displayName": "DeepSeek V4.1 Flash",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "knowledgeCutoff": "2025-05",
+    "contextWindow": 1048560,
+    "maxOutputTokens": 393216,
     "capabilities": {
       "tools": true,
       "vision": true,
-      "reasoning": false,
+      "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
@@ -369,9 +321,9 @@
       ]
     },
     "pricing": {
-      "input": 0.29,
-      "output": 1.15,
-      "cacheRead": 0.029,
+      "input": 0.15,
+      "output": 0.6,
+      "cacheRead": 0.015,
       "currency": "USD",
       "per": 1000000
     },
@@ -385,10 +337,10 @@
     ]
   },
   {
-    "id": "glm-5.3",
+    "id": "glm-5.3-flex",
     "provider": "neuralwatt",
     "providerName": "Neuralwatt",
-    "displayName": "GLM 5.3",
+    "displayName": "GLM 5.3 Flex",
     "family": "glm",
     "releaseDate": "2026-08-14",
     "lastUpdated": "2026-08-14",
@@ -416,9 +368,9 @@
       ]
     },
     "pricing": {
-      "input": 1.45,
-      "output": 4.5,
-      "cacheRead": 0.145,
+      "input": 0.9425,
+      "output": 2.925,
+      "cacheRead": 0.09425,
       "currency": "USD",
       "per": 1000000
     },
@@ -432,13 +384,13 @@
     ]
   },
   {
-    "id": "glm-5.3-flash",
+    "id": "kimi-k3.1-pro-flex",
     "provider": "neuralwatt",
     "providerName": "Neuralwatt",
-    "displayName": "GLM-5.3 Flash",
-    "family": "glm-flash",
-    "releaseDate": "2026-08-26",
-    "lastUpdated": "2026-08-26",
+    "displayName": "Kimi K3.1 Pro (flex)",
+    "family": "kimi-pro",
+    "releaseDate": "2026-10-23",
+    "lastUpdated": "2026-10-23",
     "knowledgeCutoff": null,
     "contextWindow": 1048560,
     "maxOutputTokens": 1048560,
@@ -449,7 +401,7 @@
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
-      "temperature": true,
+      "temperature": false,
       "attachment": true,
       "structured_output": true,
       "open_weights": true
@@ -464,9 +416,9 @@
       ]
     },
     "pricing": {
-      "input": 0.15,
-      "output": 0.5,
-      "cacheRead": 0.03,
+      "input": 1.3,
+      "output": 6.5,
+      "cacheRead": 0.13,
       "currency": "USD",
       "per": 1000000
     },
@@ -480,10 +432,10 @@
     ]
   },
   {
-    "id": "nw-flash-flex",
+    "id": "deepseek-v4.1-flash-flex",
     "provider": "neuralwatt",
     "providerName": "Neuralwatt",
-    "displayName": "Neuralwatt Flash (flex)",
+    "displayName": "DeepSeek V4.1 Flash Flex",
     "family": "deepseek-flash",
     "releaseDate": "2026-12-14",
     "lastUpdated": "2026-12-14",
@@ -528,10 +480,10 @@
     ]
   },
   {
-    "id": "qwen-3.8-27b-flex",
+    "id": "nw-small",
     "provider": "neuralwatt",
     "providerName": "Neuralwatt",
-    "displayName": "Qwen3.8 27B Flex",
+    "displayName": "Neuralwatt Small",
     "family": "qwen",
     "releaseDate": "2026-08-14",
     "lastUpdated": "2026-08-14",
@@ -560,9 +512,57 @@
       ]
     },
     "pricing": {
-      "input": 0.2925,
-      "output": 2.08,
-      "cacheRead": 0.1625,
+      "input": 0.45,
+      "output": 3.2,
+      "cacheRead": 0.25,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "deepseek-v4.1-flash-speed",
+    "provider": "neuralwatt",
+    "providerName": "Neuralwatt",
+    "displayName": "DeepSeek V4.1 Flash (Speed)",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "knowledgeCutoff": "2025-05",
+    "contextWindow": 1048560,
+    "maxOutputTokens": 393216,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.15,
+      "output": 0.6,
+      "cacheRead": 0.015,
       "currency": "USD",
       "per": 1000000
     },
@@ -624,10 +624,107 @@
     ]
   },
   {
-    "id": "glm-5.3-flex",
+    "id": "glm-5.3-flash",
     "provider": "neuralwatt",
     "providerName": "Neuralwatt",
-    "displayName": "GLM 5.3 Flex",
+    "displayName": "GLM-5.3 Flash",
+    "family": "glm-flash",
+    "releaseDate": "2026-08-26",
+    "lastUpdated": "2026-08-26",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048560,
+    "maxOutputTokens": 1048560,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.15,
+      "output": 0.5,
+      "cacheRead": 0.03,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "mimo-v2.6-pro-flex",
+    "provider": "neuralwatt",
+    "providerName": "Neuralwatt",
+    "displayName": "MiMo-V2.6-Pro Flex",
+    "family": "mimo-pro",
+    "releaseDate": "2026-09-27",
+    "lastUpdated": "2026-09-27",
+    "knowledgeCutoff": null,
+    "contextWindow": 1048560,
+    "maxOutputTokens": 393216,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.28275,
+      "output": 0.5655,
+      "cacheRead": 0.00234,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "glm-5.3",
+    "provider": "neuralwatt",
+    "providerName": "Neuralwatt",
+    "displayName": "GLM 5.3",
     "family": "glm",
     "releaseDate": "2026-08-14",
     "lastUpdated": "2026-08-14",
@@ -655,9 +752,9 @@
       ]
     },
     "pricing": {
-      "input": 0.9425,
-      "output": 2.925,
-      "cacheRead": 0.09425,
+      "input": 1.45,
+      "output": 4.5,
+      "cacheRead": 0.145,
       "currency": "USD",
       "per": 1000000
     },
@@ -671,10 +768,154 @@
     ]
   },
   {
-    "id": "deepseek-v4.1-flash-flex",
+    "id": "qwen3.6-35b-fast",
     "provider": "neuralwatt",
     "providerName": "Neuralwatt",
-    "displayName": "DeepSeek V4.1 Flash Flex",
+    "displayName": "Qwen3.6 35B Fast",
+    "family": "qwen",
+    "releaseDate": "2026-04-17",
+    "lastUpdated": "2026-04-17",
+    "knowledgeCutoff": null,
+    "contextWindow": 262128,
+    "maxOutputTokens": 131056,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.29,
+      "output": 1.15,
+      "cacheRead": 0.029,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen3.6-35b",
+    "provider": "neuralwatt",
+    "providerName": "Neuralwatt",
+    "displayName": "Qwen3.6 35B",
+    "family": "qwen",
+    "releaseDate": "2026-04-17",
+    "lastUpdated": "2026-04-17",
+    "knowledgeCutoff": null,
+    "contextWindow": 262128,
+    "maxOutputTokens": 131056,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.29,
+      "output": 1.15,
+      "cacheRead": 0.029,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "gemma-4-31b",
+    "provider": "neuralwatt",
+    "providerName": "Neuralwatt",
+    "displayName": "Gemma 4 31B",
+    "family": "gemma",
+    "releaseDate": "2026-04-02",
+    "lastUpdated": "2026-04-02",
+    "knowledgeCutoff": "2025-01",
+    "contextWindow": 262128,
+    "maxOutputTokens": 16384,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.144,
+      "output": 0.42,
+      "cacheRead": 0.0144,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "nw-flash-flex",
+    "provider": "neuralwatt",
+    "providerName": "Neuralwatt",
+    "displayName": "Neuralwatt Flash (flex)",
     "family": "deepseek-flash",
     "releaseDate": "2026-12-14",
     "lastUpdated": "2026-12-14",
@@ -754,150 +995,6 @@
       "input": 0.0975,
       "output": 0.325,
       "cacheRead": 0.0195,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "nw-large-flex",
-    "provider": "neuralwatt",
-    "providerName": "Neuralwatt",
-    "displayName": "Neuralwatt Large (flex)",
-    "family": "kimi-pro",
-    "releaseDate": "2026-10-23",
-    "lastUpdated": "2026-10-23",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048560,
-    "maxOutputTokens": 1048560,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.3,
-      "output": 6.5,
-      "cacheRead": 0.13,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "deepseek-v4.1-flash",
-    "provider": "neuralwatt",
-    "providerName": "Neuralwatt",
-    "displayName": "DeepSeek V4.1 Flash",
-    "family": "deepseek-flash",
-    "releaseDate": "2026-12-14",
-    "lastUpdated": "2026-12-14",
-    "knowledgeCutoff": "2025-05",
-    "contextWindow": 1048560,
-    "maxOutputTokens": 393216,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.15,
-      "output": 0.6,
-      "cacheRead": 0.015,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "gemma-4-31b",
-    "provider": "neuralwatt",
-    "providerName": "Neuralwatt",
-    "displayName": "Gemma 4 31B",
-    "family": "gemma",
-    "releaseDate": "2026-04-02",
-    "lastUpdated": "2026-04-02",
-    "knowledgeCutoff": "2025-01",
-    "contextWindow": 262128,
-    "maxOutputTokens": 16384,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.144,
-      "output": 0.42,
-      "cacheRead": 0.0144,
       "currency": "USD",
       "per": 1000000
     },
@@ -994,103 +1091,6 @@
       "input": 0.15,
       "output": 0.6,
       "cacheRead": 0.015,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "kimi-k3.1-pro-flex",
-    "provider": "neuralwatt",
-    "providerName": "Neuralwatt",
-    "displayName": "Kimi K3.1 Pro (flex)",
-    "family": "kimi-pro",
-    "releaseDate": "2026-10-23",
-    "lastUpdated": "2026-10-23",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048560,
-    "maxOutputTokens": 1048560,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 1.3,
-      "output": 6.5,
-      "cacheRead": 0.13,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "mimo-v2.6-pro",
-    "provider": "neuralwatt",
-    "providerName": "Neuralwatt",
-    "displayName": "MiMo-V2.6-Pro",
-    "family": "mimo-pro",
-    "releaseDate": "2026-09-27",
-    "lastUpdated": "2026-09-27",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048560,
-    "maxOutputTokens": 393216,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": true,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": true,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.435,
-      "output": 0.87,
-      "cacheRead": 0.0036,
       "currency": "USD",
       "per": 1000000
     },

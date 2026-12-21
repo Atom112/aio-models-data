@@ -48,40 +48,41 @@
     ]
   },
   {
-    "id": "abliterated-model-large-v2",
+    "id": "abliterated-model-large-flash-v2",
     "provider": "abliteration-ai",
     "providerName": "abliteration.ai",
-    "displayName": "Abliterated Model Large V2",
-    "family": "glm",
-    "releaseDate": "2026-08-29",
-    "lastUpdated": "2026-12-19",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 999990,
+    "displayName": "Abliterated Model Large Flash V2",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-12-15",
+    "lastUpdated": "2026-12-15",
+    "knowledgeCutoff": "2025-05",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 262144,
     "capabilities": {
       "tools": true,
-      "vision": false,
+      "vision": true,
       "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
+      "attachment": true,
       "structured_output": true,
       "open_weights": false
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 3,
-      "output": 5,
-      "cacheRead": 0.3,
+      "input": 1,
+      "output": 2,
+      "cacheRead": 0.1,
       "currency": "USD",
       "per": 1000000
     },
@@ -190,41 +191,40 @@
     ]
   },
   {
-    "id": "abliterated-model-large-flash-v2",
+    "id": "abliterated-model-large-v2",
     "provider": "abliteration-ai",
     "providerName": "abliteration.ai",
-    "displayName": "Abliterated Model Large Flash V2",
-    "family": "deepseek-flash",
-    "releaseDate": "2026-12-15",
-    "lastUpdated": "2026-12-15",
-    "knowledgeCutoff": "2025-05",
-    "contextWindow": 1048576,
-    "maxOutputTokens": 262144,
+    "displayName": "Abliterated Model Large V2",
+    "family": "glm",
+    "releaseDate": "2026-08-29",
+    "lastUpdated": "2026-12-19",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 999990,
     "capabilities": {
       "tools": true,
-      "vision": true,
+      "vision": false,
       "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": true,
+      "attachment": false,
       "structured_output": true,
       "open_weights": false
     },
     "modalities": {
       "input": [
-        "text",
-        "image"
+        "text"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 1,
-      "output": 2,
-      "cacheRead": 0.1,
+      "input": 3,
+      "output": 5,
+      "cacheRead": 0.3,
       "currency": "USD",
       "per": 1000000
     },

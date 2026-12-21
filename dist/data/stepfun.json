@@ -88,6 +88,54 @@
     ]
   },
   {
+    "id": "stepaudio-2.5-chat",
+    "provider": "stepfun",
+    "providerName": "StepFun (China)",
+    "displayName": "StepAudio 2.5 Chat",
+    "family": "step-audio",
+    "releaseDate": "2026-05-09",
+    "lastUpdated": "2026-05-09",
+    "knowledgeCutoff": null,
+    "contextWindow": 0,
+    "maxOutputTokens": 0,
+    "capabilities": {
+      "tools": false,
+      "vision": true,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 1.9463,
+      "output": 4.7909,
+      "cacheRead": 0.44915,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
     "id": "step-5",
     "provider": "stepfun",
     "providerName": "StepFun (China)",
@@ -124,6 +172,54 @@
       "input": 1.05043,
       "output": 3.00124,
       "cacheRead": 0.10504,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "stepaudio-3-chat",
+    "provider": "stepfun",
+    "providerName": "StepFun (China)",
+    "displayName": "StepAudio 3 Chat",
+    "family": "step-audio",
+    "releaseDate": "2026-12-18",
+    "lastUpdated": "2026-12-18",
+    "knowledgeCutoff": null,
+    "contextWindow": 0,
+    "maxOutputTokens": 0,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.4022,
+      "output": 3.2772,
+      "cacheRead": 0.10427,
       "currency": "USD",
       "per": 1000000
     },
@@ -184,13 +280,13 @@
     ]
   },
   {
-    "id": "stepaudio-2.5-chat",
+    "id": "stepaudio-2.5-asr",
     "provider": "stepfun",
     "providerName": "StepFun (China)",
-    "displayName": "StepAudio 2.5 Chat",
-    "family": "step-audio",
-    "releaseDate": "2026-05-09",
-    "lastUpdated": "2026-05-09",
+    "displayName": "StepAudio 2.5 ASR",
+    "family": "step-asr",
+    "releaseDate": "2026-04-24",
+    "lastUpdated": "2026-07-02",
     "knowledgeCutoff": null,
     "contextWindow": 0,
     "maxOutputTokens": 0,
@@ -201,27 +297,20 @@
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
-      "temperature": true,
+      "temperature": false,
       "attachment": true,
       "structured_output": false,
       "open_weights": false
     },
     "modalities": {
       "input": [
-        "text",
         "audio"
       ],
       "output": [
         "text"
       ]
     },
-    "pricing": {
-      "input": 1.9463,
-      "output": 4.7909,
-      "cacheRead": 0.44915,
-      "currency": "USD",
-      "per": 1000000
-    },
+    "pricing": null,
     "status": "active",
     "deprecationDate": null,
     "replacedBy": null,
@@ -330,54 +419,6 @@
     ]
   },
   {
-    "id": "stepaudio-3-chat",
-    "provider": "stepfun",
-    "providerName": "StepFun (China)",
-    "displayName": "StepAudio 3 Chat",
-    "family": "step-audio",
-    "releaseDate": "2026-12-18",
-    "lastUpdated": "2026-12-18",
-    "knowledgeCutoff": null,
-    "contextWindow": 0,
-    "maxOutputTokens": 0,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.4022,
-      "output": 3.2772,
-      "cacheRead": 0.10427,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
     "id": "stepaudio-2.5-tts",
     "provider": "stepfun",
     "providerName": "StepFun (China)",
@@ -406,47 +447,6 @@
       ],
       "output": [
         "audio"
-      ]
-    },
-    "pricing": null,
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "stepaudio-2.5-asr",
-    "provider": "stepfun",
-    "providerName": "StepFun (China)",
-    "displayName": "StepAudio 2.5 ASR",
-    "family": "step-asr",
-    "releaseDate": "2026-04-24",
-    "lastUpdated": "2026-07-02",
-    "knowledgeCutoff": null,
-    "contextWindow": 0,
-    "maxOutputTokens": 0,
-    "capabilities": {
-      "tools": false,
-      "vision": true,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "audio"
-      ],
-      "output": [
-        "text"
       ]
     },
     "pricing": null,

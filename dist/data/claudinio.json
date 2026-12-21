@@ -1,15 +1,15 @@
 [
   {
-    "id": "claudinio",
+    "id": "deepseek-v4.1-flash",
     "provider": "claudinio",
     "providerName": "Claudinio",
-    "displayName": "Claudinio",
-    "family": null,
-    "releaseDate": "2026-05-12",
-    "lastUpdated": "2026-06-02",
-    "knowledgeCutoff": "2026-05",
-    "contextWindow": 256000,
-    "maxOutputTokens": 64000,
+    "displayName": "DeepSeek V4.1 Flash",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-09-10",
+    "lastUpdated": "2026-09-10",
+    "knowledgeCutoff": "2025-05",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 384000,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -20,23 +20,21 @@
       "temperature": true,
       "attachment": true,
       "structured_output": false,
-      "open_weights": false
+      "open_weights": true
     },
     "modalities": {
       "input": [
         "text",
-        "image",
-        "audio",
-        "video"
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.5,
-      "output": 2,
-      "cacheRead": 0.15,
+      "input": 0.15,
+      "output": 0.6,
+      "cacheRead": 0.003,
       "currency": "USD",
       "per": 1000000
     },
@@ -100,16 +98,16 @@
     ]
   },
   {
-    "id": "deepseek-v4.1-flash",
+    "id": "claudinio",
     "provider": "claudinio",
     "providerName": "Claudinio",
-    "displayName": "DeepSeek V4.1 Flash",
-    "family": "deepseek-flash",
-    "releaseDate": "2026-09-10",
-    "lastUpdated": "2026-09-10",
-    "knowledgeCutoff": "2025-05",
-    "contextWindow": 1000000,
-    "maxOutputTokens": 384000,
+    "displayName": "Claudinio",
+    "family": null,
+    "releaseDate": "2026-05-12",
+    "lastUpdated": "2026-06-02",
+    "knowledgeCutoff": "2026-05",
+    "contextWindow": 256000,
+    "maxOutputTokens": 64000,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -120,21 +118,23 @@
       "temperature": true,
       "attachment": true,
       "structured_output": false,
-      "open_weights": true
+      "open_weights": false
     },
     "modalities": {
       "input": [
         "text",
-        "image"
+        "image",
+        "audio",
+        "video"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.15,
-      "output": 0.6,
-      "cacheRead": 0.003,
+      "input": 0.5,
+      "output": 2,
+      "cacheRead": 0.15,
       "currency": "USD",
       "per": 1000000
     },
