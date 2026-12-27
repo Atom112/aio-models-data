@@ -1,38 +1,41 @@
 [
   {
-    "id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+    "id": "google/gemma-4-31B-it",
     "provider": "berget",
     "providerName": "Berget.AI",
-    "displayName": "Mistral Small 3.2 24B Instruct 2506",
-    "family": "mistral-small",
-    "releaseDate": "2025-06-20",
-    "lastUpdated": "2025-06-20",
-    "knowledgeCutoff": "2025-09",
-    "contextWindow": 32768,
-    "maxOutputTokens": 16384,
+    "displayName": "Gemma 4 31B Instruct",
+    "family": "gemma",
+    "releaseDate": "2026-04-02",
+    "lastUpdated": "2026-04-02",
+    "knowledgeCutoff": "2025-12",
+    "contextWindow": 262144,
+    "maxOutputTokens": 8192,
     "capabilities": {
       "tools": true,
-      "vision": false,
+      "vision": true,
       "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
+      "attachment": true,
       "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text"
+        "audio",
+        "image",
+        "text",
+        "video"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.33645,
-      "output": 0.33645,
+      "input": 0.280375,
+      "output": 0.56075,
       "currency": "USD",
       "per": 1000000
     },
@@ -94,42 +97,39 @@
     ]
   },
   {
-    "id": "google/gemma-4-31B-it",
+    "id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
     "provider": "berget",
     "providerName": "Berget.AI",
-    "displayName": "Gemma 4 31B Instruct",
-    "family": "gemma",
-    "releaseDate": "2026-04-02",
-    "lastUpdated": "2026-04-02",
-    "knowledgeCutoff": "2025-12",
-    "contextWindow": 262144,
-    "maxOutputTokens": 8192,
+    "displayName": "Mistral Small 3.2 24B Instruct 2506",
+    "family": "mistral-small",
+    "releaseDate": "2025-06-20",
+    "lastUpdated": "2025-06-20",
+    "knowledgeCutoff": "2025-09",
+    "contextWindow": 32768,
+    "maxOutputTokens": 16384,
     "capabilities": {
       "tools": true,
-      "vision": true,
+      "vision": false,
       "reasoning": true,
       "streaming": true,
       "json_mode": true,
       "system_prompt": true,
       "temperature": true,
-      "attachment": true,
+      "attachment": false,
       "structured_output": true,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "audio",
-        "image",
-        "text",
-        "video"
+        "text"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.280375,
-      "output": 0.56075,
+      "input": 0.33645,
+      "output": 0.33645,
       "currency": "USD",
       "per": 1000000
     },

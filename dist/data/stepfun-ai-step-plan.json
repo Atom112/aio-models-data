@@ -41,16 +41,16 @@
     ]
   },
   {
-    "id": "step-5",
+    "id": "deepseek-v4.1-flash",
     "provider": "stepfun-ai-step-plan",
     "providerName": "StepFun Step Plan (Global)",
-    "displayName": "Step 5",
-    "family": "step",
-    "releaseDate": "2026-12-01",
-    "lastUpdated": "2026-12-01",
-    "knowledgeCutoff": null,
+    "displayName": "DeepSeek V4.1 Flash",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-09-10",
+    "lastUpdated": "2026-09-10",
+    "knowledgeCutoff": "2025-05",
     "contextWindow": 1000000,
-    "maxOutputTokens": 65536,
+    "maxOutputTokens": 384000,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -61,7 +61,49 @@
       "temperature": true,
       "attachment": true,
       "structured_output": true,
-      "open_weights": false
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": null,
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "step-3.7-flash",
+    "provider": "stepfun-ai-step-plan",
+    "providerName": "StepFun Step Plan (Global)",
+    "displayName": "Step 3.7 Flash",
+    "family": "step-flash",
+    "releaseDate": "2026-05-29",
+    "lastUpdated": "2026-05-29",
+    "knowledgeCutoff": "2026-03-01",
+    "contextWindow": 256000,
+    "maxOutputTokens": 256000,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": true,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": true,
+      "open_weights": true
     },
     "modalities": {
       "input": [
@@ -125,16 +167,16 @@
     ]
   },
   {
-    "id": "step-3.7-flash",
+    "id": "step-5",
     "provider": "stepfun-ai-step-plan",
     "providerName": "StepFun Step Plan (Global)",
-    "displayName": "Step 3.7 Flash",
-    "family": "step-flash",
-    "releaseDate": "2026-05-29",
-    "lastUpdated": "2026-05-29",
-    "knowledgeCutoff": "2026-03-01",
-    "contextWindow": 256000,
-    "maxOutputTokens": 256000,
+    "displayName": "Step 5",
+    "family": "step",
+    "releaseDate": "2026-12-01",
+    "lastUpdated": "2026-12-01",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -145,7 +187,7 @@
       "temperature": true,
       "attachment": true,
       "structured_output": true,
-      "open_weights": true
+      "open_weights": false
     },
     "modalities": {
       "input": [

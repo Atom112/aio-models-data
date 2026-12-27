@@ -1,41 +1,39 @@
 [
   {
-    "id": "qwen/qwen3.8-27b",
+    "id": "deepseek/deepseek-v4-pro-0813",
     "provider": "obscurify",
     "providerName": "Obscurify.ai",
-    "displayName": "Qwen3.8 27B",
-    "family": "qwen",
-    "releaseDate": "2026-08-14",
-    "lastUpdated": "2026-08-14",
+    "displayName": "DeepSeek V4 Pro 0813",
+    "family": "deepseek-pro",
+    "releaseDate": "2026-08-13",
+    "lastUpdated": "2026-08-22",
     "knowledgeCutoff": null,
-    "contextWindow": 262144,
-    "maxOutputTokens": 131072,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 384000,
     "capabilities": {
       "tools": true,
-      "vision": true,
+      "vision": false,
       "reasoning": true,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
       "temperature": true,
-      "attachment": true,
+      "attachment": false,
       "structured_output": false,
       "open_weights": true
     },
     "modalities": {
       "input": [
-        "text",
-        "image",
-        "video"
+        "text"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0.1755,
-      "output": 0.819,
-      "cacheRead": 0.0468,
+      "input": 1.69,
+      "output": 3.38,
+      "cacheRead": 0.13,
       "currency": "USD",
       "per": 1000000
     },
@@ -49,16 +47,62 @@
     ]
   },
   {
-    "id": "qwen/qwen3-coder",
+    "id": "deepseek/deepseek-v4-flash",
     "provider": "obscurify",
     "providerName": "Obscurify.ai",
-    "displayName": "Qwen3-Coder 480B-A35B Instruct",
-    "family": "qwen-coder",
-    "releaseDate": "2025-07-22",
-    "lastUpdated": "2025-07-22",
-    "knowledgeCutoff": null,
-    "contextWindow": 262000,
-    "maxOutputTokens": 65536,
+    "displayName": "DeepSeek V4 Flash",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-04-24",
+    "lastUpdated": "2026-04-24",
+    "knowledgeCutoff": "2025-05",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 384000,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0,
+      "output": 0,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "meta-llama/llama-3.3-70b-instruct",
+    "provider": "obscurify",
+    "providerName": "Obscurify.ai",
+    "displayName": "Llama-3.3-70B-Instruct",
+    "family": "llama",
+    "releaseDate": "2024-12-06",
+    "lastUpdated": "2024-12-06",
+    "knowledgeCutoff": "2023-12",
+    "contextWindow": 128000,
+    "maxOutputTokens": 128000,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -80,8 +124,8 @@
       ]
     },
     "pricing": {
-      "input": 0.351,
-      "output": 1.17,
+      "input": 0.13,
+      "output": 0.416,
       "currency": "USD",
       "per": 1000000
     },
@@ -95,65 +139,16 @@
     ]
   },
   {
-    "id": "minimax/minimax-m3.1-flash",
+    "id": "google/gemini-3.8-flash",
     "provider": "obscurify",
     "providerName": "Obscurify.ai",
-    "displayName": "MiniMax-M3.1-Flash",
-    "family": "minimax-m-flash",
-    "releaseDate": "2026-10-19",
-    "lastUpdated": "2026-10-19",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 524288,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.143,
-      "output": 0.624,
-      "cacheRead": 0.0143,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "openai/gpt-5.5",
-    "provider": "obscurify",
-    "providerName": "Obscurify.ai",
-    "displayName": "GPT-5.5",
-    "family": "gpt",
-    "releaseDate": "2026-04-23",
-    "lastUpdated": "2026-04-23",
-    "knowledgeCutoff": "2025-12-01",
-    "contextWindow": 1050000,
-    "maxOutputTokens": 128000,
+    "displayName": "Gemini 3.8 Flash",
+    "family": "gemini-flash",
+    "releaseDate": "2026-09-02",
+    "lastUpdated": "2026-09-02",
+    "knowledgeCutoff": "2026-03",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -170,6 +165,8 @@
       "input": [
         "text",
         "image",
+        "video",
+        "audio",
         "pdf"
       ],
       "output": [
@@ -177,9 +174,55 @@
       ]
     },
     "pricing": {
-      "input": 5.85,
-      "output": 35.1,
-      "cacheRead": 0.585,
+      "input": 0.975,
+      "output": 4.875,
+      "cacheRead": 0.0975,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "moonshotai/kimi-k2-0905",
+    "provider": "obscurify",
+    "providerName": "Obscurify.ai",
+    "displayName": "Kimi K2 Instruct 0905",
+    "family": "kimi",
+    "releaseDate": "2025-09-05",
+    "lastUpdated": "2025-09-05",
+    "knowledgeCutoff": null,
+    "contextWindow": 262144,
+    "maxOutputTokens": 98304,
+    "capabilities": {
+      "tools": true,
+      "vision": false,
+      "reasoning": false,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": false,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.78,
+      "output": 3.25,
       "currency": "USD",
       "per": 1000000
     },
@@ -243,16 +286,114 @@
     ]
   },
   {
-    "id": "moonshotai/kimi-k2-0905",
+    "id": "openai/gpt-5.5",
     "provider": "obscurify",
     "providerName": "Obscurify.ai",
-    "displayName": "Kimi K2 Instruct 0905",
-    "family": "kimi",
-    "releaseDate": "2025-09-05",
-    "lastUpdated": "2025-09-05",
+    "displayName": "GPT-5.5",
+    "family": "gpt",
+    "releaseDate": "2026-04-23",
+    "lastUpdated": "2026-04-23",
+    "knowledgeCutoff": "2025-12-01",
+    "contextWindow": 1050000,
+    "maxOutputTokens": 128000,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": false
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 6.5,
+      "output": 39,
+      "cacheRead": 0.65,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen/qwen3.8-27b",
+    "provider": "obscurify",
+    "providerName": "Obscurify.ai",
+    "displayName": "Qwen3.8 27B",
+    "family": "qwen",
+    "releaseDate": "2026-08-14",
+    "lastUpdated": "2026-08-14",
     "knowledgeCutoff": null,
     "contextWindow": 262144,
-    "maxOutputTokens": 98304,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "tools": true,
+      "vision": true,
+      "reasoning": true,
+      "streaming": true,
+      "json_mode": false,
+      "system_prompt": true,
+      "temperature": true,
+      "attachment": true,
+      "structured_output": false,
+      "open_weights": true
+    },
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "pricing": {
+      "input": 0.26,
+      "output": 1.82,
+      "cacheRead": 0.195,
+      "currency": "USD",
+      "per": 1000000
+    },
+    "status": "active",
+    "deprecationDate": null,
+    "replacedBy": null,
+    "aliases": [],
+    "isAggregator": true,
+    "sources": [
+      "models.dev"
+    ]
+  },
+  {
+    "id": "qwen/qwen3-coder",
+    "provider": "obscurify",
+    "providerName": "Obscurify.ai",
+    "displayName": "Qwen3-Coder 480B-A35B Instruct",
+    "family": "qwen-coder",
+    "releaseDate": "2025-07-22",
+    "lastUpdated": "2025-07-22",
+    "knowledgeCutoff": null,
+    "contextWindow": 262000,
+    "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -274,8 +415,8 @@
       ]
     },
     "pricing": {
-      "input": 0.78,
-      "output": 3.25,
+      "input": 0.39,
+      "output": 1.3,
       "currency": "USD",
       "per": 1000000
     },
@@ -289,39 +430,41 @@
     ]
   },
   {
-    "id": "deepseek/deepseek-v4-flash",
+    "id": "x-ai/grok-4.7",
     "provider": "obscurify",
     "providerName": "Obscurify.ai",
-    "displayName": "DeepSeek V4 Flash",
-    "family": "deepseek-flash",
-    "releaseDate": "2026-04-24",
-    "lastUpdated": "2026-04-24",
-    "knowledgeCutoff": "2025-05",
-    "contextWindow": 1000000,
-    "maxOutputTokens": 384000,
+    "displayName": "Grok 4.7",
+    "family": "grok",
+    "releaseDate": "2026-09-21",
+    "lastUpdated": "2026-09-21",
+    "knowledgeCutoff": "2026-05",
+    "contextWindow": 500000,
+    "maxOutputTokens": 500000,
     "capabilities": {
       "tools": true,
-      "vision": false,
+      "vision": true,
       "reasoning": true,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
+      "attachment": true,
       "structured_output": false,
-      "open_weights": true
+      "open_weights": false
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 0,
-      "output": 0,
+      "input": 2.6,
+      "output": 7.8,
+      "cacheRead": 0.65,
       "currency": "USD",
       "per": 1000000
     },
@@ -335,16 +478,16 @@
     ]
   },
   {
-    "id": "deepseek/deepseek-v4-pro-0813",
+    "id": "z-ai/glm-5.3",
     "provider": "obscurify",
     "providerName": "Obscurify.ai",
-    "displayName": "DeepSeek V4 Pro 0813",
-    "family": "deepseek-pro",
-    "releaseDate": "2026-08-13",
-    "lastUpdated": "2026-08-22",
+    "displayName": "GLM-5.3",
+    "family": "glm",
+    "releaseDate": "2026-08-14",
+    "lastUpdated": "2026-08-14",
     "knowledgeCutoff": null,
     "contextWindow": 1000000,
-    "maxOutputTokens": 384000,
+    "maxOutputTokens": 131072,
     "capabilities": {
       "tools": true,
       "vision": false,
@@ -366,9 +509,9 @@
       ]
     },
     "pricing": {
-      "input": 1.521,
-      "output": 3.042,
-      "cacheRead": 0.117,
+      "input": 0.78,
+      "output": 1.43,
+      "cacheRead": 0.26,
       "currency": "USD",
       "per": 1000000
     },
@@ -416,105 +559,8 @@
       ]
     },
     "pricing": {
-      "input": 0.082875,
+      "input": 0.07605,
       "output": 0.3055,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "z-ai/glm-5.3",
-    "provider": "obscurify",
-    "providerName": "Obscurify.ai",
-    "displayName": "GLM-5.3",
-    "family": "glm",
-    "releaseDate": "2026-08-14",
-    "lastUpdated": "2026-08-14",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 131072,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.702,
-      "output": 1.287,
-      "cacheRead": 0.234,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "anthropic/claude-haiku-5.5",
-    "provider": "obscurify",
-    "providerName": "Obscurify.ai",
-    "displayName": "Claude Haiku 5.5",
-    "family": "claude-haiku",
-    "releaseDate": "2026-10-07",
-    "lastUpdated": "2026-10-07",
-    "knowledgeCutoff": "2026-06",
-    "contextWindow": 1000000,
-    "maxOutputTokens": 128000,
-    "capabilities": {
-      "tools": true,
-      "vision": true,
-      "reasoning": true,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": false,
-      "attachment": true,
-      "structured_output": false,
-      "open_weights": false
-    },
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.117,
-      "output": 0.585,
-      "cacheRead": 0.0117,
-      "cacheWrite": 0.14625,
       "currency": "USD",
       "per": 1000000
     },
@@ -561,10 +607,10 @@
       ]
     },
     "pricing": {
-      "input": 2.34,
-      "output": 11.7,
-      "cacheRead": 0.117,
-      "cacheWrite": 2.925,
+      "input": 2.6,
+      "output": 13,
+      "cacheRead": 0.13,
+      "cacheWrite": 3.25,
       "currency": "USD",
       "per": 1000000
     },
@@ -578,16 +624,16 @@
     ]
   },
   {
-    "id": "google/gemini-3.8-flash",
+    "id": "anthropic/claude-haiku-5.5",
     "provider": "obscurify",
     "providerName": "Obscurify.ai",
-    "displayName": "Gemini 3.8 Flash",
-    "family": "gemini-flash",
-    "releaseDate": "2026-09-02",
-    "lastUpdated": "2026-09-02",
-    "knowledgeCutoff": null,
-    "contextWindow": 1048576,
-    "maxOutputTokens": 65536,
+    "displayName": "Claude Haiku 5.5",
+    "family": "claude-haiku",
+    "releaseDate": "2026-10-07",
+    "lastUpdated": "2026-10-07",
+    "knowledgeCutoff": "2026-06",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -595,7 +641,7 @@
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
-      "temperature": true,
+      "temperature": false,
       "attachment": true,
       "structured_output": false,
       "open_weights": false
@@ -604,8 +650,6 @@
       "input": [
         "text",
         "image",
-        "video",
-        "audio",
         "pdf"
       ],
       "output": [
@@ -613,9 +657,10 @@
       ]
     },
     "pricing": {
-      "input": 0.8775,
-      "output": 4.3875,
-      "cacheRead": 0.08775,
+      "input": 0.13,
+      "output": 0.65,
+      "cacheRead": 0.013,
+      "cacheWrite": 0.1625,
       "currency": "USD",
       "per": 1000000
     },
@@ -629,62 +674,16 @@
     ]
   },
   {
-    "id": "meta-llama/llama-3.3-70b-instruct",
+    "id": "minimax/minimax-m3.1-flash",
     "provider": "obscurify",
     "providerName": "Obscurify.ai",
-    "displayName": "Llama-3.3-70B-Instruct",
-    "family": "llama",
-    "releaseDate": "2024-12-06",
-    "lastUpdated": "2024-12-06",
-    "knowledgeCutoff": "2023-12",
-    "contextWindow": 128000,
-    "maxOutputTokens": 128000,
-    "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": false,
-      "streaming": true,
-      "json_mode": false,
-      "system_prompt": true,
-      "temperature": true,
-      "attachment": false,
-      "structured_output": false,
-      "open_weights": true
-    },
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "pricing": {
-      "input": 0.117,
-      "output": 0.3744,
-      "currency": "USD",
-      "per": 1000000
-    },
-    "status": "active",
-    "deprecationDate": null,
-    "replacedBy": null,
-    "aliases": [],
-    "isAggregator": true,
-    "sources": [
-      "models.dev"
-    ]
-  },
-  {
-    "id": "x-ai/grok-4.7",
-    "provider": "obscurify",
-    "providerName": "Obscurify.ai",
-    "displayName": "Grok 4.7",
-    "family": "grok",
-    "releaseDate": "2026-09-21",
-    "lastUpdated": "2026-09-21",
-    "knowledgeCutoff": "2026-05",
-    "contextWindow": 500000,
-    "maxOutputTokens": 500000,
+    "displayName": "MiniMax-M3.1-Flash",
+    "family": "minimax-m-flash",
+    "releaseDate": "2026-10-19",
+    "lastUpdated": "2026-10-19",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 524288,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -695,21 +694,22 @@
       "temperature": true,
       "attachment": true,
       "structured_output": false,
-      "open_weights": false
+      "open_weights": true
     },
     "modalities": {
       "input": [
         "text",
-        "image"
+        "image",
+        "video"
       ],
       "output": [
         "text"
       ]
     },
     "pricing": {
-      "input": 2.34,
-      "output": 7.02,
-      "cacheRead": 0.585,
+      "input": 0.143,
+      "output": 0.624,
+      "cacheRead": 0.0143,
       "currency": "USD",
       "per": 1000000
     },

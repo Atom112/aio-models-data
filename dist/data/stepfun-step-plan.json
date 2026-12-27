@@ -41,32 +41,32 @@
     ]
   },
   {
-    "id": "stepaudio-2.5-chat",
+    "id": "deepseek-v4.1-flash",
     "provider": "stepfun-step-plan",
     "providerName": "StepFun Step Plan (China)",
-    "displayName": "StepAudio 2.5 Chat",
-    "family": "step-audio",
-    "releaseDate": "2026-05-09",
-    "lastUpdated": "2026-05-09",
-    "knowledgeCutoff": null,
-    "contextWindow": 0,
-    "maxOutputTokens": 0,
+    "displayName": "DeepSeek V4.1 Flash",
+    "family": "deepseek-flash",
+    "releaseDate": "2026-09-10",
+    "lastUpdated": "2026-09-10",
+    "knowledgeCutoff": "2025-05",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 384000,
     "capabilities": {
-      "tools": false,
+      "tools": true,
       "vision": true,
-      "reasoning": false,
+      "reasoning": true,
       "streaming": true,
-      "json_mode": false,
+      "json_mode": true,
       "system_prompt": true,
       "temperature": true,
       "attachment": true,
-      "structured_output": false,
-      "open_weights": false
+      "structured_output": true,
+      "open_weights": true
     },
     "modalities": {
       "input": [
         "text",
-        "audio"
+        "image"
       ],
       "output": [
         "text"
@@ -83,16 +83,16 @@
     ]
   },
   {
-    "id": "step-5",
+    "id": "step-3.7-flash",
     "provider": "stepfun-step-plan",
     "providerName": "StepFun Step Plan (China)",
-    "displayName": "Step 5",
-    "family": "step",
-    "releaseDate": "2026-12-01",
-    "lastUpdated": "2026-12-01",
-    "knowledgeCutoff": null,
-    "contextWindow": 1000000,
-    "maxOutputTokens": 65536,
+    "displayName": "Step 3.7 Flash",
+    "family": "step-flash",
+    "releaseDate": "2026-05-29",
+    "lastUpdated": "2026-05-29",
+    "knowledgeCutoff": "2026-03-01",
+    "contextWindow": 256000,
+    "maxOutputTokens": 256000,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -103,7 +103,7 @@
       "temperature": true,
       "attachment": true,
       "structured_output": true,
-      "open_weights": false
+      "open_weights": true
     },
     "modalities": {
       "input": [
@@ -167,31 +167,32 @@
     ]
   },
   {
-    "id": "step-router-v1",
+    "id": "stepaudio-2.5-chat",
     "provider": "stepfun-step-plan",
     "providerName": "StepFun Step Plan (China)",
-    "displayName": "Step Router v1",
-    "family": null,
-    "releaseDate": "2026-05-29",
-    "lastUpdated": "2026-05-29",
-    "knowledgeCutoff": "2025-01",
-    "contextWindow": 256000,
-    "maxOutputTokens": 65536,
+    "displayName": "StepAudio 2.5 Chat",
+    "family": "step-audio",
+    "releaseDate": "2026-05-09",
+    "lastUpdated": "2026-05-09",
+    "knowledgeCutoff": null,
+    "contextWindow": 0,
+    "maxOutputTokens": 0,
     "capabilities": {
-      "tools": true,
-      "vision": false,
-      "reasoning": true,
+      "tools": false,
+      "vision": true,
+      "reasoning": false,
       "streaming": true,
       "json_mode": false,
       "system_prompt": true,
       "temperature": true,
-      "attachment": false,
+      "attachment": true,
       "structured_output": false,
       "open_weights": false
     },
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "audio"
       ],
       "output": [
         "text"
@@ -208,16 +209,16 @@
     ]
   },
   {
-    "id": "step-3.7-flash",
+    "id": "step-5",
     "provider": "stepfun-step-plan",
     "providerName": "StepFun Step Plan (China)",
-    "displayName": "Step 3.7 Flash",
-    "family": "step-flash",
-    "releaseDate": "2026-05-29",
-    "lastUpdated": "2026-05-29",
-    "knowledgeCutoff": "2026-03-01",
-    "contextWindow": 256000,
-    "maxOutputTokens": 256000,
+    "displayName": "Step 5",
+    "family": "step",
+    "releaseDate": "2026-12-01",
+    "lastUpdated": "2026-12-01",
+    "knowledgeCutoff": null,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 65536,
     "capabilities": {
       "tools": true,
       "vision": true,
@@ -228,7 +229,7 @@
       "temperature": true,
       "attachment": true,
       "structured_output": true,
-      "open_weights": true
+      "open_weights": false
     },
     "modalities": {
       "input": [

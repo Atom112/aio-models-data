@@ -1,4 +1,4 @@
-# aio-models-data sync @ 2026-12-21T15:36:15.185Z
+# aio-models-data sync @ 2026-12-27T10:54:07.492Z
 
 - providers: 330
-- models: 10640
+- models: 10871
